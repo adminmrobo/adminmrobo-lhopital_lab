@@ -430,7 +430,54 @@ def sprites():
     print('sprites alias', len(alias), len(js) // 1024, 'KB')
 
 
+
+# ── 다른 작업(외국어판 전환 단추·지식 색인 메타)이 한국어 페이지에 넣은 덩어리를 다시 빌드해도 지키기 ──
+KEEP = [('i18n:switcher', '<meta charset="utf-8">', 'after'), ('lab-kg:head', '</head>', 'before'),
+        ('lab-kg:body', '<footer>', 'before'), ('lab-kg:script', '</body></html>', 'before')]
+
+
+def ko_pages():
+    import glob
+    fs = [f for f in glob.glob(os.path.join(ROOT, '*.html')) + [os.path.join(ROOT, 'practice', 'index.html')]
+          if not re.search(r'\.(en|zh|ja|uz|ru|vi)\.html$', f)]
+    return [f for f in fs if os.path.exists(f)]
+
+
+def snapshot_injected():
+    snap = {}
+    for f in ko_pages():
+        t = open(f, encoding='utf-8').read()
+        d = {}
+        for k, _, _ in KEEP:
+            m = re.search(r'<!-- %s -->.*?<!-- /%s -->' % (re.escape(k), re.escape(k)), t, re.S)
+            if m:
+                d[k] = m.group(0)
+        m = re.search(r'(?:<link rel="alternate" hreflang="[^"]+" href="[^"]+">)+', t)
+        if m:
+            d['hreflang'] = m.group(0)
+        if d:
+            snap[f] = d
+    return snap
+
+
+def restore_injected(snap):
+    n = 0
+    for f, d in snap.items():
+        if not os.path.exists(f):
+            continue
+        t = open(f, encoding='utf-8').read()
+        for k, anchor, how in KEEP:
+            if k in d and ('<!-- %s -->' % k) not in t and anchor in t:
+                t = t.replace(anchor, anchor + d[k], 1) if how == 'after' else t.replace(anchor, d[k] + '\n' + anchor, 1)
+        if 'hreflang' in d and 'rel="alternate" hreflang' not in t:
+            t = t.replace('</head>', d['hreflang'] + '\n</head>', 1)
+        open(f, 'w', encoding='utf-8').write(t)
+        n += 1
+    print('외국어판 단추·색인 덩어리 보존:', n, '페이지')
+
+
 def main():
+    _snap = snapshot_injected()
     ws = ''.join(open(os.path.join(ROOT, 'assets', 'src', f), encoding='utf-8').read() + '\n' for f in ['w1.js', 'w2.js'])
     open(os.path.join(ROOT, 'assets', 'widgets.js'), 'w', encoding='utf-8').write(ws)
     chs = []
@@ -447,9 +494,12 @@ def main():
     import index_page, practice_page
     index_page.build(sys.modules[__name__], chs)
     practice_page.build(sys.modules[__name__], chs)
+    import cheatsheet_page
+    cheatsheet_page.build(sys.modules[__name__], chs)
     import shutil
     shutil.copy(os.path.join(ROOT, 'assets', 'src', 'practice.js'), os.path.join(ROOT, 'assets', 'practice.js'))
     sprites()
+    restore_injected(_snap)
 
 
 if __name__ == '__main__':

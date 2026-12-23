@@ -22,7 +22,7 @@ def build(B, chs):
     B.GLOSS = {'극한': 'x가 어떤 값에 한없이 다가갈 때 식의 값이 향해 가는 곳. 꼭 그 값이 될 필요는 없다.',
                '부정형': '0/0, ∞/∞처럼 대입만으로는 값을 정할 수 없는 꼴. 「답이 없다」가 아니라 「아직 모른다」는 뜻.'}
     o = [B.head(B.SERIES + ' · 오리엔테이션', '미분이 아직 헷갈리는 학생도 따라오는 로피탈의 정리 12장 + 실전 연습장. 박사 선생님과 두 조교, 수강생 6명이 함께하는 연구실 해설 시리즈.')]
-    o.append('<nav class="top" aria-label="목차"><a class="logo" href="index.html">로피탈 교실</a><a href="#comic">오프닝 단톡방</a><a href="#three">3줄 요약</a><a href="#check">1분 점검</a><a href="#cast">등장인물</a><a href="#pillars">네 마당</a><a href="#tracks">과정</a><a href="#toc">목차</a><a href="#how">수업 방식</a><a href="practice/index.html">실전 연습장</a></nav><div id="prog"></div>')
+    o.append('<nav class="top" aria-label="목차"><a class="logo" href="index.html">로피탈 교실</a><a href="#comic">오프닝 단톡방</a><a href="#three">3줄 요약</a><a href="#check">1분 점검</a><a href="#cast">등장인물</a><a href="#pillars">네 마당</a><a href="#tracks">과정</a><a href="#toc">목차</a><a href="#how">수업 방식</a><a href="practice/index.html">실전 연습장</a><a href="cheatsheet.html">한 장 정리표</a></nav><div id="prog"></div>')
     o.append(B.cover_html('cover_00', '로피탈 교실', '오리엔테이션 · 00', '0/0의 정체를 밝히는 수업 — 12장 + 실전 연습장', '로피탈 교실 표지 — 박사, 조교 둘, 수강생 여섯이 칠판의 0/0 앞에 모인 강의실'))
     o.append('''<header class="hero"><div class="wrap"><div class="kicker">연구실 해설 시리즈 · 미적분 입문</div><h1>로피탈 교실 — 0/0의 정체를 밝히는 수업</h1>
 <p class="q">핵심 질문 — 0 ÷ 0처럼 보이는 식의 진짜 값은 어떻게 알아낼까? 그리고 그 방법은 언제 틀릴까?</p>
@@ -107,6 +107,7 @@ def build(B, chs):
     cards = ''.join('<a href="%s.html"><span class="n">%02d · %s</span><b>%s</b><span>%s</span><span class="fmt">%s</span></a>' % (
         c['slug'], c['no'], ('%d마당' % c['pillar']) + ' · ' + B.STARS[B.LEVEL[c['no']]].split(' ')[0] + ' · 약 %d분' % B.MINUTES[c['no']] + (' <span class="track basic">기본</span>' if c['no'] in B.BASIC else ' <span class="track adv">심화</span>'), esc(c['title']), esc(c['q']), esc(c['format'][0])) for c in chs)
     cards += '<a href="practice/index.html"><span class="n">마지막 장</span><b>실전 연습장 — 로피탈 사업장 시뮬레이터</b><span>드론 속도계 공장, 복리 은행, AI 채점실을 운영하며 「다가갈 때의 값」을 직접 다뤄 봐요.</span><span class="fmt">시뮬레이터</span></a>'
+    cards += '<a href="cheatsheet.html"><span class="n">부록</span><b>로피탈 한 장 정리표</b><span>규칙 · 왜 되나 · 두 예제 · 다른 꼴 · 함정 · 판정 순서를 한 장에. 시험 전에 저장해 두고 보세요(인쇄·PDF 저장 가능).</span><span class="fmt">요약</span></a>'
     bas = ' → '.join('<a href="%s.html">%02d</a>' % (c['slug'], c['no']) for c in chs if c['no'] in B.BASIC) + ' → <a href="practice/index.html">실전 연습장</a>'
     adv = ', '.join('<a href="%s.html">%02d %s</a>' % (c['slug'], c['no'], esc(c['title'].split(' — ')[0])) for c in chs if c['no'] not in B.BASIC)
     o.append(f'''<section class="level" id="tracks"><div class="wrap"><h2>두 갈래 과정 — 어디까지 읽을까</h2>
