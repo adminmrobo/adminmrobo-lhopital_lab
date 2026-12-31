@@ -98,6 +98,8 @@ def build(B, chs):
     pill = []
     for p in (1, 2, 3, 4):
         items = ''.join('<li><a href="%s.html">%02d %s</a></li>' % (c['slug'], c['no'], esc(c['title'])) for c in chs if c.get('pillar') == p)
+        if p == 1:
+            items += '<!-- mvt:li --><li><a href="mean_value_theorem.html">평균값 정리 — 평균과 똑같아지는 순간</a></li><!-- /mvt:li -->'
         pill.append('<div><b>%d마당 · %s</b><ul>%s</ul></div>' % (p, TOPICS[p], items))
     o.append('''<section class="level" id="pillars"><div class="wrap"><h2>네 마당 — 이 시리즈의 큰 그림</h2>
 <p>준비(극한·기울기) → 규칙(로피탈) → 조심(오용) → 쓰임(역사·AI) 순서로 가요. 원자료는 matharium의 인포그래픽 한 장과 로피탈 오용 사례 정리 글이에요.</p>
@@ -107,6 +109,7 @@ def build(B, chs):
     cards = ''.join('<a href="%s.html"><span class="n">%02d · %s</span><b>%s</b><span>%s</span><span class="fmt">%s</span></a>' % (
         c['slug'], c['no'], ('%d마당' % c['pillar']) + ' · ' + B.STARS[B.LEVEL[c['no']]].split(' ')[0] + ' · 약 %d분' % B.MINUTES[c['no']] + (' <span class="track basic">기본</span>' if c['no'] in B.BASIC else ' <span class="track adv">심화</span>'), esc(c['title']), esc(c['q']), esc(c['format'][0])) for c in chs)
     cards += '<a href="practice/index.html"><span class="n">마지막 장</span><b>실전 연습장 — 로피탈 사업장 시뮬레이터</b><span>드론 속도계 공장, 복리 은행, AI 채점실을 운영하며 「다가갈 때의 값」을 직접 다뤄 봐요.</span><span class="fmt">시뮬레이터</span></a>'
+    cards += '<!-- mvt:card --><a href="mean_value_theorem.html"><span class="n">보충 장</span><b>평균값 정리 — 평균과 똑같아지는 순간</b><span>구간 전체의 평균 기울기와 똑같은 순간 기울기를 가진 점이, 그 구간 안에 정말 있을까?</span></a><!-- /mvt:card -->'
     cards += '<a href="cheatsheet.html"><span class="n">부록</span><b>로피탈 한 장 정리표</b><span>규칙 · 왜 되나 · 두 예제 · 다른 꼴 · 함정 · 판정 순서를 한 장에. 시험 전에 저장해 두고 보세요(인쇄·PDF 저장 가능).</span><span class="fmt">요약</span></a>'
     bas = ' → '.join('<a href="%s.html">%02d</a>' % (c['slug'], c['no']) for c in chs if c['no'] in B.BASIC) + ' → <a href="practice/index.html">실전 연습장</a>'
     adv = ', '.join('<a href="%s.html">%02d %s</a>' % (c['slug'], c['no'], esc(c['title'].split(' — ')[0])) for c in chs if c['no'] not in B.BASIC)

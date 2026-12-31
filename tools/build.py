@@ -295,6 +295,7 @@ def chapter(ch, prevc, nextc):
 </div></section>''')
     # 아웃트로
     o.append(f'''<section class="level" id="outro"><div class="wrap"><h2>수업을 마치며</h2><div class="outro">{says(ch['outro'])}</div>
+{ch.get('outro_extra', '')}
 <p class="note">다음 장 예고: {rich(ch['next_hint'])}</p></div></section>''')
     # 지식 색인 + 꾸러미
     o.append('<section class="level" id="kg"><div class="wrap"><h2>지식 색인 — 이 페이지에서 찾아보기</h2><div id="kg-mount"></div></div></section>')
@@ -403,6 +404,7 @@ def stage_html(ch, i, st):
             rich(s['cap']), fixes, s['n'], esc(s['alt'])))
     if st.get('expert'):
         o.append('<details><summary>더 알고 싶은 분께 — 정확한 정의 (몰라도 됩니다)</summary>%s</details>' % rich(st['expert']))
+    o.append(st.get('extra', ''))   # 손으로 더한 상자
     o.append('<div class="quiz" data-quiz="q%d"></div>' % i)
     o.append('</div></section>')
     return ''.join(o)

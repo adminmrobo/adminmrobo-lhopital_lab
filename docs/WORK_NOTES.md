@@ -100,3 +100,11 @@
 - 부록 `cheatsheet.html` 「로피탈 한 장 정리표」 신설 — 원본 그림은 싣지 않고 구성만 참고(출처 표기), 인쇄·PDF 저장 단추
 - `tools/build.py`: 다른 작업이 한국어 페이지에 넣은 외국어판 전환 단추(i18n:switcher)·지식 색인 메타(lab-kg:*)·hreflang 줄을 다시 빌드해도 보존
 - 외국어판(en·zh·ja·uz·ru·vi)에는 이번 보강이 아직 반영되지 않음
+
+## 보충 장 「평균값 정리」 (2027-01-01)
+- `mean_value_theorem.html`과 외국어판 6개 신설. 장 번호는 바꾸지 않고 03장과 04장 사이의 보충 장으로 둠. 문구 `content/mvt_text.py`, 조립 `python3 tools/build_mvt.py`(build.py와 따로 돈다)
+- 03·04·05·10장과 목차에 짧은 상자·링크 추가. `<!-- mvt:… -->` 표시 구역이라 외국어판 자동 조립이 번역을 지킨다
+- 05장 1단계의 한계 문장을 보충 장에 맞게 고침 (∞/∞ 증명은 여전히 다루지 않음)
+- 다른 저장소의 짧은 상자: math_basic_for_ai_dictionary 11장, optimization_3d_map 첫걸음 ①, optimization_test_lab 연습 3, stokes_theorem_lab 9장, gradient_descent_zero_lab 기본서 11장, vector_calculus_lab 오리엔테이션
+- 검산: x² [1,3] c = 2, x³ [0,2] c = 2/√3 ≈ 1.1547, sin x [0,π] c = π/2, |x| [−1,2] 평균 1/3(해당 자리 없음), (x²−4)/(x−2) x = 2.1 → 4.1, c = 2.05
+- 표지 그림은 아직 없음. uz·ru·vi는 원어민 검수 전
