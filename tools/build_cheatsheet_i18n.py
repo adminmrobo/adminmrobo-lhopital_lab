@@ -9,6 +9,9 @@ import html
 from cheatsheet_text import KEYS, T
 BASE, SLUG = '12_final_review', 'cheatsheet'
 INL = re.compile(r'</?(?:b|i|em|strong|sub|sup|br|small)\b[^>]*>')
+PRINT = ('<style id="cs-print">@media print{.cs-head p{font-size:12px;line-height:1.35}.cs-card h2{font-size:13.6px;line-height:1.25}.cs-card p,.cs-card li,.cs-take{font-size:12px;line-height:1.34;margin:2px 0}'
+         '.cs-f{font-size:13px;padding:3px 6px;margin:3px 0}.cs-card .cs-mini,.cs-card .cs-link,.cs-card .tw table,.cs-card .tb{font-size:11.4px;line-height:1.3}'
+         '.cs-card .tb td,.cs-card .tb th{padding:1px 6px;line-height:1.28}.cs-card svg{max-width:255px!important}.cs-card{padding:5px 9px;margin-bottom:6px}.note{font-size:10px}}</style>')
 CUT = re.compile(r'(<(?:script|style)\b.*?</(?:script|style)>|<!--.*?-->|<[^>]+>)', re.S)
 SW = re.compile(r'<!-- i18n:switcher -->.*?<!-- /i18n:switcher -->', re.S)
 rd = lambda f: open(os.path.join(ROOT, f), encoding='utf-8').read()
@@ -56,6 +59,8 @@ def translate(page, L):
                  ('x1="340" y1="185" x2="470"', 'x1="353" y1="170" x2="470"'), ('.cs-steps{', '.cs-card .tb{display:table}.cs-card .tb td:nth-child(2),.cs-card .tb th:nth-child(2){width:45%}.cs-steps{')):
         assert a in page, a
         page = page.replace(a, b, 1)
+    if L != 'zh':     # 글이 긴 언어는 인쇄 글자를 조금 줄여 A4 한 장에 맞춘다
+        page = page.replace('</head>', PRINT + '</head>', 1)
     # 안쪽 링크와 스크립트를 같은 언어 파일로
     def to(m):
         f = m[2][:-len(m[3])] + '.' + L + m[3]

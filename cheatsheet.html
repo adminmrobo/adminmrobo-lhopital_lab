@@ -62,7 +62,13 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 .cs-take{background:#fff8e6;border:1px solid #e8c77a;border-radius:12px;padding:12px 16px;margin:14px 0;font-size:16px}
 .cs-print{float:right}
 @media (max-width:860px){.cs-grid{grid-template-columns:minmax(0,1fr)}.cs-f{font-size:16px}.cs-print{float:none;margin-bottom:8px}}
-@media print{nav.top,#prog,footer,.cs-print,.say,#i18nBanner{display:none!important}.cs-head{padding-top:0}.cs-card{box-shadow:none}.cs-grid{gap:8px}body{background:#fff}}
+@page{size:A4;margin:9mm}
+@media print{nav.top,#prog,footer,.cs-print,.say,#i18nBanner{display:none!important}body{background:#fff}.wrap{max-width:none!important;width:auto!important;padding:0!important;margin:0!important}
+.cs-head{padding:0}.cs-head h1{font-size:21px;margin:2px 0}.cs-head p,.cs-head .kicker{font-size:13.4px;margin:2px 0}
+.cs-grid{display:block;columns:2;column-gap:8px;margin:6px 0}.cs-card{box-shadow:none;padding:6px 10px;border-radius:8px;margin:0 0 7px;break-inside:avoid}
+.cs-card h2{font-size:15px;margin:0 0 3px}.cs-n{width:20px;height:20px;flex-basis:20px;font-size:12px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.cs-card p,.cs-card li,.cs-take{font-size:13.4px;line-height:1.42;margin:3px 0}.cs-f{font-size:14px;padding:4px 6px;margin:4px 0}.cs-card .cs-mini,.cs-card .cs-link,.cs-card .tw table,.cs-card .tb{font-size:12.6px;line-height:1.38}
+.cs-card .tb td,.cs-card .tb th{padding:2px 6px;line-height:1.35}.cs-card svg{display:block;max-width:330px!important;margin:0 auto}.cs-steps li{margin:1px 0}.cs-take{padding:5px 10px;margin:6px 0}.note{font-size:11px;line-height:1.35;margin:4px 0 0}}
 </style>
 <link rel="alternate" hreflang="ko" href="cheatsheet.html"><link rel="alternate" hreflang="en" href="cheatsheet.en.html"><link rel="alternate" hreflang="zh-CN" href="cheatsheet.zh.html"><link rel="alternate" hreflang="ja" href="cheatsheet.ja.html"><link rel="alternate" hreflang="uz" href="cheatsheet.uz.html"><link rel="alternate" hreflang="ru" href="cheatsheet.ru.html"><link rel="alternate" hreflang="vi" href="cheatsheet.vi.html"><link rel="alternate" hreflang="x-default" href="cheatsheet.html"></head><body>
 <nav class="top" aria-label="정리표 목차"><a class="logo" href="index.html">로피탈 교실</a><a href="#sheet">정리표</a><a href="12_final_review.html">12장 종합</a><a href="practice/index.html">실전 연습장</a></nav><div id="prog"></div>

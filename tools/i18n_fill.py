@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """외국어판에 한국어로 남은 글을 content/i18n_fill.json 번역표로 채운다.
 화면 글(문장 단위)·속성(alt, 용어 말풍선 등)·실습 자료(data-o)·퀴즈 자료(page-data)를 옮긴다.
+저자 이름(바닥글·인용 문구)도 Ahn Sangsun으로 맞춘다.
 외국어판을 다시 조립해 한국어가 되살아나면 이 도구를 한 번 더 돌리면 된다.  사용: python3 tools/i18n_fill.py"""
 import glob, html, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -54,6 +55,27 @@ def fill(page, L):
     return ''.join(out), left
 
 
+NAME = 'Ahn Sangsun'      # 저자 이름은 모든 외국어판에서 이 표기 하나로
+CITE = re.compile(r'("suggestedCitation": ")((?:[^"\\]|\\.)*)(")')
+BYLINE = re.compile(r'(<p>[^<>]*?(?:· |by |bởi ))[^<>(（·]+?(\s*[(（]<a href="https://adminmrobo\.github\.io/who_am_i/)')
+
+
+def author(page):
+    """바닥글과 인용 문구의 저자 이름을 맞춘다. 인용 문구가 통째로 한국어면 제목과 시리즈 이름으로 새로 쓴다."""
+    page = BYLINE.sub(lambda m: m[1] + NAME + m[2], page)
+
+    def cite(m):
+        c = m[2]
+        if HG.search(c):
+            h1 = re.sub('<[^>]+>', '', re.findall(r'<h1>(.*?)</h1>', page, re.S)[-1])
+            ser = re.search(r'<title>(.*?)</title>', page, re.S)[1].split(' — ', 1)[1]
+            ser = ser[ser.rindex(' — ', 0, ser.rindex(' — ')) + 3:] if ser.count(' — ') > 1 else ser
+            no = re.search(r'(\d\d), v1\.0', c)
+            c = json.dumps('%s (2026). %s. %s%s, v1.0.' % (NAME, html.unescape(h1), html.unescape(ser), ' ' + no[1] if no else ''), ensure_ascii=False)[1:-1]
+        return m[1] + re.sub(r'^[^(（]+?(\s*)(?=[(（])', lambda k: NAME + k[1], c) + m[3]
+    return CITE.sub(cite, page)
+
+
 if __name__ == '__main__':
     n = 0
     for f, a, b in RAW:
@@ -66,6 +88,7 @@ if __name__ == '__main__':
         for f in sorted(glob.glob(os.path.join(ROOT, '*.%s.html' % L)) + glob.glob(os.path.join(ROOT, 'practice', '*.%s.html' % L))):
             s = open(f, encoding='utf-8').read()
             t, left = fill(s, L)
+            t = author(t)
             if t != s:
                 open(f, 'w', encoding='utf-8').write(t)
                 n += 1

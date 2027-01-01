@@ -205,7 +205,7 @@ Written by Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 - `docs/IMG_specs.md` — 封面现状，`docs/COVER_PROMPTS_lhopital_pixel.md` — Genspark 用图提示词（封面14 + 说明图12），`docs/WORK_NOTES.md` — 事实卡、原始资料修正、验算与验证记录，`docs/PERSONA_REVIEW.md` — 角色检查结果
 - `cover_manifest.json` — 连接封面与本体现状看板的文件
 
-撰文 · 安相善（https://adminmrobo.github.io/who_am_i/who_am_i.html）· M-Robo 公司 CEO
+撰文 · Ahn Sangsun（https://adminmrobo.github.io/who_am_i/who_am_i.html）· M-Robo 公司 CEO
 
 ---
 
@@ -274,7 +274,7 @@ Written by Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 - `docs/IMG_specs.md` — 表紙の現状、`docs/COVER_PROMPTS_lhopital_pixel.md` — ジェンスパーク用の画像プロンプト（表紙14 + 説明画像12）、`docs/WORK_NOTES.md` — 事実カード・原資料の訂正・検算・検証の記録、`docs/PERSONA_REVIEW.md` — ペルソナ検査の結果
 - `cover_manifest.json` — 表紙・オントロジー現況ボードの接続ファイル
 
-文 · アン・サンソン (https://adminmrobo.github.io/who_am_i/who_am_i.html) · (株)M-Robo 代表
+文 · Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · (株)M-Robo 代表
 
 ---
 
@@ -412,7 +412,7 @@ Muallif · Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 - `docs/IMG_specs.md` — статус обложек, `docs/COVER_PROMPTS_lhopital_pixel.md` — промпты для рисунков (14 обложек + 12 иллюстраций), `docs/WORK_NOTES.md` — карточки фактов, исправления исходного материала, проверки расчётов и журнал верификации, `docs/PERSONA_REVIEW.md` — результаты проверки персонажей
 - `cover_manifest.json` — файл связи для статуса обложек и онтологии
 
-Автор · Ан Сансун (https://adminmrobo.github.io/who_am_i/who_am_i.html) · генеральный директор M-Robo
+Автор · Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · генеральный директор M-Robo
 
 ---
 
