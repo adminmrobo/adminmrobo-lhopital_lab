@@ -51,6 +51,7 @@
 | 10 | [오답 노트 ② — 조건 위반형](10_mistakes_conditions.html) | 1:1 토론 | 0/0도 확인하고 절차도 지켰는데, 로피탈이 엉뚱한 결론을 내는 경우는 왜 생길까? |
 | 11 | [역사와 AI — 베르누이의 편지에서 컴퓨터까지](11_history_ai.html) | 발표 + 질의응답 | 이 규칙은 왜 로피탈의 이름으로 불릴까? 그리고 컴퓨터와 AI는 「다가갈 때의 값」을 어떻게 다룰까? |
 | 12 | [종합 — 기말 쪽지시험과 졸업 발표](12_final_review.html) | 쪽지시험 + 졸업 발표 | 처음 보는 극한 문제를 받았을 때, 어떤 순서로 생각하면 로피탈을 바르게 쓰고 틀리지 않을까? |
+| 보충 장 | [평균값 정리 — 평균과 똑같아지는 순간](mean_value_theorem.html) | — | 구간 전체의 평균 기울기와 똑같은 순간 기울기를 가진 점이, 그 구간 안에 정말 있을까? |
 | 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
 | 마지막 장 | [실전 연습장](practice/index.html) | 시뮬레이터 | 드론 속도계 공장 · 복리 은행 · AI 채점실을 운영하며 「다가갈 때의 값」을 직접 다루면? |
 
@@ -119,7 +120,8 @@ This series is available in the original Korean and six translated editions.
 | 10 | [Mistake notes ② — violated conditions](10_mistakes_conditions.en.html) | 1:1 debate | Even when you've confirmed 0/0 and followed the procedure, why does L'Hôpital sometimes give a wrong conclusion? |
 | 11 | [History and AI — from Bernoulli's letter to computers](11_history_ai.en.html) | Presentation + Q&A | Why is this rule named after L'Hôpital? And how do computers and AI handle the "value when approaching"? |
 | 12 | [Synthesis — the final quiz and graduation presentation](12_final_review.en.html) | Pop quiz + graduation presentation | When handed an unfamiliar limit problem, what order of thinking lets you apply L'Hôpital correctly without mistakes? |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| Extra chapter | [The mean value theorem — the moment that equals the average](mean_value_theorem.en.html) | — | Is there really a point inside the interval whose instantaneous slope equals the average slope of the whole interval? |
+| Appendix | [L'Hôpital one-page summary](cheatsheet.en.html) | Summary | The rule, the reason, two examples, other forms, traps and the decision order on one page (print or save as PDF) |
 | Final chapter | [Practice workshop](practice/index.en.html) | Simulator | Run a drone speedometer factory, a compound interest bank, and an AI grading room, and work directly with "the value when approaching"? |
 
 Basic track: 01–07, 09, 11, 12 → practice workshop · Advanced: 08, 10 (the 3-step sections in each chapter are collapsed)
@@ -187,7 +189,8 @@ Written by Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 | 10 | [错题本② — 违反条件型](10_mistakes_conditions.zh.html) | 1对1讨论 | 0/0 也确认了，步骤也遵守了，洛必达为什么还会得出荒谬的结论？ |
 | 11 | [历史与AI — 从伯努利的信到计算机](11_history_ai.zh.html) | 展示 + 问答 | 这条法则为什么以洛必达之名流传？而电脑和 AI 又如何处理「逼近时的值」？ |
 | 12 | [综合 — 期末小测验与毕业报告](12_final_review.zh.html) | 小测验 + 毕业报告 | 遇到从未见过的极限题时，按怎样的顺序思考，才能正确使用洛必达法则而不出错？ |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| 补充章 | [中值定理 — 与平均值恰好相等的瞬间](mean_value_theorem.zh.html) | — | 区间内真的有一点，其瞬时斜率恰好等于整个区间的平均斜率吗？ |
+| 附录 | [洛必达一页总结表](cheatsheet.zh.html) | 摘要 | 法则·理由·两个例题·其他形式·陷阱·判断顺序汇于一页（可打印、存为 PDF） |
 | 最后一章 | [实战练习场](practice/index.zh.html) | 模拟器 | 经营无人机测速工厂、复利银行、AI评分室，亲手处理「趋近时的值」会怎样？ |
 
 基础路线：01~07、09、11、12 → 实战练习场 · 进阶：08、10（每章的3个步骤均已折叠）
@@ -255,7 +258,8 @@ Written by Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 | 10 | [間違いノート② — 条件違反型](10_mistakes_conditions.ja.html) | 1対1の討論 | 0/0も確認し、手順も守ったのに、ロピタルが間違った結論を出すのはなぜ起きるのか？ |
 | 11 | [歴史とAI — ベルヌーイの手紙からコンピュータまで](11_history_ai.ja.html) | 発表 + 質疑応答 | このルールはなぜロピタルの名前で呼ばれるのか? そして、コンピュータと AI は「近づいていく先の値」をどう扱うのか? |
 | 12 | [総合 — 期末の小テストと卒業発表](12_final_review.ja.html) | 小テスト + 卒業発表 | 初めて見る極限の問題を受けたとき、どんな順序で考えれば、ロピタルを正しく使え、間違えずに済むでしょうか? |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| 補足の章 | [平均値の定理 — 平均とぴったり同じになる瞬間](mean_value_theorem.ja.html) | — | 区間全体の平均の傾きと同じ瞬間の傾きを持つ点は、その区間の中に本当にあるのでしょうか？ |
+| 付録 | [ロピタル1枚まとめ表](cheatsheet.ja.html) | 要約 | 規則・理由・例題2つ・ほかの形・落とし穴・判定の順序を1枚に（印刷・PDF保存） |
 | 最後の章 | [実践演習場](practice/index.ja.html) | シミュレーター | ドローン速度計工場 · 複利銀行 · AI採点室を運営しながら「近づくときの値」を直接扱うと？ |
 
 基本コース: 01〜07, 09, 11, 12 → 実践演習場 · 応用: 08, 10（各章の3ステップは折りたたんであります）
@@ -323,7 +327,8 @@ Bu seriyani koreys tilidagi asl nusxada va 6 ta tarjimada ko'rish mumkin.
 | 10 | [Xatolar daftari ② — shartlar buzilishi](10_mistakes_conditions.uz.html) | 1:1 munozara | 0/0 ekanini tekshirib, qadamlarni ham to'g'ri bajarsangiz ham, L'Hôpital nega noto'g'ri natija berishi mumkin? |
 | 11 | [Tarix va AI — Bernulli xatidan kompyuterigacha](11_history_ai.uz.html) | Taqdimot + savol-javob | Bu qoida nega L'Hôpital nomi bilan ataladi? Kompyuter va AI «yaqinlashgandagi qiymat»ni qanday hal qiladi? |
 | 12 | [Yakun — yakuniy test va bitiruv taqdimoti](12_final_review.uz.html) | Test + bitiruv taqdimoti | Ilgari ko'rilmagan limit masalasi berilganda, L'Hôpital'ni to'g'ri va xatosiz qo'llash uchun qanday tartibda fikrlash kerak? |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| Qoʻshimcha bob | [Oʻrta qiymat teoremasi — oʻrtachaga teng boʻladigan lahza](mean_value_theorem.uz.html) | — | Oraliq ichida oniy qiyaligi butun oraliqning oʻrtacha qiyaligiga teng nuqta rostdan ham bormi? |
+| Ilova | [Lopital bir sahifalik jadvali](cheatsheet.uz.html) | Xulosa | Qoida, sabab, ikki misol, boshqa koʻrinishlar, tuzoqlar va tekshirish tartibi bir sahifada (chop etish, PDF) |
 | Oxirgi bob | [Amaliy mashg'ulot xonasi](practice/index.uz.html) | Simulyator | Dron tezlik o'lchagich zavodi, murakkab foiz banki va AI baholash xonasini boshqarib, «yaqinlashgandagi qiymat»ni bevosita hal qilsak? |
 
 Asosiy kurs: 01–07, 09, 11, 12 → amaliy mashg'ulot xonasi · Chuqur kurs: 08, 10 (har bobdagi 3-bosqich yig'ilgan holda)
@@ -391,7 +396,8 @@ Muallif · Ahn Sangsun (https://adminmrobo.github.io/who_am_i/who_am_i.html) · 
 | 10 | [Разбор ошибок ② — нарушение условий](10_mistakes_conditions.ru.html) | Дискуссия 1 на 1 | Даже если проверили 0/0 и соблюли процедуру, почему правило Лопиталя иногда выдаёт неверный результат? |
 | 11 | [История и ИИ — от письма Бернулли до компьютеров](11_history_ai.ru.html) | Доклад + вопросы | Почему правило называется именем Лопиталя? И как компьютер и ИИ работают со значением «при приближении»? |
 | 12 | [Итоги — финальный квиз и защита проекта](12_final_review.ru.html) | Квиз + защита проекта | Получив незнакомую задачу на предел, в каком порядке стоит рассуждать, чтобы правильно применить правило Лопиталя и не ошибиться? |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| Дополнительная глава | [Теорема о среднем значении — момент, равный среднему](mean_value_theorem.ru.html) | — | Правда ли, что внутри промежутка есть точка, где мгновенный наклон равен среднему наклону всего промежутка? |
+| Приложение | [Сводка по Лопиталю на одной странице](cheatsheet.ru.html) | Сводка | Правило, причина, два примера, другие виды, ловушки и порядок решения на одной странице (печать, PDF) |
 | Последняя глава | [Практический полигон](practice/index.ru.html) | Симулятор | Что будет, если управлять заводом измерения скорости дронов, банком сложных процентов и центром проверки ИИ, работая со значением «при приближении» на практике? |
 
 Базовый курс: 01–07, 09, 11, 12 → практический полигон · Углублённый: 08, 10 (три шага в каждой главе свёрнуты)
@@ -459,7 +465,8 @@ Loạt bài này có thể xem bằng bản gốc tiếng Hàn và 6 bản dịc
 | 10 | [Sổ lỗi ② — vi phạm điều kiện](10_mistakes_conditions.vi.html) | Tranh luận 1:1 | Dù đã kiểm tra 0/0 và làm đúng quy trình, vì sao L'Hôpital vẫn có thể cho kết luận sai? |
 | 11 | [Lịch sử và AI — từ lá thư của Bernoulli đến máy tính](11_history_ai.vi.html) | Thuyết trình + hỏi đáp | Vì sao quy tắc này mang tên L'Hôpital? Và máy tính với AI xử lý "giá trị khi tiến gần" như thế nào? |
 | 12 | [Tổng hợp — kiểm tra cuối kỳ và thuyết trình tốt nghiệp](12_final_review.vi.html) | Kiểm tra ngắn + thuyết trình tốt nghiệp | Khi gặp một bài toán giới hạn lạ, nên suy nghĩ theo thứ tự nào để dùng L'Hôpital đúng và không sai? |
-| 부록 | [로피탈 한 장 정리표](cheatsheet.html) | 요약 | 규칙·이유·예제 둘·다른 꼴·함정·판정 순서를 한 장에 (인쇄·PDF 저장) |
+| Chương bổ sung | [Định lý giá trị trung bình — khoảnh khắc đúng bằng mức trung bình](mean_value_theorem.vi.html) | — | Bên trong khoảng có thật sự tồn tại một điểm mà độ dốc tức thời bằng đúng độ dốc trung bình của cả khoảng không? |
+| Phụ lục | [Bảng tóm tắt L'Hôpital một trang](cheatsheet.vi.html) | Tóm tắt | Quy tắc, lý do, hai ví dụ, dạng khác, bẫy và thứ tự phán đoán trong một trang (in, lưu PDF) |
 | Chương cuối | [Phòng luyện tập thực hành](practice/index.vi.html) | Mô phỏng | Nếu vận hành xưởng đo tốc độ drone, ngân hàng lãi kép và phòng chấm điểm AI để trực tiếp xử lý «giá trị khi tiến gần» thì sao? |
 
 Lộ trình cơ bản: 01~07, 09, 11, 12 → phòng luyện tập thực hành · Nâng cao: 08, 10 (3 bước trong mỗi chương được gấp lại)
