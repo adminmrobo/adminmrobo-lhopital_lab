@@ -107,4 +107,5 @@
 - 05장 1단계의 한계 문장을 보충 장에 맞게 고침 (∞/∞ 증명은 여전히 다루지 않음)
 - 다른 저장소의 짧은 상자: math_basic_for_ai_dictionary 11장, optimization_3d_map 첫걸음 ①, optimization_test_lab 연습 3, stokes_theorem_lab 9장, gradient_descent_zero_lab 기본서 11장, vector_calculus_lab 오리엔테이션
 - 검산: x² [1,3] c = 2, x³ [0,2] c = 2/√3 ≈ 1.1547, sin x [0,π] c = π/2, |x| [−1,2] 평균 1/3(해당 자리 없음), (x²−4)/(x−2) x = 2.1 → 4.1, c = 2.05
-- 표지 그림은 아직 없음. uz·ru·vi는 원어민 검수 전
+- 표지 1장·장면 5장 반영(GPT 이미지, 2027-01-01). 표지는 주황 줄 21.4°·빨간 막대 21.2°로 거의 나란함. scene_mvt_s5는 접점 막대 두 개를 실제 길의 기울기에 맞게 다시 그림
+- uz·ru·vi는 원어민 검수 전

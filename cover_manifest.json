@@ -3,7 +3,7 @@
  "title_ko": "로피탈 교실",
  "site_title": "로피탈 교실 · 미분이 아직 헷갈리는 학생도 따라오는 로피탈의 정리 12장 + 실전 연습장",
  "site_url": "https://adminmrobo.github.io/adminmrobo-lhopital_lab/",
- "updated": "2026-11-28",
+ "updated": "2027-01-01",
  "ontology": {
   "pages": [
    {
@@ -18,6 +18,11 @@
    },
    {
     "path": "03_slope_derivative.html",
+    "kg": true,
+    "export": true
+   },
+   {
+    "path": "mean_value_theorem.html",
     "kg": true,
     "export": true
    },
@@ -502,6 +507,109 @@
    "status": "final",
    "note": "장별 설명 그림",
    "file": "img/scene/scene_12_lv1.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "id": "cover_mvt",
+   "role": "cover",
+   "path": "mean_value_theorem.html#top",
+   "status": "final",
+   "characters": [
+    "doc",
+    "fly",
+    "robo",
+    "asst"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90",
+   "file": "img/cover/cover_mvt.webp",
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "id": "scene_mvt_s1",
+   "role": "scene",
+   "path": "mean_value_theorem.html#s1",
+   "status": "final",
+   "characters": [
+    "fly",
+    "robo",
+    "asst"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90",
+   "file": "img/scene/scene_mvt_s1.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "id": "scene_mvt_s2",
+   "role": "scene",
+   "path": "mean_value_theorem.html#s2",
+   "status": "final",
+   "characters": [
+    "doc",
+    "sia",
+    "moa"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90",
+   "file": "img/scene/scene_mvt_s2.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "id": "scene_mvt_s3",
+   "role": "scene",
+   "path": "mean_value_theorem.html#s3",
+   "status": "final",
+   "characters": [
+    "sia",
+    "moa",
+    "robo"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90",
+   "file": "img/scene/scene_mvt_s3.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "id": "scene_mvt_s4",
+   "role": "scene",
+   "path": "mean_value_theorem.html#s4",
+   "status": "final",
+   "characters": [
+    "robo",
+    "fly",
+    "asst"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90",
+   "file": "img/scene/scene_mvt_s4.webp",
+   "size": [
+    1200,
+    800
+   ]
+  },
+  {
+   "id": "scene_mvt_s5",
+   "role": "scene",
+   "path": "mean_value_theorem.html#s5",
+   "status": "final",
+   "characters": [
+    "doc",
+    "asst",
+    "fly"
+   ],
+   "note": "GPT 이미지 픽셀풍 그림 반영 (2027-01-01), WebP q90 · 접점의 막대 두 개를 실제 기울기에 맞게 수정",
+   "file": "img/scene/scene_mvt_s5.webp",
    "size": [
     1200,
     800

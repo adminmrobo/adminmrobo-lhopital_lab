@@ -49,6 +49,10 @@ def build(i, L):
     old = re.search(r'<title>(.*?)</title>', head).group(1)
     head = head.replace(old, e(t('title')))
     head = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda m: m.group(1) + e(t('q')), head)
+    head = re.sub(r'img/og/og_\w+\.webp', 'img/og/og_mvt.webp', head)
+    # 제목 상자가 주황 줄과 주판봇을 가리지 않게 오른쪽 위 빈자리로 (넓은 화면만)
+    head = head.replace('</head>', '<style id="mvt-cover">@media (min-width:761px){.cover.has-img .ctext{top:3%;right:2%;width:33%;padding:8px 12px}.cover.has-img .ctext h1{font-size:clamp(15px,2vw,22px);line-height:1.3;margin:.3em 0 0}.cover.has-img .ctext p{display:none}.cover .ctext .no{font-size:12px}}</style>\n</head>')
+    pic = lambda n: '<img class="scene" style="max-width:760px;margin:12px auto" loading="lazy" src="img/scene/scene_mvt_s%d.webp" width="1200" height="800" alt="%s">' % (n, e(t('alt%d' % n)))
     say = lambda w, m, k: '<div class="say" data-who="%s"><img class="who" data-who="%s" data-mood="%s" alt="" aria-hidden="true"><div><b class="name">%s</b><p>%s</p></div></div>' % (w, w, m, NAMES[w][i], t(k))
     tb = lambda hd, rows: '<div class="tw"><table class="tb"><thead><tr>%s</tr></thead><tbody>%s</tbody></table></div>' % (
         ''.join('<th>%s</th>' % x for x in hd), ''.join('<tr>%s</tr>' % ''.join('<td>%s</td>' % x for x in r) for r in rows))
@@ -57,18 +61,18 @@ def build(i, L):
     p = lambda k: '<p>%s</p>' % t(k)
     logo = re.search(r'<a class="logo".*?</a>', ref).group(0)
     o = [head + '<body>', '<nav class="top" aria-label="%s">%s%s</nav><div id="prog"></div>' % (e(t('title')), logo, ''.join('<a href="#s%d">%s</a>' % (n, t('n%d' % n)) for n in range(1, 7)))]
-    o.append('<header class="hero" id="top"><div class="wrap"><div class="kicker">%s</div><h1>%s</h1><p class="q">%s</p><p>%s</p></div></header>' % (t('label'), t('title'), t('q'), t('intro')))
-    o.append(sec(1, p('s1a') + li('s1l') + '<div class="talk">' + say('robo', 'coin', 'd_robo1') + say('fly', 'magnify', 'd_fly1') + '</div>'))
+    o.append(B.cover_html('cover_mvt', t('title'), t('label'), t('sub'), t('alt0')) + '<header class="hero"><div class="wrap"><div class="kicker">%s</div><h1>%s</h1><p class="q">%s</p><p>%s</p></div></header>' % (t('label'), t('title'), t('q'), t('intro')))
+    o.append(sec(1, p('s1a') + pic(1) + li('s1l') + '<div class="talk">' + say('robo', 'coin', 'd_robo1') + say('fly', 'magnify', 'd_fly1') + '</div>'))
     btn = ''.join('<button class="bt" type="button" data-k="%s" aria-pressed="%s">%s</button>' % (k, 'true' if k == 'sq' else 'false', v) for k, v in
                   [('sq', 'x² [1, 3]'), ('cu', 'x³ [0, 2]'), ('sin', 'sin x [0, π]'), ('abs', t('c4') + ' [−1, 2]')])
-    o.append(sec(2, p('s2a') + tb([t('r1'), t('r2'), t('r3')], [['1', '2', t('lt')], ['1.5', '3', t('lt')], ['<b>2</b>', '<b>4</b>', '<b>%s</b>' % t('eq')], ['2.5', '5', t('gt')], ['3', '6', t('gt')]]) + p('s2b')
+    o.append(sec(2, p('s2a') + tb([t('r1'), t('r2'), t('r3')], [['1', '2', t('lt')], ['1.5', '3', t('lt')], ['<b>2</b>', '<b>4</b>', '<b>%s</b>' % t('eq')], ['2.5', '5', t('gt')], ['3', '6', t('gt')]]) + p('s2b') + pic(2)
              + '<div class="panel" id="mvt"><div class="ptitle">%s</div><div class="ctrl" role="group">%s</div><svg viewBox="0 0 640 340" role="img" aria-label="%s" style="width:100%%;height:auto"></svg>'
                '<div class="ctrl"><input type="range" min="0" max="200" value="20" aria-label="x" style="flex:1 1 200px"><b class="mx"></b></div>'
                '<p style="margin:.3em 0">%s: <b class="ma"></b> · %s: <b class="mi"></b></p><p class="mm" aria-live="polite" style="margin:0;padding:8px 12px;border-radius:8px"></p></div>' % (t('pt'), btn, e(t('w_alt')), t('w_avg'), t('w_ins'))))
     o.append(sec(3, p('s3a') + '<p style="text-align:center;font-size:20px"><b>f′(c) = (f(b) − f(a)) / (b − a)</b></p>'
-             + tb([t('colA'), t('colB')], [['(f(b) − f(a)) / (b − a)', t('p1')], ['f′(c)', t('p2')], ['a &lt; c &lt; b', t('p3')]]) + '<div class="recap">%s</div>' % t('s3b')))
-    o.append(sec(4, li('s4l') + '<div class="lim">%s</div>' % t('s4b')))
-    o.append(sec(5, p('s5a') + tb(['x', t('r5a'), t('r5b')], [['2.1', '4.1', '2.05'], ['2.01', '4.01', '2.005'], ['2.001', '4.001', '2.0005']]) + p('s5b')
+             + tb([t('colA'), t('colB')], [['(f(b) − f(a)) / (b − a)', t('p1')], ['f′(c)', t('p2')], ['a &lt; c &lt; b', t('p3')]]) + '<div class="recap">%s</div>' % t('s3b') + pic(3)))
+    o.append(sec(4, li('s4l') + pic(4) + '<div class="lim">%s</div>' % t('s4b')))
+    o.append(sec(5, p('s5a') + tb(['x', t('r5a'), t('r5b')], [['2.1', '4.1', '2.05'], ['2.01', '4.01', '2.005'], ['2.001', '4.001', '2.0005']]) + p('s5b') + pic(5)
              + '<p style="text-align:center;font-size:20px"><b>f(x) / g(x) = f′(c) / g′(c)</b> &nbsp; (f(a) = g(a) = 0)</p><div class="lim"><b>%s</b> — %s</div>' % (t('limb'), t('s5c'))
              + '<div class="talk">' + say('asst', 'spark', 'd_asst') + say('doc', 'judge', 'd_doc') + '</div>'))
     o.append(sec(6, '<div class="quiz" data-quiz="q"></div><p class="note">%s</p>' % t('src')))
