@@ -1,0 +1,2563 @@
+{
+"x = 2만 빼고 모든 곳에서 x + 2와 같은 값": {
+"en": "Equal to x + 2 everywhere except x = 2",
+"zh": "除 x = 2 外处处与 x + 2 相等",
+"ja": "x = 2 を除くすべての所で x + 2 と同じ値",
+"uz": "x = 2 dan boshqa hamma joyda x + 2 ga teng qiymat",
+"ru": "Везде, кроме x = 2, равно x + 2",
+"vi": "Bằng x + 2 ở mọi nơi trừ x = 2"
+},
+"극한": {
+"en": "Limit",
+"zh": "极限",
+"ja": "極限",
+"uz": "Limit",
+"ru": "Предел",
+"vi": "Giới hạn"
+},
+"x가 어떤 값에 한없이 다가갈 때 식의 값이 향해 가는 값. 실제로 그 값이 될 필요는 없다.": {
+"en": "The value an expression heads toward as x gets endlessly close to some number. It does not have to actually reach that value.",
+"zh": "当 x 无限接近某个数时，式子的值所趋向的值。不必真的等于那个值。",
+"ja": "x がある値に限りなく近づくとき、式の値が向かっていく値。実際にその値になる必要はない。",
+"uz": "x biror songa cheksiz yaqinlashganda ifoda qiymati intiladigan son. Aynan shu qiymatga yetishi shart emas.",
+"ru": "Число, к которому стремится значение выражения, когда x сколь угодно близко подходит к некоторому числу. Достигать его необязательно.",
+"vi": "Giá trị mà biểu thức hướng tới khi x tiến gần vô hạn đến một số nào đó. Không nhất thiết phải đạt đúng giá trị ấy."
+},
+"부정형": {
+"en": "Indeterminate form",
+"zh": "不定式",
+"ja": "不定形",
+"uz": "Noaniqlik",
+"ru": "Неопределённость",
+"vi": "Dạng vô định"
+},
+"0/0, ∞/∞처럼 대입만으로는 값을 정할 수 없는 꼴. 「답이 없다」가 아니라 「아직 모른다」는 뜻.": {
+"en": "A form such as 0/0 or ∞/∞ whose value cannot be settled by substitution alone. It means \"not known yet\", not \"no answer\".",
+"zh": "像 0/0、∞/∞ 这样仅靠代入无法确定值的形式。意思是“还不知道”，而不是“没有答案”。",
+"ja": "0/0、∞/∞ のように、代入だけでは値が決まらない形。「答えがない」ではなく「まだ分からない」という意味。",
+"uz": "0/0, ∞/∞ kabi faqat oʻrniga qoʻyish bilan qiymati aniqlanmaydigan koʻrinish. Bu «javob yoʻq» emas, «hali maʼlum emas» degani.",
+"ru": "Вид вроде 0/0 или ∞/∞, значение которого нельзя определить одной подстановкой. Это значит «пока неизвестно», а не «ответа нет».",
+"vi": "Dạng như 0/0, ∞/∞ mà chỉ thay số thì chưa xác định được giá trị. Nghĩa là “chưa biết”, không phải “không có đáp án”."
+},
+"(x² − 4)/(x − 2) — 약분 성공": {
+"en": "(x² − 4)/(x − 2) — cancels",
+"zh": "(x² − 4)/(x − 2) — 可以约分",
+"ja": "(x² − 4)/(x − 2) — 約分できる",
+"uz": "(x² − 4)/(x − 2) — qisqaradi",
+"ru": "(x² − 4)/(x − 2) — сокращается",
+"vi": "(x² − 4)/(x − 2) — rút gọn được"
+},
+"<p>x² − 4 = (x − 2)(x + 2). 공통 인수 (x − 2)를 지우면 x + 2 → <b>4</b>. x = 2에서는 원래 식이 정의되지 않지만, 극한은 x ≠ 2인 곳만 보니 지워도 돼요.</p>": {
+"en": "<p>x² − 4 = (x − 2)(x + 2). Cancel the common factor (x − 2) and you get x + 2 → <b>4</b>. The original expression is undefined at x = 2, but a limit only looks at x ≠ 2, so cancelling is fine.</p>",
+"zh": "<p>x² − 4 = (x − 2)(x + 2)。约去公因式 (x − 2) 得 x + 2 → <b>4</b>。原式在 x = 2 处没有定义，但极限只看 x ≠ 2 的地方，所以可以约去。</p>",
+"ja": "<p>x² − 4 = (x − 2)(x + 2)。共通因数 (x − 2) を消すと x + 2 → <b>4</b>。x = 2 では元の式は定義されませんが、極限は x ≠ 2 の所だけを見るので消しても大丈夫です。</p>",
+"uz": "<p>x² − 4 = (x − 2)(x + 2). Umumiy koʻpaytuvchi (x − 2) qisqartirilsa, x + 2 → <b>4</b>. x = 2 da asl ifoda aniqlanmagan, lekin limit faqat x ≠ 2 ga qaraydi, shuning uchun qisqartirish mumkin.</p>",
+"ru": "<p>x² − 4 = (x − 2)(x + 2). Сокращаем общий множитель (x − 2) и получаем x + 2 → <b>4</b>. При x = 2 исходное выражение не определено, но предел смотрит только на x ≠ 2, поэтому сокращать можно.</p>",
+"vi": "<p>x² − 4 = (x − 2)(x + 2). Rút gọn thừa số chung (x − 2) còn x + 2 → <b>4</b>. Biểu thức gốc không xác định tại x = 2, nhưng giới hạn chỉ xét x ≠ 2 nên rút gọn được.</p>"
+},
+"(x³ − 1)/(x − 1) — 약분 성공": {
+"en": "(x³ − 1)/(x − 1) — cancels",
+"zh": "(x³ − 1)/(x − 1) — 可以约分",
+"ja": "(x³ − 1)/(x − 1) — 約分できる",
+"uz": "(x³ − 1)/(x − 1) — qisqaradi",
+"ru": "(x³ − 1)/(x − 1) — сокращается",
+"vi": "(x³ − 1)/(x − 1) — rút gọn được"
+},
+"<p>x³ − 1 = (x − 1)(x² + x + 1). 지우면 x² + x + 1 → <b>3</b>.</p>": {
+"en": "<p>x³ − 1 = (x − 1)(x² + x + 1). Cancel and you get x² + x + 1 → <b>3</b>.</p>",
+"zh": "<p>x³ − 1 = (x − 1)(x² + x + 1)。约去后得 x² + x + 1 → <b>3</b>。</p>",
+"ja": "<p>x³ − 1 = (x − 1)(x² + x + 1)。消すと x² + x + 1 → <b>3</b>。</p>",
+"uz": "<p>x³ − 1 = (x − 1)(x² + x + 1). Qisqartirilsa, x² + x + 1 → <b>3</b>.</p>",
+"ru": "<p>x³ − 1 = (x − 1)(x² + x + 1). После сокращения x² + x + 1 → <b>3</b>.</p>",
+"vi": "<p>x³ − 1 = (x − 1)(x² + x + 1). Rút gọn còn x² + x + 1 → <b>3</b>.</p>"
+},
+"sin x / x — 약분 불가": {
+"en": "sin x / x — does not cancel",
+"zh": "sin x / x — 不能约分",
+"ja": "sin x / x — 約分できない",
+"uz": "sin x / x — qisqarmaydi",
+"ru": "sin x / x — не сокращается",
+"vi": "sin x / x — không rút gọn được"
+},
+"<p>sin x는 x를 곱한 꼴로 쪼갤 수 없어요. 「sin」을 지우는 건 반칙이에요. 표로 보면 0.1 → 0.99833, 0.01 → 0.99998로 <b>1</b>에 모이지만, 계산 방법이 필요해요.</p>": {
+"en": "<p>sin x cannot be split into something times x, so erasing \"sin\" is a foul. In a table, 0.1 → 0.99833 and 0.01 → 0.99998 gather at <b>1</b>, but we need a way to calculate it.</p>",
+"zh": "<p>sin x 不能拆成“某式乘 x”的形式，直接划掉“sin”是犯规。看表格：0.1 → 0.99833，0.01 → 0.99998，逐渐趋向 <b>1</b>，但还需要一种计算方法。</p>",
+"ja": "<p>sin x は x を掛けた形に分けられません。「sin」を消すのは反則です。表で見ると 0.1 → 0.99833、0.01 → 0.99998 と <b>1</b> に集まりますが、計算の方法が必要です。</p>",
+"uz": "<p>sin x ni «x ga koʻpaytma» koʻrinishida ajratib boʻlmaydi, «sin»ni oʻchirish qoidaga zid. Jadvalda 0.1 → 0.99833, 0.01 → 0.99998 boʻlib <b>1</b> ga yigʻiladi, ammo hisoblash usuli kerak.</p>",
+"ru": "<p>sin x нельзя разложить на множитель x, поэтому просто зачеркнуть «sin» — нарушение. По таблице 0.1 → 0.99833, 0.01 → 0.99998 значения собираются к <b>1</b>, но нужен способ вычисления.</p>",
+"vi": "<p>sin x không tách được thành tích có x, nên xóa “sin” là phạm luật. Nhìn bảng: 0.1 → 0.99833, 0.01 → 0.99998, dồn về <b>1</b>, nhưng cần một cách tính.</p>"
+},
+"(1 − cos x)/x² — 약분 불가": {
+"en": "(1 − cos x)/x² — does not cancel",
+"zh": "(1 − cos x)/x² — 不能约分",
+"ja": "(1 − cos x)/x² — 約分できない",
+"uz": "(1 − cos x)/x² — qisqarmaydi",
+"ru": "(1 − cos x)/x² — не сокращается",
+"vi": "(1 − cos x)/x² — không rút gọn được"
+},
+"<p>원자료 인포그래픽의 예제예요. 약분할 공통 인수가 보이지 않아요. 06장에서 로피탈을 두 번 써서 <b>1/2</b>을 구해요.</p>": {
+"en": "<p>This is the example in the source infographic. There is no visible common factor. In chapter 06 we use L'Hôpital twice to get <b>1/2</b>.</p>",
+"zh": "<p>这是原始信息图中的例题，看不到可约的公因式。第06章会两次使用洛必达，求出 <b>1/2</b>。</p>",
+"ja": "<p>原資料のインフォグラフィックの例題です。約分できる共通因数が見えません。06章でロピタルを2回使って <b>1/2</b> を求めます。</p>",
+"uz": "<p>Bu manba infografikasidagi misol. Qisqaradigan umumiy koʻpaytuvchi koʻrinmaydi. 06-bobda Lopitalni ikki marta qoʻllab <b>1/2</b> ni topamiz.</p>",
+"ru": "<p>Это пример из исходной инфографики. Общего множителя не видно. В главе 06 дважды применим правило Лопиталя и получим <b>1/2</b>.</p>",
+"vi": "<p>Đây là ví dụ trong infographic gốc. Không thấy thừa số chung nào để rút gọn. Ở chương 06 ta dùng L'Hôpital hai lần và được <b>1/2</b>.</p>"
+},
+"<b>학교 수학으로 보면:</b> 중학교 약분: (3k)/(5k) = 3/5 (k ≠ 0). 극한에서는 x ≠ a인 곳만 보니 x − a ≠ 0.": {
+"en": "<b>Seen through school math:</b> middle-school cancelling: (3k)/(5k) = 3/5 (k ≠ 0). A limit only looks at x ≠ a, so x − a ≠ 0.",
+"zh": "<b>用学校数学来看：</b>初中约分：(3k)/(5k) = 3/5 (k ≠ 0)。极限只看 x ≠ a 的地方，所以 x − a ≠ 0。",
+"ja": "<b>学校の数学で見ると:</b> 中学の約分: (3k)/(5k) = 3/5 (k ≠ 0)。極限では x ≠ a の所だけを見るので x − a ≠ 0。",
+"uz": "<b>Maktab matematikasi bilan:</b> kasrni qisqartirish: (3k)/(5k) = 3/5 (k ≠ 0). Limitda faqat x ≠ a ga qaraymiz, demak x − a ≠ 0.",
+"ru": "<b>С точки зрения школьной математики:</b> сокращение дробей: (3k)/(5k) = 3/5 (k ≠ 0). В пределе смотрим только на x ≠ a, поэтому x − a ≠ 0.",
+"vi": "<b>Nhìn theo toán phổ thông:</b> rút gọn phân số: (3k)/(5k) = 3/5 (k ≠ 0). Giới hạn chỉ xét x ≠ a nên x − a ≠ 0."
+},
+"로피탈의 정리": {
+"en": "L'Hôpital's rule",
+"zh": "洛必达法则",
+"ja": "ロピタルの定理",
+"uz": "Lopital qoidasi",
+"ru": "Правило Лопиталя",
+"vi": "Quy tắc L'Hôpital"
+},
+"0/0 또는 ∞/∞ 꼴일 때, 조건이 맞으면 분자·분모를 각각 미분한 비의 극한이 원래 극한과 같다는 정리.": {
+"en": "For a 0/0 or ∞/∞ form, if the conditions hold, the limit of the ratio of the separately differentiated top and bottom equals the original limit.",
+"zh": "对于 0/0 或 ∞/∞ 型，若条件满足，则分子、分母分别求导后之比的极限等于原极限。",
+"ja": "0/0 または ∞/∞ の形で条件が合えば、分子と分母をそれぞれ微分した比の極限が元の極限と等しいという定理。",
+"uz": "0/0 yoki ∞/∞ koʻrinishida shartlar bajarilsa, surat va maxrajdan alohida olingan hosilalar nisbatining limiti asl limitga teng.",
+"ru": "Если вид 0/0 или ∞/∞ и условия выполнены, предел отношения производных числителя и знаменателя равен исходному пределу.",
+"vi": "Với dạng 0/0 hoặc ∞/∞, nếu thỏa điều kiện thì giới hạn của tỉ số hai đạo hàm (tử và mẫu lấy riêng) bằng giới hạn ban đầu."
+},
+"① 0/0 또는 ∞/∞인가?": {
+"en": "① Is it 0/0 or ∞/∞?",
+"zh": "① 是 0/0 或 ∞/∞ 吗？",
+"ja": "① 0/0 または ∞/∞ か？",
+"uz": "① 0/0 yoki ∞/∞ mi?",
+"ru": "① Это 0/0 или ∞/∞?",
+"vi": "① Có phải 0/0 hoặc ∞/∞ không?"
+},
+"<p>대입해서 확인해요(02장). 보통 수가 나오면 그게 답이고, 로피탈을 쓰면 오히려 틀려요(09장 오답 ①).</p>": {
+"en": "<p>Substitute and check (chapter 02). If an ordinary number comes out, that is the answer, and using L'Hôpital would give a wrong one (chapter 09, mistake ①).</p>",
+"zh": "<p>代入检查（第02章）。如果得到普通的数，那就是答案，用洛必达反而会错（第09章错误①）。</p>",
+"ja": "<p>代入して確かめます（02章）。普通の数が出ればそれが答えで、ロピタルを使うとかえって間違えます（09章の誤答①）。</p>",
+"uz": "<p>Oʻrniga qoʻyib tekshiring (02-bob). Oddiy son chiqsa, javob shu, Lopitalni qoʻllash esa xatoga olib keladi (09-bob, ①-xato).</p>",
+"ru": "<p>Проверьте подстановкой (глава 02). Если вышло обычное число, это и есть ответ, а правило Лопиталя даст ошибку (глава 09, ошибка ①).</p>",
+"vi": "<p>Thay số để kiểm tra (chương 02). Nếu ra một số bình thường thì đó là đáp án, dùng L'Hôpital lại thành sai (chương 09, lỗi ①).</p>"
+},
+"② a 근처에서 미분 가능한가?": {
+"en": "② Differentiable near a?",
+"zh": "② 在 a 附近可导吗？",
+"ja": "② a の近くで微分可能か？",
+"uz": "② a yaqinida hosilasi bormi?",
+"ru": "② Дифференцируемы ли вблизи a?",
+"vi": "② Có đạo hàm ở gần a không?"
+},
+"<p>확대하면 직선이어야 기울기가 있어요(03장). |x|처럼 뾰족한 점은 조심. a 그 자리는 빠져도 괜찮아요.</p>": {
+"en": "<p>There is a slope only if it looks straight when zoomed in (chapter 03). Watch out for sharp corners like |x|. The point a itself may be left out.</p>",
+"zh": "<p>放大后是直线才有斜率（第03章）。小心 |x| 这样的尖点。a 这一点本身可以除外。</p>",
+"ja": "<p>拡大して直線になってこそ傾きがあります（03章）。|x| のようなとがった点には注意。a そのものは除いてかまいません。</p>",
+"uz": "<p>Kattalashtirilganda toʻgʻri chiziq boʻlsagina qiyalik bor (03-bob). |x| kabi oʻtkir uchlardan ehtiyot boʻling. a nuqtaning oʻzi chiqarib tashlansa ham boʻladi.</p>",
+"ru": "<p>Наклон есть, только если при увеличении видна прямая (глава 03). Осторожно с острыми углами вроде |x|. Саму точку a можно исключить.</p>",
+"vi": "<p>Phóng to thấy thẳng thì mới có độ dốc (chương 03). Cẩn thận điểm nhọn như |x|. Riêng điểm a thì có thể bỏ qua.</p>"
+},
+"③ a 근처에서 g′(x) ≠ 0인가?": {
+"en": "③ Is g′(x) ≠ 0 near a?",
+"zh": "③ 在 a 附近 g′(x) ≠ 0 吗？",
+"ja": "③ a の近くで g′(x) ≠ 0 か？",
+"uz": "③ a yaqinida g′(x) ≠ 0 mi?",
+"ru": "③ Верно ли, что g′(x) ≠ 0 вблизи a?",
+"vi": "③ Gần a có g′(x) ≠ 0 không?"
+},
+"<p>분모의 기울기로 나누니까 0이면 안 돼요(04장). 이 조건을 무시하면 생기는 함정이 10장의 슈톨츠 반례예요.</p>": {
+"en": "<p>We divide by the slope of the denominator, so it must not be 0 (chapter 04). Ignore this and you fall into the trap of Stolz's counterexample in chapter 10.</p>",
+"zh": "<p>因为要除以分母的斜率，所以不能为 0（第04章）。忽视这个条件就会掉进第10章的施托尔茨反例陷阱。</p>",
+"ja": "<p>分母の傾きで割るので、0ではいけません（04章）。この条件を無視すると、10章のシュトルツの反例という落とし穴にはまります。</p>",
+"uz": "<p>Maxraj qiyaligiga boʻlamiz, shuning uchun u 0 boʻlmasligi kerak (04-bob). Bu shart eʼtiborsiz qolsa, 10-bobdagi Shtolts qarshi misoli tuzogʻiga tushasiz.</p>",
+"ru": "<p>Мы делим на наклон знаменателя, поэтому он не должен быть равен 0 (глава 04). Если забыть это условие, попадёте в ловушку контрпримера Штольца из главы 10.</p>",
+"vi": "<p>Ta chia cho độ dốc của mẫu nên nó không được bằng 0 (chương 04). Bỏ qua điều kiện này sẽ rơi vào bẫy phản ví dụ Stolz ở chương 10.</p>"
+},
+"④ lim f′(x)/g′(x)가 있는가?": {
+"en": "④ Does lim f′(x)/g′(x) exist?",
+"zh": "④ lim f′(x)/g′(x) 存在吗？",
+"ja": "④ lim f′(x)/g′(x) はあるか？",
+"uz": "④ lim f′(x)/g′(x) mavjudmi?",
+"ru": "④ Существует ли lim f′(x)/g′(x)?",
+"vi": "④ lim f′(x)/g′(x) có tồn tại không?"
+},
+"<p>미분한 비가 한 값(또는 ±∞)으로 가야 원래 극한과 같다고 말할 수 있어요. 진동하면 규칙은 아무 말도 안 해 줘요(10장).</p>": {
+"en": "<p>The differentiated ratio must settle on one value (or ±∞) before we can say it equals the original limit. If it oscillates, the rule tells us nothing (chapter 10).</p>",
+"zh": "<p>求导后的比必须趋向一个值（或 ±∞），才能说它等于原极限。若它振荡，法则就什么也不告诉我们（第10章）。</p>",
+"ja": "<p>微分した比が1つの値（または ±∞）に向かってこそ、元の極限と同じだと言えます。振動する場合、規則は何も教えてくれません（10章）。</p>",
+"uz": "<p>Hosilalar nisbati bitta qiymatga (yoki ±∞ ga) borsagina, u asl limitga teng deyish mumkin. Tebranib tursa, qoida hech narsa demaydi (10-bob).</p>",
+"ru": "<p>Отношение производных должно стремиться к одному числу (или к ±∞), лишь тогда оно равно исходному пределу. Если оно колеблется, правило ничего не говорит (глава 10).</p>",
+"vi": "<p>Tỉ số đạo hàm phải tiến tới một giá trị (hoặc ±∞) thì mới nói được là bằng giới hạn ban đầu. Nếu nó dao động, quy tắc không cho biết gì (chương 10).</p>"
+},
+"반복 적용": {
+"en": "Repeated use",
+"zh": "重复使用",
+"ja": "繰り返し適用",
+"uz": "Takror qoʻllash",
+"ru": "Повторное применение",
+"vi": "Áp dụng lặp lại"
+},
+"로피탈을 한 번 쓴 뒤에도 0/0 또는 ∞/∞이면, 조건을 다시 확인하고 한 번 더 쓰는 것.": {
+"en": "If it is still 0/0 or ∞/∞ after using L'Hôpital once, check the conditions again and use it once more.",
+"zh": "用过一次洛必达后若仍是 0/0 或 ∞/∞，再次检查条件并再用一次。",
+"ja": "ロピタルを1回使った後もまだ 0/0 または ∞/∞ なら、条件をもう一度確かめてもう1回使うこと。",
+"uz": "Lopital bir marta qoʻllangach ham 0/0 yoki ∞/∞ boʻlsa, shartlarni qayta tekshirib, yana bir marta qoʻllash.",
+"ru": "Если после одного применения правила Лопиталя снова 0/0 или ∞/∞, ещё раз проверить условия и применить его снова.",
+"vi": "Nếu sau một lần dùng L'Hôpital vẫn là 0/0 hoặc ∞/∞, kiểm tra lại điều kiện rồi dùng thêm một lần."
+},
+"분자와 분모가 함께 끝없이 커지는 부정형. 로피탈을 0/0과 같은 절차로 쓸 수 있다.": {
+"en": "An indeterminate form in which top and bottom both grow without end. L'Hôpital works here by the same steps as for 0/0.",
+"zh": "分子和分母一起无限增大的不定式。可以用与 0/0 相同的步骤使用洛必达。",
+"ja": "分子と分母がともに限りなく大きくなる不定形。0/0 と同じ手順でロピタルを使える。",
+"uz": "Surat va maxraj birga cheksiz oʻsadigan noaniqlik. Lopitalni 0/0 dagi kabi qoʻllash mumkin.",
+"ru": "Неопределённость, в которой числитель и знаменатель вместе неограниченно растут. Правило Лопиталя применяют так же, как для 0/0.",
+"vi": "Dạng vô định trong đó tử và mẫu cùng tăng vô hạn. Có thể dùng L'Hôpital theo đúng các bước như với 0/0."
+},
+"변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰": {
+"en": "Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"zh": "先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ja": "変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"uz": "Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ru": "Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"vi": "Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰"
+},
+"<b>무엇을:</b> 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ 같은 부정형을 0/0이나 ∞/∞로 바꾼 뒤 로피탈을 쓰는 방법을 배웁니다.": {
+"en": "<b>What:</b> Learn to turn indeterminate forms such as 0·∞, 1^∞, ∞−∞, 0⁰ and ∞⁰ into 0/0 or ∞/∞ and then use L'Hôpital.",
+"zh": "<b>学什么：</b>学习把 0·∞、1^∞、∞−∞、0⁰、∞⁰ 等不定式化为 0/0 或 ∞/∞ 后再使用洛必达的方法。",
+"ja": "<b>何を:</b> 0·∞、1^∞、∞−∞、0⁰、∞⁰ のような不定形を 0/0 か ∞/∞ に変えてからロピタルを使う方法を学びます。",
+"uz": "<b>Nimani:</b> 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ kabi noaniqliklarni 0/0 yoki ∞/∞ ga keltirib, keyin Lopitalni qoʻllashni oʻrganamiz.",
+"ru": "<b>Что:</b> учимся сводить неопределённости 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ к 0/0 или ∞/∞ и затем применять правило Лопиталя.",
+"vi": "<b>Cái gì:</b> Học cách đưa các dạng vô định như 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ về 0/0 hoặc ∞/∞ rồi dùng L'Hôpital."
+},
+"원래 이름: 0⁰ · ∞⁰": {
+"en": "Original name: 0⁰ · ∞⁰",
+"zh": "原名：0⁰ · ∞⁰",
+"ja": "元の名前: 0⁰ · ∞⁰",
+"uz": "Asl nomi: 0⁰ · ∞⁰",
+"ru": "Исходное название: 0⁰ · ∞⁰",
+"vi": "Tên gốc: 0⁰ · ∞⁰"
+},
+"<b>작은 수의 작은 제곱</b>": {
+"en": "<b>A small power of a small number</b>",
+"zh": "<b>小数的小次幂</b>",
+"ja": "<b>小さな数の小さな乗</b>",
+"uz": "<b>Kichik sonning kichik darajasi</b>",
+"ru": "<b>Малая степень малого числа</b>",
+"vi": "<b>Lũy thừa nhỏ của số nhỏ</b>"
+},
+"거듭제곱 꼴 부정형 — 로그 옷으로 풀면 xˣ → 1": {
+"en": "Power-type indeterminate form — solved with the logarithm costume, xˣ → 1",
+"zh": "幂型不定式 — 穿上对数的衣服来解，xˣ → 1",
+"ja": "累乗の形の不定形 — 対数の衣装で解くと xˣ → 1",
+"uz": "Daraja koʻrinishidagi noaniqlik — logarifm kiyimi bilan yechilsa, xˣ → 1",
+"ru": "Степенная неопределённость — в наряде логарифма xˣ → 1",
+"vi": "Dạng vô định lũy thừa — mặc áo lôgarit vào thì xˣ → 1"
+},
+"변신 규칙: 0 × ∞는 「하나를 1/(그것)으로 내려 보내기」, 1^∞·0⁰·∞⁰(거듭제곱 꼴 셋)은 「ln을 씌워 지수를 끌어내리기」, ∞ − ∞는 「통분해서 하나의 분수로」.": {
+"en": "Rules for changing form: for 0 × ∞, \"send one factor down as 1/(itself)\"; for 1^∞, 0⁰ and ∞⁰ (the three power forms), \"take ln and bring the exponent down\"; for ∞ − ∞, \"combine into one fraction over a common denominator\".",
+"zh": "变形规则：0 × ∞ 是“把其中一个化为 1/(它) 放到分母”；1^∞·0⁰·∞⁰（三种幂型）是“取 ln 把指数拉下来”；∞ − ∞ 是“通分合成一个分数”。",
+"ja": "変身の規則: 0 × ∞ は「片方を 1/(それ) として下ろす」、1^∞·0⁰·∞⁰（累乗の形3つ）は「ln をかけて指数を下ろす」、∞ − ∞ は「通分して1つの分数に」。",
+"uz": "Oʻzgartirish qoidalari: 0 × ∞ uchun «birini 1/(oʻzi) qilib pastga tushirish», 1^∞, 0⁰, ∞⁰ (uchta daraja koʻrinishi) uchun «ln olib, koʻrsatkichni pastga tushirish», ∞ − ∞ uchun «umumiy maxrajga keltirib, bitta kasr qilish».",
+"ru": "Правила преобразования: для 0 × ∞ — «отправить один множитель вниз как 1/(он сам)»; для 1^∞, 0⁰, ∞⁰ (три степенных вида) — «взять ln и спустить показатель»; для ∞ − ∞ — «привести к общему знаменателю, к одной дроби».",
+"vi": "Quy tắc biến đổi: 0 × ∞ thì “đưa một thừa số xuống mẫu dưới dạng 1/(chính nó)”; 1^∞, 0⁰, ∞⁰ (ba dạng lũy thừa) thì “lấy ln để hạ số mũ”; ∞ − ∞ thì “quy đồng thành một phân số”."
+},
+"4단계 · 0⁰과 ∞⁰ — 거듭제곱 꼴은 모두 로그 옷": {
+"en": "Step 4 · 0⁰ and ∞⁰ — every power form wears the logarithm costume",
+"zh": "第 4 步 · 0⁰ 与 ∞⁰ — 幂型都穿对数的衣服",
+"ja": "第4段階 · 0⁰ と ∞⁰ — 累乗の形はみな対数の衣装",
+"uz": "4-bosqich · 0⁰ va ∞⁰ — barcha daraja koʻrinishlari logarifm kiyimida",
+"ru": "Шаг 4 · 0⁰ и ∞⁰ — все степенные виды надевают наряд логарифма",
+"vi": "Bước 4 · 0⁰ và ∞⁰ — mọi dạng lũy thừa đều mặc áo lôgarit"
+},
+"방법: ln 씌우기 → 0·∞ → 분수": {
+"en": "Method: take ln → 0·∞ → fraction",
+"zh": "方法：取 ln → 0·∞ → 分数",
+"ja": "方法: ln をかける → 0·∞ → 分数",
+"uz": "Usul: ln olish → 0·∞ → kasr",
+"ru": "Способ: берём ln → 0·∞ → дробь",
+"vi": "Phương pháp: lấy ln → 0·∞ → phân số"
+},
+"일상: 0에 가까운 수의 0에 가까운 제곱": {
+"en": "Everyday: a near-zero power of a near-zero number",
+"zh": "生活：接近0的数的接近0次幂",
+"ja": "日常: 0に近い数の、0に近い乗",
+"uz": "Hayot: 0 ga yaqin sonning 0 ga yaqin darajasi",
+"ru": "В жизни: почти нулевая степень почти нулевого числа",
+"vi": "Đời thường: lũy thừa gần 0 của một số gần 0"
+},
+"<b>상황 질문</b> — 0의 0제곱은 0일까요, 1일까요? 「0을 몇 번 곱해도 0」과 「무엇이든 0제곱은 1」이 서로 맞서요. 이번에도 경주일까요?": {
+"en": "<b>Situation question</b> — Is 0 to the power 0 equal to 0 or 1? \"Multiplying 0 any number of times gives 0\" clashes with \"anything to the power 0 is 1\". Is this another race?",
+"zh": "<b>情境提问</b> — 0 的 0 次方是 0 还是 1？“0 乘多少次都是 0”与“任何数的 0 次方都是 1”互相对立。这次也是一场赛跑吗？",
+"ja": "<b>状況の問い</b> — 0の0乗は0でしょうか、1でしょうか？「0は何回掛けても0」と「何でも0乗は1」がぶつかります。今回も競走でしょうか？",
+"uz": "<b>Vaziyat savoli</b> — 0 ning 0-darajasi 0 mi yoki 1 mi? «0 ni necha marta koʻpaytirsang ham 0» va «har qanday sonning 0-darajasi 1» bir-biriga zid. Bu safar ham poygami?",
+"ru": "<b>Вопрос к ситуации</b> — 0 в степени 0 — это 0 или 1? «Сколько ни умножай 0, будет 0» спорит с «любое число в степени 0 равно 1». Снова гонка?",
+"vi": "<b>Câu hỏi tình huống</b> — 0 mũ 0 bằng 0 hay 1? “0 nhân bao nhiêu lần cũng là 0” đối đầu với “số nào mũ 0 cũng là 1”. Lần này cũng là cuộc đua sao?"
+},
+"<b>문제 상황:</b> lim (x→0⁺) xˣ, lim (x→∞) x^(1/x)를 구하고 싶어요.": {
+"en": "<b>Problem situation:</b> I want to find lim (x→0⁺) xˣ and lim (x→∞) x^(1/x).",
+"zh": "<b>问题情境：</b>想求 lim (x→0⁺) xˣ 和 lim (x→∞) x^(1/x)。",
+"ja": "<b>問題の状況:</b> lim (x→0⁺) xˣ と lim (x→∞) x^(1/x) を求めたい。",
+"uz": "<b>Muammo:</b> lim (x→0⁺) xˣ va lim (x→∞) x^(1/x) ni topmoqchimiz.",
+"ru": "<b>Исходная задача:</b> хотим найти lim (x→0⁺) xˣ и lim (x→∞) x^(1/x).",
+"vi": "<b>Tình huống:</b> Muốn tìm lim (x→0⁺) xˣ và lim (x→∞) x^(1/x)."
+},
+"<b>앞 방법의 한계:</b> 대입하면 0⁰, ∞⁰. 밑과 지수가 서로 반대 방향으로 끌어당겨서 부정형이에요. 거듭제곱이라 로피탈을 바로 쓸 수 없어요.": {
+"en": "<b>Limit of the previous method:</b> Substituting gives 0⁰ and ∞⁰. The base and the exponent pull in opposite directions, so these are indeterminate. They are powers, so L'Hôpital cannot be used directly.",
+"zh": "<b>之前方法的局限：</b>直接代入得 0⁰、∞⁰。底数和指数朝相反方向拉，所以是不定式。因为是幂，不能直接使用洛必达。",
+"ja": "<b>前の方法の限界:</b> 代入すると 0⁰、∞⁰。底と指数が互いに反対の方向へ引っ張るので不定形です。累乗なのでロピタルをすぐには使えません。",
+"uz": "<b>Oldingi usulning chegarasi:</b> oʻrniga qoʻysak 0⁰, ∞⁰. Asos va koʻrsatkich qarama-qarshi tomonga tortadi, shuning uchun noaniqlik. Daraja boʻlgani uchun Lopitalni toʻgʻridan-toʻgʻri qoʻllab boʻlmaydi.",
+"ru": "<b>Ограничение прежнего способа:</b> при подстановке получаем 0⁰ и ∞⁰. Основание и показатель тянут в разные стороны, поэтому это неопределённость. Это степени, и сразу применить правило Лопиталя нельзя.",
+"vi": "<b>Hạn chế của cách trước:</b> Thay số được 0⁰, ∞⁰. Cơ số và số mũ kéo về hai phía ngược nhau nên là dạng vô định. Vì là lũy thừa nên chưa dùng L'Hôpital ngay được."
+},
+"<b>해법:</b> 2단계(1^∞)와 똑같이 ln을 씌워요: ln(xˣ) = x · ln x → 0 (1단계 줄다리기), 그래서 xˣ → e⁰ = 1. ln(x^(1/x)) = ln x / x → 0 (07장), 그래서 x^(1/x) → 1.": {
+"en": "<b>Solution:</b> Take ln exactly as in Step 2 (1^∞): ln(xˣ) = x · ln x → 0 (the tug-of-war of Step 1), so xˣ → e⁰ = 1. ln(x^(1/x)) = ln x / x → 0 (chapter 07), so x^(1/x) → 1.",
+"zh": "<b>解法：</b>与第2步（1^∞）一样取 ln：ln(xˣ) = x · ln x → 0（第1步的拔河），所以 xˣ → e⁰ = 1。ln(x^(1/x)) = ln x / x → 0（第07章），所以 x^(1/x) → 1。",
+"ja": "<b>解法:</b> 第2段階（1^∞）と同じように ln をかけます: ln(xˣ) = x · ln x → 0（第1段階の綱引き）、だから xˣ → e⁰ = 1。ln(x^(1/x)) = ln x / x → 0（07章）、だから x^(1/x) → 1。",
+"uz": "<b>Yechim:</b> 2-bosqichdagi (1^∞) kabi ln olamiz: ln(xˣ) = x · ln x → 0 (1-bosqichdagi arqon tortish), demak xˣ → e⁰ = 1. ln(x^(1/x)) = ln x / x → 0 (07-bob), demak x^(1/x) → 1.",
+"ru": "<b>Решение:</b> берём ln, как на шаге 2 (1^∞): ln(xˣ) = x · ln x → 0 (перетягивание каната из шага 1), поэтому xˣ → e⁰ = 1. ln(x^(1/x)) = ln x / x → 0 (глава 07), поэтому x^(1/x) → 1.",
+"vi": "<b>Cách giải:</b> Lấy ln giống Bước 2 (1^∞): ln(xˣ) = x · ln x → 0 (trò kéo co ở Bước 1), nên xˣ → e⁰ = 1. ln(x^(1/x)) = ln x / x → 0 (chương 07), nên x^(1/x) → 1."
+},
+"<b>쉽게 말하면</b> — 거듭제곱 꼴 셋(1^∞, 0⁰, ∞⁰)은 모두 같은 옷, 로그 옷을 입는다.": {
+"en": "<b>Simply put</b> — the three power forms (1^∞, 0⁰, ∞⁰) all wear the same costume, the logarithm costume.",
+"zh": "<b>简单说</b> — 三种幂型（1^∞、0⁰、∞⁰）都穿同一种衣服：对数的衣服。",
+"ja": "<b>簡単に言うと</b> — 累乗の形3つ（1^∞、0⁰、∞⁰）は、みな同じ衣装、対数の衣装を着る。",
+"uz": "<b>Oddiy qilib aytganda</b> — uchta daraja koʻrinishi (1^∞, 0⁰, ∞⁰) bir xil kiyim, logarifm kiyimini kiyadi.",
+"ru": "<b>Проще говоря</b> — все три степенных вида (1^∞, 0⁰, ∞⁰) надевают один и тот же наряд: логарифм.",
+"vi": "<b>Nói đơn giản</b> — ba dạng lũy thừa (1^∞, 0⁰, ∞⁰) đều mặc cùng một chiếc áo: áo lôgarit."
+},
+"xˣ에 ln을 씌우면 왜 x · ln x가 돼요?": {
+"en": "Why does taking ln of xˣ give x · ln x?",
+"zh": "为什么对 xˣ 取 ln 就得到 x · ln x？",
+"ja": "xˣ に ln をかけると、なぜ x · ln x になるんですか？",
+"uz": "xˣ dan ln olinsa, nega x · ln x boʻladi?",
+"ru": "Почему ln от xˣ равен x · ln x?",
+"vi": "Vì sao lấy ln của xˣ lại được x · ln x?"
+},
+"<b>학교 수학으로 보면:</b> 고등학교 로그: ln(aᵇ) = b · ln a. 여기서 a = x, b = x.": {
+"en": "<b>Seen through school math:</b> high-school logarithms: ln(aᵇ) = b · ln a. Here a = x and b = x.",
+"zh": "<b>用学校数学来看：</b>高中对数：ln(aᵇ) = b · ln a。这里 a = x，b = x。",
+"ja": "<b>学校の数学で見ると:</b> 高校の対数: ln(aᵇ) = b · ln a。ここでは a = x、b = x。",
+"uz": "<b>Maktab matematikasi bilan:</b> logarifm: ln(aᵇ) = b · ln a. Bu yerda a = x, b = x.",
+"ru": "<b>С точки зрения школьной математики:</b> логарифм: ln(aᵇ) = b · ln a. Здесь a = x, b = x.",
+"vi": "<b>Nhìn theo toán phổ thông:</b> lôgarit: ln(aᵇ) = b · ln a. Ở đây a = x, b = x."
+},
+"구하려는 값. 0⁰ 꼴": {
+"en": "The value we want. A 0⁰ form",
+"zh": "要求的值。0⁰ 形式",
+"ja": "求めたい値。0⁰ の形",
+"uz": "Topilishi kerak boʻlgan qiymat. 0⁰ koʻrinishi",
+"ru": "Искомое значение. Вид 0⁰",
+"vi": "Giá trị cần tìm. Dạng 0⁰"
+},
+"지수 x를 앞으로 끌어내림. 0 × (−∞) 꼴 → 1단계와 같은 줄다리기": {
+"en": "Bring the exponent x to the front. A 0 × (−∞) form → the same tug-of-war as Step 1",
+"zh": "把指数 x 拉到前面。0 × (−∞) 形式 → 与第1步相同的拔河",
+"ja": "指数 x を前に下ろす。0 × (−∞) の形 → 第1段階と同じ綱引き",
+"uz": "Koʻrsatkich x ni oldinga oʻtkazamiz. 0 × (−∞) koʻrinishi → 1-bosqichdagi arqon tortish",
+"ru": "Выносим показатель x вперёд. Вид 0 × (−∞) → то же перетягивание каната, что на шаге 1",
+"vi": "Đưa số mũ x ra trước. Dạng 0 × (−∞) → trò kéo co như Bước 1"
+},
+"x · ln x → 0 (1단계 결과)": {
+"en": "x · ln x → 0 (result of Step 1)",
+"zh": "x · ln x → 0（第1步的结果）",
+"ja": "x · ln x → 0（第1段階の結果）",
+"uz": "x · ln x → 0 (1-bosqich natijasi)",
+"ru": "x · ln x → 0 (результат шага 1)",
+"vi": "x · ln x → 0 (kết quả Bước 1)"
+},
+"ln A가 0으로 가니 A는 1로": {
+"en": "ln A goes to 0, so A goes to 1",
+"zh": "ln A 趋向 0，所以 A 趋向 1",
+"ja": "ln A が0に向かうので A は1へ",
+"uz": "ln A 0 ga borgani uchun A 1 ga boradi",
+"ru": "ln A стремится к 0, поэтому A стремится к 1",
+"vi": "ln A tiến tới 0 nên A tiến tới 1"
+},
+"x = 0.001: 0.993 → 1로 다가가요": {
+"en": "x = 0.001: 0.993 → getting close to 1",
+"zh": "x = 0.001：0.993 → 趋近 1",
+"ja": "x = 0.001: 0.993 → 1に近づきます",
+"uz": "x = 0.001: 0.993 → 1 ga yaqinlashadi",
+"ru": "x = 0.001: 0.993 → приближается к 1",
+"vi": "x = 0.001: 0.993 → tiến gần 1"
+},
+"∞⁰도 같은 방법: x = 10이면 10^(1/10) = 1.259, x = 1000이면 1.0069 → 1": {
+"en": "∞⁰ works the same way: for x = 10, 10^(1/10) = 1.259; for x = 1000, 1.0069 → 1",
+"zh": "∞⁰ 也用同样方法：x = 10 时 10^(1/10) = 1.259，x = 1000 时 1.0069 → 1",
+"ja": "∞⁰ も同じ方法: x = 10 なら 10^(1/10) = 1.259、x = 1000 なら 1.0069 → 1",
+"uz": "∞⁰ ham shunday: x = 10 da 10^(1/10) = 1.259, x = 1000 da 1.0069 → 1",
+"ru": "∞⁰ решается так же: при x = 10 получаем 10^(1/10) = 1.259, при x = 1000 — 1.0069 → 1",
+"vi": "∞⁰ cũng vậy: x = 10 thì 10^(1/10) = 1.259, x = 1000 thì 1.0069 → 1"
+},
+"0도 1도 아니고… 아, 0⁰ 꼴은 「1로 다가가는」 경주였네요. 0을 몇 번 곱해도 0이라는 건 지수가 고정됐을 때 이야기구나!": {
+"en": "Not simply 0, not simply 1... ah, this 0⁰ was a race that approaches 1. \"Multiplying 0 any number of times gives 0\" is about a fixed exponent!",
+"zh": "不能直接说是 0 或 1……啊，这个 0⁰ 是“趋近 1”的赛跑。“0 乘多少次都是 0”说的是指数固定的时候！",
+"ja": "すぐに0とも1とも言えなくて…あ、この 0⁰ は「1に近づく」競走だったんですね。0は何回掛けても0というのは、指数が固定のときの話なんだ！",
+"uz": "Darrov 0 ham, 1 ham emas… ha, bu 0⁰ «1 ga yaqinlashadigan» poyga ekan. «0 ni necha marta koʻpaytirsang ham 0» degani koʻrsatkich oʻzgarmas boʻlgandagi gap ekan!",
+"ru": "Не сразу 0 и не сразу 1… а, это 0⁰ — гонка, которая приближается к 1. «Сколько ни умножай 0, будет 0» верно, когда показатель постоянный!",
+"vi": "Không phải cứ là 0 hay 1… à, 0⁰ này là cuộc đua “tiến gần 1”. “0 nhân bao nhiêu lần cũng là 0” là nói khi số mũ cố định!"
+},
+"아주 작은 수를 아주 작은 횟수만큼 곱하면? 「작은 수」 쪽은 값을 0으로, 「작은 횟수」 쪽은 값을 1로 끌어당기는 줄다리기예요.": {
+"en": "What if you multiply a tiny number a tiny number of times? The \"tiny number\" pulls the value toward 0 and the \"tiny number of times\" pulls it toward 1. It is a tug-of-war.",
+"zh": "把很小的数乘上很少的次数会怎样？“小的数”把值拉向 0，“少的次数”把值拉向 1，这是一场拔河。",
+"ja": "とても小さな数を、とても少ない回数だけ掛けると？「小さな数」は値を0へ、「少ない回数」は値を1へ引っ張る綱引きです。",
+"uz": "Juda kichik sonni juda kam marta koʻpaytirsak-chi? «Kichik son» qiymatni 0 ga, «kam marta» esa 1 ga tortadi. Bu arqon tortish.",
+"ru": "А если умножить очень малое число очень малое количество раз? «Малое число» тянет значение к 0, «малое количество раз» — к 1. Это перетягивание каната.",
+"vi": "Nếu nhân một số rất nhỏ với số lần rất ít thì sao? “Số nhỏ” kéo giá trị về 0, “số lần ít” kéo về 1. Đó là trò kéo co."
+},
+"xˣ (x → 0⁺)은 0⁰ 꼴, x^(1/x) (x → ∞)는 ∞⁰ 꼴이에요. 둘 다 ln을 씌우면 0 × ∞ 또는 ∞/∞ 꼴이 되고, 결과는 모두 1이에요. 다만 0⁰, ∞⁰ 꼴이라고 언제나 1은 아니에요. 식마다 로그를 씌워 계산해야 해요.": {
+"en": "xˣ (x → 0⁺) is a 0⁰ form and x^(1/x) (x → ∞) is an ∞⁰ form. Taking ln turns both into 0 × ∞ or ∞/∞, and both results are 1. But 0⁰ and ∞⁰ are not always 1. You have to take the logarithm and calculate each time.",
+"zh": "xˣ (x → 0⁺) 是 0⁰ 型，x^(1/x) (x → ∞) 是 ∞⁰ 型。两者取 ln 后都变成 0 × ∞ 或 ∞/∞ 型，结果都是 1。但 0⁰、∞⁰ 型并不总是 1，每个式子都要取对数来计算。",
+"ja": "xˣ (x → 0⁺) は 0⁰ の形、x^(1/x) (x → ∞) は ∞⁰ の形です。どちらも ln をかけると 0 × ∞ か ∞/∞ の形になり、結果はどちらも1です。ただし 0⁰、∞⁰ の形がいつも1とは限りません。式ごとに対数をかけて計算します。",
+"uz": "xˣ (x → 0⁺) 0⁰ koʻrinishi, x^(1/x) (x → ∞) esa ∞⁰ koʻrinishi. Ikkalasidan ln olinsa, 0 × ∞ yoki ∞/∞ boʻladi va natija ikkalasida ham 1. Lekin 0⁰, ∞⁰ har doim ham 1 emas. Har bir ifodada logarifm olib hisoblash kerak.",
+"ru": "xˣ (x → 0⁺) — это вид 0⁰, а x^(1/x) (x → ∞) — вид ∞⁰. После ln оба превращаются в 0 × ∞ или ∞/∞, и оба результата равны 1. Но 0⁰ и ∞⁰ не всегда дают 1: каждый раз нужно брать логарифм и считать.",
+"vi": "xˣ (x → 0⁺) là dạng 0⁰, x^(1/x) (x → ∞) là dạng ∞⁰. Lấy ln thì cả hai thành 0 × ∞ hoặc ∞/∞, và kết quả đều là 1. Nhưng 0⁰, ∞⁰ không phải lúc nào cũng bằng 1. Mỗi biểu thức đều phải lấy lôgarit rồi tính."
+},
+"표에서 x를 0에 가깝게 해 보세요. xˣ는 0으로 갈까요, 1로 갈까요?": {
+"en": "Bring x closer to 0 in the table. Does xˣ go to 0 or to 1?",
+"zh": "在表中让 x 更接近 0。xˣ 会趋向 0，还是趋向 1？",
+"ja": "表で x を0に近づけてみてください。xˣ は0へ行くでしょうか、1へ行くでしょうか？",
+"uz": "Jadvalda x ni 0 ga yaqinlashtiring. xˣ 0 ga boradimi yoki 1 ga?",
+"ru": "Приблизьте x к 0 в таблице. К чему идёт xˣ: к 0 или к 1?",
+"vi": "Hãy cho x gần 0 hơn trong bảng. xˣ đi về 0 hay về 1?"
+},
+"0⁰은 0이죠! 0을 곱하니까요!": {
+"en": "0⁰ is 0, of course! You're multiplying 0!",
+"zh": "0⁰ 当然是 0！因为乘的是 0！",
+"ja": "0⁰ は0ですよ！0を掛けるんですから！",
+"uz": "0⁰ bu 0-da! Axir 0 ni koʻpaytiryapmiz!",
+"ru": "0⁰ — это 0! Мы же умножаем 0!",
+"vi": "0⁰ là 0 chứ! Vì nhân số 0 mà!"
+},
+"지수도 0으로 가잖아. 0제곱은 1이라는 힘도 있어. 경주야. 표를 봐.": {
+"en": "The exponent goes to 0 too. \"Power 0 gives 1\" also has its pull. It's a race. Look at the table.",
+"zh": "指数也趋向 0 呀。“0 次方是 1”也有它的力量。这是赛跑，看表。",
+"ja": "指数も0に向かうだろ。0乗は1という力もある。競走だよ。表を見て。",
+"uz": "Koʻrsatkich ham 0 ga boradi-ku. «0-daraja 1 ga teng» degan kuch ham bor. Bu poyga. Jadvalga qara.",
+"ru": "Показатель тоже стремится к 0. Есть и сила «нулевая степень равна 1». Это гонка. Смотри таблицу.",
+"vi": "Số mũ cũng tiến về 0 mà. Còn có lực “mũ 0 bằng 1” nữa. Đây là cuộc đua. Nhìn bảng đi."
+},
+"0⁰ 표 — xˣ (오른쪽에서 다가가기)": {
+"en": "0⁰ table — xˣ (approaching from the right)",
+"zh": "0⁰ 表 — xˣ（从右侧趋近）",
+"ja": "0⁰ の表 — xˣ（右から近づく）",
+"uz": "0⁰ jadvali — xˣ (oʻngdan yaqinlashish)",
+"ru": "Таблица 0⁰ — xˣ (приближаемся справа)",
+"vi": "Bảng 0⁰ — xˣ (tiến đến từ bên phải)"
+},
+"x = 0.1: 0.794, 0.01: 0.955, 0.001: 0.993. 1로 모여요.": {
+"en": "x = 0.1: 0.794, 0.01: 0.955, 0.001: 0.993. They gather at 1.",
+"zh": "x = 0.1：0.794，0.01：0.955，0.001：0.993。逐渐趋向 1。",
+"ja": "x = 0.1: 0.794、0.01: 0.955、0.001: 0.993。1に集まります。",
+"uz": "x = 0.1: 0.794, 0.01: 0.955, 0.001: 0.993. 1 ga yigʻiladi.",
+"ru": "x = 0.1: 0.794, 0.01: 0.955, 0.001: 0.993. Собираются к 1.",
+"vi": "x = 0.1: 0.794, 0.01: 0.955, 0.001: 0.993. Dồn về 1."
+},
+"ln을 씌우면 x · ln x — 1단계의 줄다리기. 그 극한 0이 지수로 올라가 e⁰ = 1.": {
+"en": "Taking ln gives x · ln x — the tug-of-war of Step 1. Its limit 0 goes up into the exponent: e⁰ = 1.",
+"zh": "取 ln 得 x · ln x — 第1步的拔河。其极限 0 回到指数上，e⁰ = 1。",
+"ja": "ln をかけると x · ln x — 第1段階の綱引き。その極限0が指数に上がって e⁰ = 1。",
+"uz": "ln olinsa x · ln x — 1-bosqichdagi arqon tortish. Uning limiti 0 koʻrsatkichga chiqadi: e⁰ = 1.",
+"ru": "Берём ln и получаем x · ln x — перетягивание каната из шага 1. Его предел 0 уходит в показатель: e⁰ = 1.",
+"vi": "Lấy ln được x · ln x — trò kéo co ở Bước 1. Giới hạn 0 của nó lên làm số mũ: e⁰ = 1."
+},
+"∞⁰ 꼴 x^(1/x)도 ln을 씌우면 ln x / x → 0 (07장) → 1.": {
+"en": "For the ∞⁰ form x^(1/x), taking ln gives ln x / x → 0 (chapter 07) → 1.",
+"zh": "∞⁰ 型的 x^(1/x) 取 ln 后也得 ln x / x → 0（第07章）→ 1。",
+"ja": "∞⁰ の形 x^(1/x) も ln をかけると ln x / x → 0（07章）→ 1。",
+"uz": "∞⁰ koʻrinishidagi x^(1/x) dan ham ln olinsa, ln x / x → 0 (07-bob) → 1.",
+"ru": "Для вида ∞⁰, x^(1/x), после ln получаем ln x / x → 0 (глава 07) → 1.",
+"vi": "Dạng ∞⁰ x^(1/x) lấy ln cũng được ln x / x → 0 (chương 07) → 1."
+},
+"변신 정리: 1^∞, 0⁰, ∞⁰ 거듭제곱 꼴 셋은 모두 「ln 씌우기 → 분수 → 로피탈 → 마지막에 e^(결과)」.": {
+"en": "Summary: all three power forms 1^∞, 0⁰, ∞⁰ go \"take ln → fraction → L'Hôpital → finally e^(result)\".",
+"zh": "变形小结：三种幂型 1^∞、0⁰、∞⁰ 都是“取 ln → 分数 → 洛必达 → 最后 e^(结果)”。",
+"ja": "変身のまとめ: 1^∞、0⁰、∞⁰ の累乗の形3つは、すべて「ln をかける → 分数 → ロピタル → 最後に e^(結果)」。",
+"uz": "Xulosa: uchala daraja koʻrinishi 1^∞, 0⁰, ∞⁰ uchun «ln olish → kasr → Lopital → oxirida e^(natija)».",
+"ru": "Итог: все три степенных вида 1^∞, 0⁰, ∞⁰ решаются так: «берём ln → дробь → Лопиталь → в конце e^(результат)».",
+"vi": "Tóm lại: cả ba dạng lũy thừa 1^∞, 0⁰, ∞⁰ đều “lấy ln → phân số → L'Hôpital → cuối cùng e^(kết quả)”."
+},
+"<b>이 단계의 한계</b> — 이 페이지에서는 결과가 1인 예만 봤어요. 0⁰ 꼴이라도 x^(1/ln x) (x → 0⁺)처럼 e가 나오는 식도 있어요. 꼴만 보고 답을 정하지 말고 매번 로그를 씌워 계산해요.": {
+"en": "<b>Limit of this step</b> — This page only showed examples whose result is 1. Some 0⁰ forms, such as x^(1/ln x) (x → 0⁺), give e. Don't decide from the form alone; take the logarithm and calculate every time.",
+"zh": "<b>本步骤的局限</b> — 本页只看了结果为 1 的例子。有些 0⁰ 型，如 x^(1/ln x) (x → 0⁺)，结果是 e。不要只看形式就定答案，每次都要取对数计算。",
+"ja": "<b>この段階の限界</b> — このページでは結果が1の例だけを見ました。0⁰ の形でも x^(1/ln x) (x → 0⁺) のように e になる式もあります。形だけで答えを決めず、毎回対数をかけて計算します。",
+"uz": "<b>Bu bosqichning chegarasi</b> — bu sahifada faqat natijasi 1 boʻlgan misollarni koʻrdik. x^(1/ln x) (x → 0⁺) kabi 0⁰ koʻrinishida e chiqadigan ifodalar ham bor. Faqat koʻrinishiga qarab javob bermang, har safar logarifm olib hisoblang.",
+"ru": "<b>Ограничение этого шага</b> — на этой странице были только примеры с результатом 1. Бывают и виды 0⁰, например x^(1/ln x) (x → 0⁺), которые дают e. Не решайте по одному виду, каждый раз берите логарифм и считайте.",
+"vi": "<b>Hạn chế của bước này</b> — Trang này chỉ xem các ví dụ có kết quả 1. Cũng có dạng 0⁰ như x^(1/ln x) (x → 0⁺) cho ra e. Đừng chỉ nhìn dạng mà kết luận, hãy lấy lôgarit và tính mỗi lần."
+},
+"<b>박사의 해석</b> — 부정형 일곱 가지(0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰)는 결국 두 가지 옷으로 정리돼요. 곱·차는 분수 옷, 거듭제곱은 로그 옷. 옷만 맞게 입히면 로피탈 무대에 설 수 있어요.": {
+"en": "<b>The Doctor's reading</b> — The seven indeterminate forms (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) come down to two costumes: products and differences wear the fraction costume, powers wear the logarithm costume. Dress them correctly and they can step onto the L'Hôpital stage.",
+"zh": "<b>博士的解读</b> — 七种不定式（0/0、∞/∞、0·∞、∞−∞、1^∞、0⁰、∞⁰）最终归为两种衣服：乘积与差穿分数的衣服，幂穿对数的衣服。穿对了，就能登上洛必达的舞台。",
+"ja": "<b>博士の解釈</b> — 不定形7つ（0/0、∞/∞、0·∞、∞−∞、1^∞、0⁰、∞⁰）は、結局2種類の衣装に整理できます。積と差は分数の衣装、累乗は対数の衣装。衣装さえ正しく着せれば、ロピタルの舞台に立てます。",
+"uz": "<b>Doktorning izohi</b> — Yettita noaniqlik (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) oxir-oqibat ikki xil kiyimga keladi: koʻpaytma va ayirma kasr kiyimida, daraja logarifm kiyimida. Kiyimi toʻgʻri boʻlsa, Lopital sahnasiga chiqa oladi.",
+"ru": "<b>Комментарий Доктора</b> — Семь неопределённостей (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) сводятся к двум нарядам: произведения и разности надевают дробный наряд, степени — логарифм. Если одеть их правильно, они смогут выйти на сцену Лопиталя.",
+"vi": "<b>Diễn giải của Tiến sĩ</b> — Bảy dạng vô định (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) rốt cuộc chỉ cần hai loại áo: tích và hiệu mặc áo phân số, lũy thừa mặc áo lôgarit. Mặc đúng áo thì lên được sân khấu L'Hôpital."
+},
+"<small>4단계</small><b>0⁰·∞⁰ 부정형</b>": {
+"en": "<small>Step 4</small><b>0⁰·∞⁰ indeterminate forms</b>",
+"zh": "<small>第4步</small><b>0⁰·∞⁰ 不定式</b>",
+"ja": "<small>第4段階</small><b>0⁰·∞⁰ の不定形</b>",
+"uz": "<small>4-bosqich</small><b>0⁰·∞⁰ noaniqligi</b>",
+"ru": "<small>Шаг 4</small><b>Неопределённости 0⁰·∞⁰</b>",
+"vi": "<small>Bước 4</small><b>Dạng vô định 0⁰·∞⁰</b>"
+},
+"부정형 일곱 가지(0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰)는 결국 두 가지 옷으로 정리돼요. 곱·차는 분수 옷, 거듭제곱은 로그 옷. 옷만 맞게 입히면 로피탈 무대에 설 수 있어요.": {
+"en": "The seven indeterminate forms (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) come down to two costumes: products and differences wear the fraction costume, powers wear the logarithm costume. Dress them correctly and they can step onto the L'Hôpital stage.",
+"zh": "七种不定式（0/0、∞/∞、0·∞、∞−∞、1^∞、0⁰、∞⁰）最终归为两种衣服：乘积与差穿分数的衣服，幂穿对数的衣服。穿对了，就能登上洛必达的舞台。",
+"ja": "不定形7つ（0/0、∞/∞、0·∞、∞−∞、1^∞、0⁰、∞⁰）は、結局2種類の衣装に整理できます。積と差は分数の衣装、累乗は対数の衣装。衣装さえ正しく着せれば、ロピタルの舞台に立てます。",
+"uz": "Yettita noaniqlik (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) oxir-oqibat ikki xil kiyimga keladi: koʻpaytma va ayirma kasr kiyimida, daraja logarifm kiyimida. Kiyimi toʻgʻri boʻlsa, Lopital sahnasiga chiqa oladi.",
+"ru": "Семь неопределённостей (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) сводятся к двум нарядам: произведения и разности надевают дробный наряд, степени — логарифм. Если одеть их правильно, они смогут выйти на сцену Лопиталя.",
+"vi": "Bảy dạng vô định (0/0, ∞/∞, 0·∞, ∞−∞, 1^∞, 0⁰, ∞⁰) rốt cuộc chỉ cần hai loại áo: tích và hiệu mặc áo phân số, lũy thừa mặc áo lôgarit. Mặc đúng áo thì lên được sân khấu L'Hôpital."
+},
+"개념정리 흐름:": {
+"en": "Concept flow:",
+"zh": "概念脉络：",
+"ja": "概念整理の流れ:",
+"uz": "Tushunchalar ketma-ketligi:",
+"ru": "Ход понятий:",
+"vi": "Dòng khái niệm:"
+},
+"0⁰·∞⁰ 부정형": {
+"en": "0⁰·∞⁰ indeterminate forms",
+"zh": "0⁰·∞⁰ 不定式",
+"ja": "0⁰·∞⁰ の不定形",
+"uz": "0⁰·∞⁰ noaniqligi",
+"ru": "Неопределённости 0⁰·∞⁰",
+"vi": "Dạng vô định 0⁰·∞⁰"
+},
+"작은 수의 작은 제곱": {
+"en": "A small power of a small number",
+"zh": "小数的小次幂",
+"ja": "小さな数の小さな乗",
+"uz": "Kichik sonning kichik darajasi",
+"ru": "Малая степень малого числа",
+"vi": "Lũy thừa nhỏ của số nhỏ"
+},
+"꼴만 보고 1이라고 정하지 않기": {
+"en": "Don't decide it is 1 from the form alone",
+"zh": "不要只看形式就断定是 1",
+"ja": "形だけ見て1と決めない",
+"uz": "Faqat koʻrinishiga qarab 1 deb hukm qilmang",
+"ru": "Не решать по одному виду, что это 1",
+"vi": "Đừng chỉ nhìn dạng mà kết luận là 1"
+},
+"lim (x→0⁺) xˣ는?": {
+"en": "What is lim (x→0⁺) xˣ?",
+"zh": "lim (x→0⁺) xˣ 是？",
+"ja": "lim (x→0⁺) xˣ は？",
+"uz": "lim (x→0⁺) xˣ nimaga teng?",
+"ru": "Чему равен lim (x→0⁺) xˣ?",
+"vi": "lim (x→0⁺) xˣ bằng bao nhiêu?"
+},
+"ln을 씌우면 x · ln x → 0, 그래서 e⁰ = 1.": {
+"en": "Taking ln gives x · ln x → 0, so e⁰ = 1.",
+"zh": "取 ln 得 x · ln x → 0，所以 e⁰ = 1。",
+"ja": "ln をかけると x · ln x → 0、だから e⁰ = 1。",
+"uz": "ln olinsa x · ln x → 0, demak e⁰ = 1.",
+"ru": "После ln получаем x · ln x → 0, поэтому e⁰ = 1.",
+"vi": "Lấy ln được x · ln x → 0, nên e⁰ = 1."
+},
+"0⁰, ∞⁰ 꼴을 로피탈로 풀 때 첫 변신은?": {
+"en": "When solving a 0⁰ or ∞⁰ form with L'Hôpital, what is the first change?",
+"zh": "用洛必达解 0⁰、∞⁰ 型时，第一步变形是？",
+"ja": "0⁰、∞⁰ の形をロピタルで解くとき、最初の変身は？",
+"uz": "0⁰, ∞⁰ koʻrinishini Lopital bilan yechishda birinchi oʻzgartirish qaysi?",
+"ru": "С какого преобразования начать, решая вид 0⁰ или ∞⁰ по Лопиталю?",
+"vi": "Khi giải dạng 0⁰, ∞⁰ bằng L'Hôpital, biến đổi đầu tiên là gì?"
+},
+"ln을 씌워 지수를 앞으로": {
+"en": "Take ln and bring the exponent to the front",
+"zh": "取 ln 把指数移到前面",
+"ja": "ln をかけて指数を前に",
+"uz": "ln olib, koʻrsatkichni oldinga oʻtkazish",
+"ru": "Взять ln и вынести показатель вперёд",
+"vi": "Lấy ln để đưa số mũ ra trước"
+},
+"통분": {
+"en": "Common denominator",
+"zh": "通分",
+"ja": "通分",
+"uz": "Umumiy maxrajga keltirish",
+"ru": "Привести к общему знаменателю",
+"vi": "Quy đồng mẫu số"
+},
+"바로 미분": {
+"en": "Differentiate right away",
+"zh": "直接求导",
+"ja": "すぐに微分",
+"uz": "Darhol hosila olish",
+"ru": "Сразу дифференцировать",
+"vi": "Lấy đạo hàm ngay"
+},
+"거듭제곱 꼴(1^∞, 0⁰, ∞⁰)은 모두 로그 옷이에요.": {
+"en": "Power forms (1^∞, 0⁰, ∞⁰) all wear the logarithm costume.",
+"zh": "幂型（1^∞、0⁰、∞⁰）都穿对数的衣服。",
+"ja": "累乗の形（1^∞、0⁰、∞⁰）はみな対数の衣装です。",
+"uz": "Daraja koʻrinishlari (1^∞, 0⁰, ∞⁰) barchasi logarifm kiyimida.",
+"ru": "Все степенные виды (1^∞, 0⁰, ∞⁰) надевают наряд логарифма.",
+"vi": "Các dạng lũy thừa (1^∞, 0⁰, ∞⁰) đều mặc áo lôgarit."
+},
+"(x + 1)/(x + 2), x → 0에 로피탈을 잘못 쓴 답": {
+"en": "The answer from misusing L'Hôpital on (x + 1)/(x + 2), x → 0",
+"zh": "对 (x + 1)/(x + 2), x → 0 误用洛必达得到的答案",
+"ja": "(x + 1)/(x + 2)、x → 0 にロピタルを誤って使った答え",
+"uz": "(x + 1)/(x + 2), x → 0 ga Lopital notoʻgʻri qoʻllangandagi javob",
+"ru": "Ответ, если ошибочно применить Лопиталя к (x + 1)/(x + 2), x → 0",
+"vi": "Đáp án khi dùng sai L'Hôpital cho (x + 1)/(x + 2), x → 0"
+},
+"같은 식의 바른 답 (그냥 대입)": {
+"en": "The correct answer for the same expression (just substitute)",
+"zh": "同一式子的正确答案（直接代入）",
+"ja": "同じ式の正しい答え（代入するだけ）",
+"uz": "Oʻsha ifodaning toʻgʻri javobi (shunchaki oʻrniga qoʻyish)",
+"ru": "Верный ответ для того же выражения (просто подставить)",
+"vi": "Đáp án đúng của cùng biểu thức (chỉ cần thay số)"
+},
+"이 페이지 사용법: 밑줄 친 말을 누르면 뜻이 나옵니다(Esc로 닫기). 단계마다 그림을 직접 움직여 보고, 끝의 확인 퀴즈로 점검하세요. 앞 장:": {
+"en": "How to use this page: tap an underlined word to see its meaning (Esc to close). Move the picture yourself at each step, then check with the quiz at the end. Previous chapter:",
+"zh": "本页使用方法：点击带下划线的词可查看含义（按 Esc 关闭）。每一步都亲手动一动图，最后用小测验检查。上一章：",
+"ja": "このページの使い方: 下線の言葉を押すと意味が出ます（Escで閉じる）。段階ごとに図を自分で動かし、最後の確認クイズで点検しましょう。前の章:",
+"uz": "Bu sahifadan foydalanish: tagiga chizilgan soʻzni bossangiz, maʼnosi chiqadi (Esc bilan yopiladi). Har bosqichda rasmni oʻzingiz harakatlantirib koʻring, oxirida test bilan tekshiring. Oldingi bob:",
+"ru": "Как пользоваться страницей: нажмите на подчёркнутое слово, чтобы увидеть значение (Esc — закрыть). На каждом шаге подвигайте рисунок сами, а в конце проверьте себя тестом. Предыдущая глава:",
+"vi": "Cách dùng trang này: nhấn vào chữ gạch chân để xem nghĩa (Esc để đóng). Ở mỗi bước hãy tự di chuyển hình, rồi kiểm tra bằng câu hỏi cuối trang. Chương trước:"
+},
+"로피탈 걸음 — 0/0이 아닌 식 두 개": {
+"en": "L'Hôpital steps — two expressions that are not 0/0",
+"zh": "洛必达步骤 — 两个不是 0/0 的式子",
+"ja": "ロピタルの手順 — 0/0 ではない式2つ",
+"uz": "Lopital qadamlari — 0/0 boʻlmagan ikki ifoda",
+"ru": "Шаги Лопиталя — два выражения, которые не 0/0",
+"vi": "Các bước L'Hôpital — hai biểu thức không phải 0/0"
+},
+"더 짧은 예부터: (x + 1)/(x + 2), x → 0. 대입하면 1/2이라 끝이에요. 미분하면 1/1 = 1이 나와 오답. 학생들이 가장 많이 빠지는 함정이에요.": {
+"en": "Start with a shorter example: (x + 1)/(x + 2), x → 0. Substituting gives 1/2, and you are done. Differentiating gives 1/1 = 1, a wrong answer. This is the trap students fall into most often.",
+"zh": "先看更短的例子：(x + 1)/(x + 2), x → 0。代入得 1/2，就结束了。若求导得 1/1 = 1，是错误答案。这是学生最常掉进的陷阱。",
+"ja": "もっと短い例から: (x + 1)/(x + 2)、x → 0。代入すると 1/2 で終わりです。微分すると 1/1 = 1 となり誤答。学生がいちばんよくはまる落とし穴です。",
+"uz": "Qisqaroq misoldan boshlaymiz: (x + 1)/(x + 2), x → 0. Oʻrniga qoʻysak 1/2, tamom. Hosila olsak 1/1 = 1, notoʻgʻri javob. Talabalar eng koʻp tushadigan tuzoq shu.",
+"ru": "Начнём с примера покороче: (x + 1)/(x + 2), x → 0. Подстановка даёт 1/2, и всё. Если продифференцировать, выйдет 1/1 = 1, неверный ответ. В эту ловушку попадают чаще всего.",
+"vi": "Bắt đầu với ví dụ ngắn hơn: (x + 1)/(x + 2), x → 0. Thay số được 1/2 là xong. Nếu lấy đạo hàm thì ra 1/1 = 1, sai. Đây là cái bẫy học viên hay rơi vào nhất."
+},
+"(x² + 1)/(x + 1), x → 1도 같아요. 대입: 분자 2, 분모 2 → 1. 이 순간 문제 끝.": {
+"en": "(x² + 1)/(x + 1), x → 1 is the same. Substitute: top 2, bottom 2 → 1. The problem ends right there.",
+"zh": "(x² + 1)/(x + 1), x → 1 也一样。代入：分子 2，分母 2 → 1。这一刻题目就结束了。",
+"ja": "(x² + 1)/(x + 1)、x → 1 も同じです。代入: 分子2、分母2 → 1。この瞬間に問題は終わり。",
+"uz": "(x² + 1)/(x + 1), x → 1 ham shunday. Oʻrniga qoʻysak: surat 2, maxraj 2 → 1. Masala shu zahoti tugadi.",
+"ru": "(x² + 1)/(x + 1), x → 1 — то же самое. Подстановка: числитель 2, знаменатель 2 → 1. На этом задача решена.",
+"vi": "(x² + 1)/(x + 1), x → 1 cũng vậy. Thay số: tử 2, mẫu 2 → 1. Bài toán kết thúc ngay tại đó."
+},
+"x · ln x를 그대로 미분": {
+"en": "Differentiating x · ln x as it is",
+"zh": "直接对 x · ln x 求导",
+"ja": "x · ln x をそのまま微分",
+"uz": "x · ln x dan shundayligicha hosila olish",
+"ru": "Дифференцировать x · ln x как есть",
+"vi": "Lấy đạo hàm x · ln x nguyên dạng"
+},
+"<p>잘못: x → 1, ln x → 1/x로 미분해 1 × (1/x) → ∞. <b>곱의 꼴에는 로피탈이 없어요.</b> 바르게: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>.</p>": {
+"en": "<p>Wrong: differentiate x → 1 and ln x → 1/x to get 1 × (1/x) → ∞. <b>L'Hôpital does not exist for products.</b> Right: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>.</p>",
+"zh": "<p>错误：x → 1，ln x → 1/x，得 1 × (1/x) → ∞。<b>乘积形式没有洛必达。</b>正确：ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>。</p>",
+"ja": "<p>誤り: x → 1、ln x → 1/x と微分して 1 × (1/x) → ∞。<b>積の形にロピタルはありません。</b>正しくは: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>。</p>",
+"uz": "<p>Notoʻgʻri: x → 1, ln x → 1/x deb hosila olib, 1 × (1/x) → ∞. <b>Koʻpaytma uchun Lopital yoʻq.</b> Toʻgʻri: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>.</p>",
+"ru": "<p>Неверно: продифференцировать x → 1, ln x → 1/x и получить 1 × (1/x) → ∞. <b>Для произведения правила Лопиталя нет.</b> Верно: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>.</p>",
+"vi": "<p>Sai: lấy đạo hàm x → 1, ln x → 1/x rồi được 1 × (1/x) → ∞. <b>Dạng tích không có L'Hôpital.</b> Đúng: ln x/(1/x) → (1/x)/(−1/x²) = −x → <b>0</b>.</p>"
+},
+"(1 + 1/n)ⁿ을 1로": {
+"en": "Taking (1 + 1/n)ⁿ as 1",
+"zh": "把 (1 + 1/n)ⁿ 当作 1",
+"ja": "(1 + 1/n)ⁿ を1とする",
+"uz": "(1 + 1/n)ⁿ ni 1 deb olish",
+"ru": "Считать (1 + 1/n)ⁿ равным 1",
+"vi": "Coi (1 + 1/n)ⁿ là 1"
+},
+"<p>잘못: 밑 1 + 1/n → 1이니 1ⁿ = 1. <b>밑과 지수가 함께 움직이는 경주예요.</b> 바르게: ln을 씌워 n · ln(1 + 1/n) → 1, 답은 <b>e</b>.</p>": {
+"en": "<p>Wrong: the base 1 + 1/n → 1, so 1ⁿ = 1. <b>It is a race in which base and exponent move together.</b> Right: take ln, n · ln(1 + 1/n) → 1, so the answer is <b>e</b>.</p>",
+"zh": "<p>错误：底数 1 + 1/n → 1，所以 1ⁿ = 1。<b>这是底数与指数一起变动的赛跑。</b>正确：取 ln，n · ln(1 + 1/n) → 1，答案是 <b>e</b>。</p>",
+"ja": "<p>誤り: 底 1 + 1/n → 1 だから 1ⁿ = 1。<b>底と指数が一緒に動く競走です。</b>正しくは: ln をかけて n · ln(1 + 1/n) → 1、答えは <b>e</b>。</p>",
+"uz": "<p>Notoʻgʻri: asos 1 + 1/n → 1, demak 1ⁿ = 1. <b>Bu asos va koʻrsatkich birga harakatlanadigan poyga.</b> Toʻgʻri: ln olsak n · ln(1 + 1/n) → 1, javob <b>e</b>.</p>",
+"ru": "<p>Неверно: основание 1 + 1/n → 1, значит 1ⁿ = 1. <b>Это гонка, где основание и показатель меняются вместе.</b> Верно: берём ln, n · ln(1 + 1/n) → 1, ответ <b>e</b>.</p>",
+"vi": "<p>Sai: cơ số 1 + 1/n → 1 nên 1ⁿ = 1. <b>Đây là cuộc đua mà cơ số và số mũ cùng thay đổi.</b> Đúng: lấy ln, n · ln(1 + 1/n) → 1, đáp án là <b>e</b>.</p>"
+},
+"(eˣ − 1)/x에 몫의 미분": {
+"en": "Using the quotient rule on (eˣ − 1)/x",
+"zh": "对 (eˣ − 1)/x 使用商的求导法则",
+"ja": "(eˣ − 1)/x に商の微分",
+"uz": "(eˣ − 1)/x ga boʻlinma hosilasini qoʻllash",
+"ru": "Применить к (eˣ − 1)/x производную частного",
+"vi": "Dùng đạo hàm của thương cho (eˣ − 1)/x"
+},
+"<p>잘못: (x eˣ − (eˣ − 1))/x² → … 1/2. <b>질문이 바뀌었어요(기울기를 구함).</b> 바르게: eˣ/1 → <b>1</b>.</p>": {
+"en": "<p>Wrong: (x eˣ − (eˣ − 1))/x² → … 1/2. <b>The question has changed (this finds a slope).</b> Right: eˣ/1 → <b>1</b>.</p>",
+"zh": "<p>错误：(x eˣ − (eˣ − 1))/x² → … 1/2。<b>问题变了（这是在求斜率）。</b>正确：eˣ/1 → <b>1</b>。</p>",
+"ja": "<p>誤り: (x eˣ − (eˣ − 1))/x² → … 1/2。<b>問いが変わっています（傾きを求めている）。</b>正しくは: eˣ/1 → <b>1</b>。</p>",
+"uz": "<p>Notoʻgʻri: (x eˣ − (eˣ − 1))/x² → … 1/2. <b>Savol oʻzgarib qoldi (bu qiyalikni topadi).</b> Toʻgʻri: eˣ/1 → <b>1</b>.</p>",
+"ru": "<p>Неверно: (x eˣ − (eˣ − 1))/x² → … 1/2. <b>Это уже другой вопрос (так находят наклон).</b> Верно: eˣ/1 → <b>1</b>.</p>",
+"vi": "<p>Sai: (x eˣ − (eˣ − 1))/x² → … 1/2. <b>Câu hỏi đã khác (đây là tìm độ dốc).</b> Đúng: eˣ/1 → <b>1</b>.</p>"
+},
+"(x − 1)ln x를 ∞로": {
+"en": "(x − 1)ln x goes to ∞",
+"zh": "(x − 1)ln x 趋向 ∞",
+"ja": "(x − 1)ln x は ∞ へ",
+"uz": "(x − 1)ln x ∞ ga boradi",
+"ru": "(x − 1)ln x стремится к ∞",
+"vi": "(x − 1)ln x tiến tới ∞"
+},
+"<p>x → 0⁺일 때 (x − 1) → −1, ln x → −∞. 이건 (−1) × (−∞) = ∞로 <b>부정형이 아니에요</b>. 변신도 로피탈도 필요 없어요. 0 × ∞인지 먼저 확인!</p>": {
+"en": "<p>As x → 0⁺, (x − 1) → −1 and ln x → −∞. This is (−1) × (−∞) = ∞, which is <b>not indeterminate</b>. No change of form and no L'Hôpital needed. First check whether it is 0 × ∞!</p>",
+"zh": "<p>x → 0⁺ 时 (x − 1) → −1，ln x → −∞。这是 (−1) × (−∞) = ∞，<b>不是不定式</b>。既不需要变形也不需要洛必达。先确认是不是 0 × ∞！</p>",
+"ja": "<p>x → 0⁺ のとき (x − 1) → −1、ln x → −∞。これは (−1) × (−∞) = ∞ で<b>不定形ではありません</b>。変身もロピタルも不要です。まず 0 × ∞ かどうかを確認！</p>",
+"uz": "<p>x → 0⁺ da (x − 1) → −1, ln x → −∞. Bu (−1) × (−∞) = ∞, <b>noaniqlik emas</b>. Oʻzgartirish ham, Lopital ham kerak emas. Avval 0 × ∞ ekanini tekshiring!</p>",
+"ru": "<p>При x → 0⁺ (x − 1) → −1, ln x → −∞. Это (−1) × (−∞) = ∞, <b>не неопределённость</b>. Не нужны ни преобразование, ни правило Лопиталя. Сначала проверьте, 0 × ∞ ли это!</p>",
+"vi": "<p>Khi x → 0⁺ thì (x − 1) → −1, ln x → −∞. Đây là (−1) × (−∞) = ∞, <b>không phải dạng vô định</b>. Không cần biến đổi cũng không cần L'Hôpital. Hãy kiểm tra có phải 0 × ∞ không trước!</p>"
+},
+"lim (x→0) (x + 1)/(x + 2)에 로피탈을 쓰면 안 되는 이유는?": {
+"en": "Why must L'Hôpital not be used on lim (x→0) (x + 1)/(x + 2)?",
+"zh": "为什么不能对 lim (x→0) (x + 1)/(x + 2) 使用洛必达？",
+"ja": "lim (x→0) (x + 1)/(x + 2) にロピタルを使ってはいけない理由は？",
+"uz": "Nega lim (x→0) (x + 1)/(x + 2) ga Lopitalni qoʻllab boʻlmaydi?",
+"ru": "Почему к lim (x→0) (x + 1)/(x + 2) нельзя применять правило Лопиталя?",
+"vi": "Vì sao không được dùng L'Hôpital cho lim (x→0) (x + 1)/(x + 2)?"
+},
+"미분이 어려워서": {
+"en": "Because differentiating is hard",
+"zh": "因为求导很难",
+"ja": "微分が難しいから",
+"uz": "Hosila olish qiyin boʻlgani uchun",
+"ru": "Потому что дифференцировать трудно",
+"vi": "Vì lấy đạo hàm khó"
+},
+"대입하면 1/2로 이미 보통 수라서(0/0이 아님)": {
+"en": "Because substituting already gives an ordinary number, 1/2 (not 0/0)",
+"zh": "因为代入后已是普通的数 1/2（不是 0/0）",
+"ja": "代入するともう 1/2 という普通の数だから（0/0 ではない）",
+"uz": "Oʻrniga qoʻyilganda oddiy son 1/2 chiqadi (0/0 emas)",
+"ru": "Потому что подстановка уже даёт обычное число 1/2 (не 0/0)",
+"vi": "Vì thay số đã ra số bình thường 1/2 (không phải 0/0)"
+},
+"로피탈은 0/0, ∞/∞일 때만 써요. 미분한 1/1 = 1은 원래 극한과 상관없는 숫자예요.": {
+"en": "L'Hôpital is only for 0/0 and ∞/∞. The differentiated 1/1 = 1 has nothing to do with the original limit.",
+"zh": "洛必达只用于 0/0、∞/∞。求导得到的 1/1 = 1 与原极限无关。",
+"ja": "ロピタルは 0/0、∞/∞ のときだけ使います。微分した 1/1 = 1 は元の極限と関係のない数です。",
+"uz": "Lopital faqat 0/0, ∞/∞ uchun. Hosiladan chiqqan 1/1 = 1 asl limitga aloqasi yoʻq son.",
+"ru": "Правило Лопиталя только для 0/0 и ∞/∞. Полученное 1/1 = 1 не связано с исходным пределом.",
+"vi": "L'Hôpital chỉ dùng cho 0/0, ∞/∞. Kết quả 1/1 = 1 sau khi lấy đạo hàm không liên quan đến giới hạn ban đầu."
+},
+"sin x/x → 1을 로피탈로 「증명」": {
+"en": "\"Proving\" sin x/x → 1 with L'Hôpital",
+"zh": "用洛必达“证明”sin x/x → 1",
+"ja": "sin x/x → 1 をロピタルで「証明」",
+"uz": "sin x/x → 1 ni Lopital bilan «isbotlash»",
+"ru": "«Доказать» sin x/x → 1 по Лопиталю",
+"vi": "“Chứng minh” sin x/x → 1 bằng L'Hôpital"
+},
+"<p>cos x/1 → 1. 계산은 맞아요. 하지만 (sin x)′ = cos x의 증명이 sin x/x → 1에 기대고 있다면 <b>순환 논리</b>예요. 고등학교 교과서는 넓이 비교 그림으로 먼저 증명해요.</p>": {
+"en": "<p>cos x/1 → 1. The calculation is right. But if the proof of (sin x)′ = cos x relies on sin x/x → 1, this is <b>circular reasoning</b>. High-school textbooks first prove it with a picture comparing areas.</p>",
+"zh": "<p>cos x/1 → 1。计算没错。但如果 (sin x)′ = cos x 的证明依赖 sin x/x → 1，那就是<b>循环论证</b>。高中教科书先用面积比较图来证明。</p>",
+"ja": "<p>cos x/1 → 1。計算は合っています。しかし (sin x)′ = cos x の証明が sin x/x → 1 に頼っているなら<b>循環論法</b>です。高校の教科書では、先に面積を比べる図で証明します。</p>",
+"uz": "<p>cos x/1 → 1. Hisob toʻgʻri. Lekin (sin x)′ = cos x isboti sin x/x → 1 ga tayansa, bu <b>aylanma mantiq</b>. Maktab darsliklari avval yuzalarni solishtirish rasmi bilan isbotlaydi.</p>",
+"ru": "<p>cos x/1 → 1. Вычисление верно. Но если доказательство (sin x)′ = cos x опирается на sin x/x → 1, это <b>порочный круг</b>. В школьных учебниках сначала доказывают рисунком со сравнением площадей.</p>",
+"vi": "<p>cos x/1 → 1. Tính toán đúng. Nhưng nếu chứng minh (sin x)′ = cos x lại dựa vào sin x/x → 1 thì đó là <b>lập luận vòng tròn</b>. Sách phổ thông chứng minh trước bằng hình so sánh diện tích.</p>"
+},
+"순환이 아닌 경우도 있다": {
+"en": "Sometimes it is not circular",
+"zh": "也有不循环的情况",
+"ja": "循環ではない場合もある",
+"uz": "Aylanma boʻlmagan hol ham bor",
+"ru": "Бывает и без порочного круга",
+"vi": "Cũng có trường hợp không vòng tròn"
+},
+"<p>sin x를 거듭제곱 급수 x − x³/6 + …로 <b>정의</b>하는 교재라면, 도함수 cos x를 급수에서 바로 얻으니 순환이 아니에요. 「어떤 순서로 정의했나」가 판단 기준이에요.</p>": {
+"en": "<p>If a textbook <b>defines</b> sin x by the power series x − x³/6 + …, the derivative cos x comes straight from the series, so it is not circular. What matters is the order in which things were defined.</p>",
+"zh": "<p>如果教材用幂级数 x − x³/6 + … 来<b>定义</b> sin x，导数 cos x 可直接由级数得到，就不是循环。判断标准是“按什么顺序定义”。</p>",
+"ja": "<p>sin x をべき級数 x − x³/6 + … で<b>定義</b>する教科書なら、導関数 cos x は級数からすぐ得られるので循環ではありません。「どの順番で定義したか」が判断の基準です。</p>",
+"uz": "<p>Darslik sin x ni x − x³/6 + … darajali qatori bilan <b>taʼriflasa</b>, hosila cos x qatordan bevosita chiqadi va aylanma mantiq boʻlmaydi. Mezon — «qaysi tartibda taʼriflangani».</p>",
+"ru": "<p>Если учебник <b>определяет</b> sin x степенным рядом x − x³/6 + …, производная cos x получается прямо из ряда, и круга нет. Важно, в каком порядке всё определяли.</p>",
+"vi": "<p>Nếu giáo trình <b>định nghĩa</b> sin x bằng chuỗi lũy thừa x − x³/6 + … thì đạo hàm cos x có ngay từ chuỗi nên không vòng tròn. Tiêu chí là “đã định nghĩa theo thứ tự nào”.</p>"
+},
+"|x|가 섞인 식": {
+"en": "Expressions containing |x|",
+"zh": "含有 |x| 的式子",
+"ja": "|x| が混ざった式",
+"uz": "|x| qatnashgan ifoda",
+"ru": "Выражения с |x|",
+"vi": "Biểu thức có |x|"
+},
+"<p>|x|/x처럼 뾰족한 점(x = 0)이 있는 식은 그 점에서 미분이 안 돼요. 01장처럼 왼쪽·오른쪽 극한을 따로 봐야 해요. 한쪽 식만 미분해 결론을 내면 틀려요.</p>": {
+"en": "<p>An expression with a sharp corner at x = 0, such as |x|/x, cannot be differentiated there. As in chapter 01, look at the left and right limits separately. Differentiating only one side and concluding from it is wrong.</p>",
+"zh": "<p>像 |x|/x 这样在 x = 0 有尖点的式子，在该点不可导。要像第01章那样分别看左、右极限。只对一侧求导就下结论是错的。</p>",
+"ja": "<p>|x|/x のようにとがった点（x = 0）がある式は、その点で微分できません。01章のように左右の極限を別々に見る必要があります。片側の式だけを微分して結論を出すと間違いです。</p>",
+"uz": "<p>|x|/x kabi x = 0 da oʻtkir uchi bor ifodadan shu nuqtada hosila olib boʻlmaydi. 01-bobdagidek chap va oʻng limitlarni alohida koʻrish kerak. Faqat bir tomonidan hosila olib xulosa qilish xato.</p>",
+"ru": "<p>Выражение с острым углом при x = 0, например |x|/x, в этой точке не дифференцируется. Как в главе 01, нужно отдельно смотреть левый и правый пределы. Делать вывод по одной стороне неверно.</p>",
+"vi": "<p>Biểu thức có điểm nhọn (x = 0) như |x|/x không có đạo hàm tại điểm đó. Phải xét riêng giới hạn trái và phải như chương 01. Chỉ lấy đạo hàm một phía rồi kết luận là sai.</p>"
+},
+"시험에서는?": {
+"en": "What about exams?",
+"zh": "考试中呢？",
+"ja": "試験では？",
+"uz": "Imtihonda-chi?",
+"ru": "А на экзамене?",
+"vi": "Còn trong bài thi?"
+},
+"<p>로피탈을 써도 되는지, 증명 없이 써도 되는지는 <b>시험과 채점 기준마다 달라요</b>. 「무조건 0점」, 「무조건 감점」이라는 말은 단정이에요. 쓰기 전에 그 시험의 기준을 확인하세요.</p>": {
+"en": "<p>Whether you may use L'Hôpital, and whether you may use it without proof, <b>depends on the exam and its grading criteria</b>. \"Always 0 points\" and \"always a deduction\" are overstatements. Check that exam's criteria before using it.</p>",
+"zh": "<p>能否使用洛必达、能否不加证明地使用，<b>因考试和评分标准而异</b>。“一定得0分”“一定扣分”都是武断的说法。使用前请确认该考试的标准。</p>",
+"ja": "<p>ロピタルを使ってよいか、証明なしで使ってよいかは<b>試験と採点基準によって違います</b>。「必ず0点」「必ず減点」というのは言い過ぎです。使う前にその試験の基準を確認してください。</p>",
+"uz": "<p>Lopitalni qoʻllash yoki isbotsiz qoʻllash mumkinligi <b>imtihon va baholash mezoniga bogʻliq</b>. «Albatta 0 ball», «albatta ball olinadi» degan gaplar asossiz. Qoʻllashdan oldin oʻsha imtihon mezonini tekshiring.</p>",
+"ru": "<p>Можно ли применять правило Лопиталя и можно ли без доказательства, <b>зависит от экзамена и критериев оценки</b>. «Всегда 0 баллов» и «всегда снижают» — слишком категорично. Сначала проверьте критерии своего экзамена.</p>",
+"vi": "<p>Có được dùng L'Hôpital hay không, có được dùng mà không chứng minh hay không, <b>tùy từng kỳ thi và tiêu chí chấm</b>. Nói “chắc chắn 0 điểm” hay “chắc chắn bị trừ” là quá khẳng định. Hãy xem tiêu chí của kỳ thi đó trước khi dùng.</p>"
+},
+"1691~1692년 · 파리 근교의 수업": {
+"en": "1691–1692 · Lessons near Paris",
+"zh": "1691～1692年 · 巴黎近郊的课程",
+"ja": "1691〜1692年 · パリ近郊の授業",
+"uz": "1691–1692-yillar · Parij yaqinidagi darslar",
+"ru": "1691–1692 годы · Уроки под Парижем",
+"vi": "1691–1692 · Những buổi học gần Paris"
+},
+"<p>스위스의 젊은 수학자 요한 베르누이가 프랑스 귀족 로피탈 후작에게 라이프니츠의 새 미분법을 가르쳐요. 이때의 강의 노트가 나중 책의 바탕이 돼요.</p>": {
+"en": "<p>The young Swiss mathematician Johann Bernoulli teaches Leibniz's new calculus to a French nobleman, the Marquis de l'Hôpital. The lecture notes later become the basis of the book.</p>",
+"zh": "<p>瑞士年轻数学家约翰·伯努利向法国贵族洛必达侯爵讲授莱布尼茨的新微分法。当时的讲义后来成为那本书的基础。</p>",
+"ja": "<p>スイスの若い数学者ヨハン・ベルヌーイが、フランスの貴族ロピタル侯爵にライプニッツの新しい微分法を教えます。このときの講義ノートが、後の本の土台になります。</p>",
+"uz": "<p>Shveytsariyalik yosh matematik Iogann Bernulli fransuz zodagoni markiz Lopitalga Leybnitsning yangi hisobini oʻrgatadi. Oʻsha maʼruza yozuvlari keyinchalik kitobga asos boʻladi.</p>",
+"ru": "<p>Молодой швейцарский математик Иоганн Бернулли обучает французского дворянина, маркиза Лопиталя, новому исчислению Лейбница. Конспекты этих лекций позже легли в основу книги.</p>",
+"vi": "<p>Nhà toán học trẻ người Thụy Sĩ Johann Bernoulli dạy phép tính vi phân mới của Leibniz cho một quý tộc Pháp, hầu tước de l'Hôpital. Ghi chép bài giảng sau này trở thành nền tảng của cuốn sách.</p>"
+},
+"1694년 3월 17일 · 편지 한 통": {
+"en": "March 17, 1694 · A letter",
+"zh": "1694年3月17日 · 一封信",
+"ja": "1694年3月17日 · 1通の手紙",
+"uz": "1694-yil 17-mart · Bitta xat",
+"ru": "17 марта 1694 года · Одно письмо",
+"vi": "17 tháng 3 năm 1694 · Một bức thư"
+},
+"<p>로피탈이 해마다 300프랑을 주는 대신, 베르누이가 새 발견을 자신에게 알려 주고 남에게는 알리지 말아 달라고 제안해요. 0/0 극한 문제도 이렇게 전해진 것으로 알려져 있어요.</p>": {
+"en": "<p>L'Hôpital offers 300 francs a year if Bernoulli will share his new discoveries with him and tell no one else. The 0/0 limit problem is believed to have been passed on this way.</p>",
+"zh": "<p>洛必达提出每年支付300法郎，条件是伯努利把新发现告诉他，并且不告诉别人。据说 0/0 极限问题也是这样传给他的。</p>",
+"ja": "<p>ロピタルは毎年300フランを払う代わりに、新しい発見を自分に教え、ほかの人には知らせないでほしいとベルヌーイに提案します。0/0 の極限の問題も、こうして伝わったとされています。</p>",
+"uz": "<p>Lopital har yili 300 frank toʻlashni taklif qiladi, evaziga Bernulli yangi kashfiyotlarini unga aytishi va boshqalarga bildirmasligi kerak edi. 0/0 limit masalasi ham shunday yetkazilgan deb hisoblanadi.</p>",
+"ru": "<p>Лопиталь предлагает 300 франков в год за то, что Бернулли будет сообщать свои открытия ему и никому больше. Считается, что так была передана и задача о пределе 0/0.</p>",
+"vi": "<p>L'Hôpital đề nghị trả 300 franc mỗi năm để Bernoulli báo cho ông những phát hiện mới và không cho ai khác biết. Bài toán giới hạn 0/0 được cho là đã truyền đến ông theo cách này.</p>"
+},
+"1696년 · 최초의 미분학 교과서": {
+"en": "1696 · The first calculus textbook",
+"zh": "1696年 · 第一本微分学教科书",
+"ja": "1696年 · 最初の微分学の教科書",
+"uz": "1696-yil · Differensial hisobning birinchi darsligi",
+"ru": "1696 год · Первый учебник дифференциального исчисления",
+"vi": "1696 · Giáo trình phép tính vi phân đầu tiên"
+},
+"<p>로피탈이 『무한소 해석(Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes)』을 이름 없이 펴내요(저자가 누구인지는 다들 알았어요). 이 책에 「로피탈의 정리」가 처음 인쇄돼요.</p>": {
+"en": "<p>L'Hôpital publishes <i>Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes</i> without his name (everyone knew who the author was). \"L'Hôpital's rule\" first appears in print in this book.</p>",
+"zh": "<p>洛必达匿名出版了《无穷小分析》(Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes)（不过大家都知道作者是谁）。“洛必达法则”首次在这本书中印出。</p>",
+"ja": "<p>ロピタルが『無限小解析（Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes）』を匿名で出版します（著者が誰かは皆知っていました）。この本に「ロピタルの定理」が初めて印刷されます。</p>",
+"uz": "<p>Lopital «Cheksiz kichiklar tahlili» (Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes) kitobini nomini koʻrsatmay chop etadi (muallif kimligini hamma bilardi). «Lopital qoidasi» ilk bor shu kitobda bosiladi.</p>",
+"ru": "<p>Лопиталь без подписи издаёт «Анализ бесконечно малых» (Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes); кто автор, знали все. В этой книге впервые напечатано «правило Лопиталя».</p>",
+"vi": "<p>L'Hôpital xuất bản cuốn “Giải tích các đại lượng vô cùng bé” (Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes) mà không ghi tên (ai cũng biết tác giả là ai). “Quy tắc L'Hôpital” lần đầu được in trong cuốn sách này.</p>"
+},
+"1704년 이후 · 베르누이의 주장": {
+"en": "After 1704 · Bernoulli's claim",
+"zh": "1704年以后 · 伯努利的主张",
+"ja": "1704年以降 · ベルヌーイの主張",
+"uz": "1704-yildan keyin · Bernullining daʼvosi",
+"ru": "После 1704 года · Заявление Бернулли",
+"vi": "Sau năm 1704 · Tuyên bố của Bernoulli"
+},
+"<p>로피탈이 세상을 떠난 뒤 베르누이는 책 내용 대부분이 자기 것이라고 주장해요. 20세기에 두 사람의 편지가 정리·출간되면서 베르누이의 기여가 확인됐어요. 그래도 이름은 지금까지 「로피탈의 정리」예요.</p>": {
+"en": "<p>After L'Hôpital's death, Bernoulli claims that most of the book is his. In the 20th century their letters were edited and published, confirming Bernoulli's contribution. Even so, the name is still \"L'Hôpital's rule\".</p>",
+"zh": "<p>洛必达去世后，伯努利主张书中大部分内容是他的。20世纪两人的书信经整理出版，伯努利的贡献得到确认。尽管如此，名称至今仍是“洛必达法则”。</p>",
+"ja": "<p>ロピタルが亡くなった後、ベルヌーイは本の内容のほとんどが自分のものだと主張します。20世紀に2人の手紙が整理・出版され、ベルヌーイの貢献が確認されました。それでも名前は今も「ロピタルの定理」です。</p>",
+"uz": "<p>Lopital vafotidan keyin Bernulli kitobning asosiy qismi oʻziniki ekanini daʼvo qiladi. XX asrda ularning xatlari tartibga solinib nashr etilgach, Bernullining hissasi tasdiqlandi. Shunday boʻlsa-da, nomi hanuz «Lopital qoidasi».</p>",
+"ru": "<p>После смерти Лопиталя Бернулли заявляет, что большая часть книги принадлежит ему. В XX веке их переписку подготовили и издали, и вклад Бернулли подтвердился. Но название до сих пор — «правило Лопиталя».</p>",
+"vi": "<p>Sau khi L'Hôpital qua đời, Bernoulli tuyên bố phần lớn nội dung sách là của mình. Thế kỷ 20, thư từ của hai người được biên tập và xuất bản, xác nhận đóng góp của Bernoulli. Dù vậy, tên gọi đến nay vẫn là “quy tắc L'Hôpital”.</p>"
+},
+"이 일곱 가지와 다섯 걸음을 한 장에 모은": {
+"en": "These seven items and five steps are also gathered on one page, the",
+"zh": "这七项和五个步骤也汇总在一页上：",
+"ja": "この7つと5つの手順を1枚にまとめた",
+"uz": "Shu yetti band va besh qadam bir sahifaga jamlangan:",
+"ru": "Эти семь пунктов и пять шагов собраны и на одной странице —",
+"vi": "Bảy mục và năm bước này cũng được gom vào một trang:"
+},
+"로피탈 한 장 정리표": {
+"en": "L'Hôpital one-page summary",
+"zh": "洛必达一页总结表",
+"ja": "ロピタル1枚まとめ表",
+"uz": "Lopital bir sahifalik jadvali",
+"ru": "сводка по Лопиталю",
+"vi": "bảng tóm tắt L'Hôpital một trang"
+},
+"도 있어요. 시험 전에 저장해 두고 보세요.": {
+"en": ". Save it and look at it before an exam.",
+"zh": " 。建议保存下来，考前翻看。",
+"ja": "もあります。保存しておいて試験前に見てください。",
+"uz": ". Saqlab qoʻyib, imtihondan oldin koʻring.",
+"ru": ". Сохраните её и просмотрите перед экзаменом.",
+"vi": ". Hãy lưu lại và xem trước khi thi."
+},
+"lim (x→3) (x² − 9)/(x − 3)는?": {
+"en": "What is lim (x→3) (x² − 9)/(x − 3)?",
+"zh": "lim (x→3) (x² − 9)/(x − 3) 是？",
+"ja": "lim (x→3) (x² − 9)/(x − 3) は？",
+"uz": "lim (x→3) (x² − 9)/(x − 3) nimaga teng?",
+"ru": "Чему равен lim (x→3) (x² − 9)/(x − 3)?",
+"vi": "lim (x→3) (x² − 9)/(x − 3) bằng bao nhiêu?"
+},
+"0/0 → 약분 x + 3 또는 로피탈 2x/1 → 6. (02·05장)": {
+"en": "0/0 → cancel to x + 3, or L'Hôpital 2x/1 → 6. (Chapters 02, 05)",
+"zh": "0/0 → 约分得 x + 3，或洛必达 2x/1 → 6。（第02、05章）",
+"ja": "0/0 → 約分して x + 3、またはロピタルで 2x/1 → 6。（02・05章）",
+"uz": "0/0 → qisqartirsak x + 3 yoki Lopital 2x/1 → 6. (02-, 05-boblar)",
+"ru": "0/0 → сокращаем до x + 3 или по Лопиталю 2x/1 → 6. (Главы 02, 05)",
+"vi": "0/0 → rút gọn còn x + 3 hoặc L'Hôpital 2x/1 → 6. (Chương 02, 05)"
+},
+"다음 중 부정형이 아닌 것은?": {
+"en": "Which of these is NOT an indeterminate form?",
+"zh": "下列哪个不是不定式？",
+"ja": "次のうち不定形でないものは？",
+"uz": "Quyidagilardan qaysi biri noaniqlik emas?",
+"ru": "Что из этого не является неопределённостью?",
+"vi": "Cái nào sau đây không phải dạng vô định?"
+},
+"0/5 = 0으로 확정이에요. (02장)": {
+"en": "0/5 = 0 is settled. (Chapter 02)",
+"zh": "0/5 = 0，是确定的。（第02章）",
+"ja": "0/5 = 0 と決まります。（02章）",
+"uz": "0/5 = 0, aniq. (02-bob)",
+"ru": "0/5 = 0, значение определено. (Глава 02)",
+"vi": "0/5 = 0, đã xác định. (Chương 02)"
+},
+"lim (x→2) (x² + 4)/(x + 2)는?": {
+"en": "What is lim (x→2) (x² + 4)/(x + 2)?",
+"zh": "lim (x→2) (x² + 4)/(x + 2) 是？",
+"ja": "lim (x→2) (x² + 4)/(x + 2) は？",
+"uz": "lim (x→2) (x² + 4)/(x + 2) nimaga teng?",
+"ru": "Чему равен lim (x→2) (x² + 4)/(x + 2)?",
+"vi": "lim (x→2) (x² + 4)/(x + 2) bằng bao nhiêu?"
+},
+"4 (로피탈로 2x/1)": {
+"en": "4 (L'Hôpital, 2x/1)",
+"zh": "4（用洛必达得 2x/1）",
+"ja": "4（ロピタルで 2x/1）",
+"uz": "4 (Lopital bilan 2x/1)",
+"ru": "4 (по Лопиталю 2x/1)",
+"vi": "4 (dùng L'Hôpital, 2x/1)"
+},
+"대입하면 8/4 = 2. 부정형이 아니라서 로피탈은 쓸 수 없어요. (09장 오답 ①)": {
+"en": "Substituting gives 8/4 = 2. It is not indeterminate, so L'Hôpital cannot be used. (Chapter 09, mistake ①)",
+"zh": "代入得 8/4 = 2。不是不定式，所以不能用洛必达。（第09章错误①）",
+"ja": "代入すると 8/4 = 2。不定形ではないのでロピタルは使えません。（09章の誤答①）",
+"uz": "Oʻrniga qoʻysak 8/4 = 2. Noaniqlik emas, Lopitalni qoʻllab boʻlmaydi. (09-bob, ①-xato)",
+"ru": "Подстановка даёт 8/4 = 2. Это не неопределённость, правило Лопиталя применять нельзя. (Глава 09, ошибка ①)",
+"vi": "Thay số được 8/4 = 2. Không phải dạng vô định nên không dùng L'Hôpital. (Chương 09, lỗi ①)"
+},
+"y = x³의 x = 2에서의 기울기는?": {
+"en": "What is the slope of y = x³ at x = 2?",
+"zh": "y = x³ 在 x = 2 处的斜率是？",
+"ja": "y = x³ の x = 2 での傾きは？",
+"uz": "y = x³ ning x = 2 dagi qiyaligi qancha?",
+"ru": "Чему равен наклон y = x³ при x = 2?",
+"vi": "Độ dốc của y = x³ tại x = 2 là bao nhiêu?"
+},
+"(x³)′ = 3x² → 3 × 4 = 12. 높이 8과 헷갈리지 않기. (03장)": {
+"en": "(x³)′ = 3x² → 3 × 4 = 12. Don't confuse it with the height 8. (Chapter 03)",
+"zh": "(x³)′ = 3x² → 3 × 4 = 12。别与高度 8 混淆。（第03章）",
+"ja": "(x³)′ = 3x² → 3 × 4 = 12。高さ8と混同しないこと。（03章）",
+"uz": "(x³)′ = 3x² → 3 × 4 = 12. Balandlik 8 bilan adashtirmang. (03-bob)",
+"ru": "(x³)′ = 3x² → 3 × 4 = 12. Не путайте с высотой 8. (Глава 03)",
+"vi": "(x³)′ = 3x² → 3 × 4 = 12. Đừng nhầm với độ cao 8. (Chương 03)"
+},
+"f(0) = g(0) = 0, f′(0) = 6, g′(0) = 3이면 lim (x→0) f/g는?": {
+"en": "If f(0) = g(0) = 0, f′(0) = 6 and g′(0) = 3, what is lim (x→0) f/g?",
+"zh": "若 f(0) = g(0) = 0，f′(0) = 6，g′(0) = 3，则 lim (x→0) f/g 是？",
+"ja": "f(0) = g(0) = 0、f′(0) = 6、g′(0) = 3 なら lim (x→0) f/g は？",
+"uz": "f(0) = g(0) = 0, f′(0) = 6, g′(0) = 3 boʻlsa, lim (x→0) f/g nimaga teng?",
+"ru": "Если f(0) = g(0) = 0, f′(0) = 6, g′(0) = 3, чему равен lim (x→0) f/g?",
+"vi": "Nếu f(0) = g(0) = 0, f′(0) = 6, g′(0) = 3 thì lim (x→0) f/g bằng bao nhiêu?"
+},
+"기울기의 비 6 ÷ 3. (04장)": {
+"en": "The ratio of slopes, 6 ÷ 3. (Chapter 04)",
+"zh": "斜率之比 6 ÷ 3。（第04章）",
+"ja": "傾きの比 6 ÷ 3。（04章）",
+"uz": "Qiyaliklar nisbati 6 ÷ 3. (04-bob)",
+"ru": "Отношение наклонов 6 ÷ 3. (Глава 04)",
+"vi": "Tỉ số độ dốc 6 ÷ 3. (Chương 04)"
+},
+"lim (x→0) (1 − cos x)/x²는?": {
+"en": "What is lim (x→0) (1 − cos x)/x²?",
+"zh": "lim (x→0) (1 − cos x)/x² 是？",
+"ja": "lim (x→0) (1 − cos x)/x² は？",
+"uz": "lim (x→0) (1 − cos x)/x² nimaga teng?",
+"ru": "Чему равен lim (x→0) (1 − cos x)/x²?",
+"vi": "lim (x→0) (1 − cos x)/x² bằng bao nhiêu?"
+},
+"로피탈 두 번: sin x/(2x) → cos x/2 → 1/2. (06장)": {
+"en": "L'Hôpital twice: sin x/(2x) → cos x/2 → 1/2. (Chapter 06)",
+"zh": "两次洛必达：sin x/(2x) → cos x/2 → 1/2。（第06章）",
+"ja": "ロピタル2回: sin x/(2x) → cos x/2 → 1/2。（06章）",
+"uz": "Lopital ikki marta: sin x/(2x) → cos x/2 → 1/2. (06-bob)",
+"ru": "Лопиталь дважды: sin x/(2x) → cos x/2 → 1/2. (Глава 06)",
+"vi": "L'Hôpital hai lần: sin x/(2x) → cos x/2 → 1/2. (Chương 06)"
+},
+"lim (x→∞) x³/eˣ는?": {
+"en": "What is lim (x→∞) x³/eˣ?",
+"zh": "lim (x→∞) x³/eˣ 是？",
+"ja": "lim (x→∞) x³/eˣ は？",
+"uz": "lim (x→∞) x³/eˣ nimaga teng?",
+"ru": "Чему равен lim (x→∞) x³/eˣ?",
+"vi": "lim (x→∞) x³/eˣ bằng bao nhiêu?"
+},
+"로피탈 세 번 → 6/eˣ → 0. 지수가 이겨요. (07장)": {
+"en": "L'Hôpital three times → 6/eˣ → 0. The exponential wins. (Chapter 07)",
+"zh": "三次洛必达 → 6/eˣ → 0。指数函数获胜。（第07章）",
+"ja": "ロピタル3回 → 6/eˣ → 0。指数関数の勝ち。（07章）",
+"uz": "Lopital uch marta → 6/eˣ → 0. Koʻrsatkichli funksiya yutadi. (07-bob)",
+"ru": "Лопиталь трижды → 6/eˣ → 0. Побеждает экспонента. (Глава 07)",
+"vi": "L'Hôpital ba lần → 6/eˣ → 0. Hàm mũ thắng. (Chương 07)"
+},
+"(1 + 1/n)ⁿ의 극한은?": {
+"en": "What is the limit of (1 + 1/n)ⁿ?",
+"zh": "(1 + 1/n)ⁿ 的极限是？",
+"ja": "(1 + 1/n)ⁿ の極限は？",
+"uz": "(1 + 1/n)ⁿ ning limiti nima?",
+"ru": "Чему равен предел (1 + 1/n)ⁿ?",
+"vi": "Giới hạn của (1 + 1/n)ⁿ là gì?"
+},
+"1^∞ 꼴, 답은 e. (08장)": {
+"en": "A 1^∞ form; the answer is e. (Chapter 08)",
+"zh": "1^∞ 型，答案是 e。（第08章）",
+"ja": "1^∞ の形、答えは e。（08章）",
+"uz": "1^∞ koʻrinishi, javob e. (08-bob)",
+"ru": "Вид 1^∞, ответ e. (Глава 08)",
+"vi": "Dạng 1^∞, đáp án là e. (Chương 08)"
+},
+"미분한 비 f′/g′가 진동해서 극한이 없으면?": {
+"en": "What if the differentiated ratio f′/g′ oscillates and has no limit?",
+"zh": "求导后的比 f′/g′ 振荡而没有极限，怎么办？",
+"ja": "微分した比 f′/g′ が振動して極限がないときは？",
+"uz": "Hosilalar nisbati f′/g′ tebranib, limiti boʻlmasa-chi?",
+"ru": "Что, если отношение производных f′/g′ колеблется и не имеет предела?",
+"vi": "Nếu tỉ số đạo hàm f′/g′ dao động và không có giới hạn thì sao?"
+},
+"원래 극한도 없다": {
+"en": "The original limit does not exist either",
+"zh": "原极限也不存在",
+"ja": "元の極限もない",
+"uz": "Asl limit ham yoʻq",
+"ru": "Исходного предела тоже нет",
+"vi": "Giới hạn ban đầu cũng không có"
+},
+"로피탈은 아무 말도 해 주지 않는다": {
+"en": "L'Hôpital tells us nothing",
+"zh": "洛必达什么也不告诉我们",
+"ja": "ロピタルは何も教えてくれない",
+"uz": "Lopital hech narsa demaydi",
+"ru": "Правило Лопиталя ничего не говорит",
+"vi": "L'Hôpital không cho biết gì"
+},
+"원래 극한은 0이다": {
+"en": "The original limit is 0",
+"zh": "原极限是 0",
+"ja": "元の極限は0である",
+"uz": "Asl limit 0 ga teng",
+"ru": "Исходный предел равен 0",
+"vi": "Giới hạn ban đầu là 0"
+},
+"(x + sin x)/x는 미분한 비가 진동해도 원래 극한 1. (10장)": {
+"en": "For (x + sin x)/x the differentiated ratio oscillates, yet the original limit is 1. (Chapter 10)",
+"zh": "(x + sin x)/x 求导后的比虽然振荡，原极限却是 1。（第10章）",
+"ja": "(x + sin x)/x は微分した比が振動しても、元の極限は1。（10章）",
+"uz": "(x + sin x)/x da hosilalar nisbati tebransa ham, asl limit 1. (10-bob)",
+"ru": "Для (x + sin x)/x отношение производных колеблется, но исходный предел равен 1. (Глава 10)",
+"vi": "Với (x + sin x)/x, tỉ số đạo hàm dao động nhưng giới hạn ban đầu vẫn là 1. (Chương 10)"
+},
+"컴퓨터가 x = 10⁻⁸에서 (1 − cos x)/x² = 0을 냈다. 바른 해석은?": {
+"en": "A computer gave (1 − cos x)/x² = 0 at x = 10⁻⁸. What is the correct reading?",
+"zh": "电脑在 x = 10⁻⁸ 处算出 (1 − cos x)/x² = 0。正确的解读是？",
+"ja": "コンピュータが x = 10⁻⁸ で (1 − cos x)/x² = 0 と出しました。正しい解釈は？",
+"uz": "Kompyuter x = 10⁻⁸ da (1 − cos x)/x² = 0 chiqardi. Toʻgʻri talqin qaysi?",
+"ru": "Компьютер при x = 10⁻⁸ выдал (1 − cos x)/x² = 0. Как это понимать?",
+"vi": "Máy tính cho (1 − cos x)/x² = 0 tại x = 10⁻⁸. Hiểu thế nào cho đúng?"
+},
+"극한은 0이다": {
+"en": "The limit is 0",
+"zh": "极限是 0",
+"ja": "極限は0である",
+"uz": "Limit 0 ga teng",
+"ru": "Предел равен 0",
+"vi": "Giới hạn là 0"
+},
+"자릿수 잃기 때문이고, 극한은 1/2이다": {
+"en": "It is loss of digits; the limit is 1/2",
+"zh": "这是有效位丢失，极限是 1/2",
+"ja": "桁落ちのためで、極限は 1/2 である",
+"uz": "Bu raqamlar yoʻqolishi, limit esa 1/2",
+"ru": "Это потеря значащих цифр, а предел равен 1/2",
+"vi": "Do mất chữ số có nghĩa, giới hạn là 1/2"
+},
+"로피탈이 틀렸다": {
+"en": "L'Hôpital is wrong",
+"zh": "洛必达错了",
+"ja": "ロピタルが間違っている",
+"uz": "Lopital xato",
+"ru": "Правило Лопиталя ошибочно",
+"vi": "L'Hôpital sai"
+},
+"유한 자릿수 계산의 한계예요. (11장)": {
+"en": "A limit of finite-digit arithmetic. (Chapter 11)",
+"zh": "这是有限位数计算的局限。（第11章）",
+"ja": "有限桁の計算の限界です。（11章）",
+"uz": "Chekli xonali hisoblashning chegarasi. (11-bob)",
+"ru": "Это ограничение вычислений с конечным числом цифр. (Глава 11)",
+"vi": "Đây là hạn chế của phép tính hữu hạn chữ số. (Chương 11)"
+},
+"① 부정형이 아닌데 씀 (09장)": {
+"en": "① Used when it is not indeterminate (chapter 09)",
+"zh": "① 不是不定式却使用（第09章）",
+"ja": "① 不定形でないのに使う（09章）",
+"uz": "① Noaniqlik boʻlmasa ham qoʻllash (09-bob)",
+"ru": "① Применили, хотя это не неопределённость (глава 09)",
+"vi": "① Dùng khi không phải dạng vô định (chương 09)"
+},
+"<p>건너뛴 걸음: <b>① 대입</b>. (x² + 1)/(x + 1), x → 1은 대입하면 1. 미분한 2는 오답.</p>": {
+"en": "<p>Skipped step: <b>① substitute</b>. (x² + 1)/(x + 1), x → 1 gives 1 by substitution. The differentiated 2 is wrong.</p>",
+"zh": "<p>跳过的步骤：<b>①代入</b>。(x² + 1)/(x + 1), x → 1 代入得 1。求导得到的 2 是错误答案。</p>",
+"ja": "<p>飛ばした手順: <b>①代入</b>。(x² + 1)/(x + 1)、x → 1 は代入すると1。微分した2は誤答。</p>",
+"uz": "<p>Tashlab ketilgan qadam: <b>① oʻrniga qoʻyish</b>. (x² + 1)/(x + 1), x → 1 da 1 chiqadi. Hosiladan olingan 2 notoʻgʻri.</p>",
+"ru": "<p>Пропущенный шаг: <b>① подстановка</b>. (x² + 1)/(x + 1), x → 1 при подстановке даёт 1. Полученное дифференцированием 2 неверно.</p>",
+"vi": "<p>Bước bị bỏ qua: <b>① thay số</b>. (x² + 1)/(x + 1), x → 1 thay vào được 1. Kết quả 2 sau đạo hàm là sai.</p>"
+},
+"② 멈출 곳을 지나침 (06·09장)": {
+"en": "② Going past the stopping point (chapters 06, 09)",
+"zh": "② 越过了该停的地方（第06、09章）",
+"ja": "② 止まる所を通り過ぎる（06・09章）",
+"uz": "② Toʻxtash joyidan oʻtib ketish (06-, 09-boblar)",
+"ru": "② Проскочили место остановки (главы 06, 09)",
+"vi": "② Đi quá chỗ phải dừng (chương 06, 09)"
+},
+"<p>건너뛴 걸음: <b>미분 뒤 ① 대입</b>. eˣ/(2x + 1)에서 1이 나왔는데 또 미분해 1/2.</p>": {
+"en": "<p>Skipped step: <b>① substitute after differentiating</b>. eˣ/(2x + 1) already gave 1, but differentiating again gives 1/2.</p>",
+"zh": "<p>跳过的步骤：<b>求导后①代入</b>。eˣ/(2x + 1) 已得 1，却再求导变成 1/2。</p>",
+"ja": "<p>飛ばした手順: <b>微分の後の①代入</b>。eˣ/(2x + 1) で1が出たのに、また微分して 1/2。</p>",
+"uz": "<p>Tashlab ketilgan qadam: <b>hosiladan keyin ① oʻrniga qoʻyish</b>. eˣ/(2x + 1) da 1 chiqqan edi, yana hosila olib 1/2 qilindi.</p>",
+"ru": "<p>Пропущенный шаг: <b>① подстановка после дифференцирования</b>. eˣ/(2x + 1) уже дало 1, но ещё одно дифференцирование превратило его в 1/2.</p>",
+"vi": "<p>Bước bị bỏ qua: <b>① thay số sau khi lấy đạo hàm</b>. eˣ/(2x + 1) đã ra 1 mà lại lấy đạo hàm tiếp thành 1/2.</p>"
+},
+"③ 변신 없이 바로 미분 (08·09장)": {
+"en": "③ Differentiating without changing the form (chapters 08, 09)",
+"zh": "③ 不变形就直接求导（第08、09章）",
+"ja": "③ 変身せずにすぐ微分（08・09章）",
+"uz": "③ Koʻrinishini oʻzgartirmay hosila olish (08-, 09-boblar)",
+"ru": "③ Дифференцировали без преобразования (главы 08, 09)",
+"vi": "③ Lấy đạo hàm ngay mà không biến đổi (chương 08, 09)"
+},
+"<p>건너뛴 걸음: <b>③ 변신</b>. x · ln x, (1 + 1/n)ⁿ은 분수 꼴로 바꾼 뒤에만 로피탈.</p>": {
+"en": "<p>Skipped step: <b>③ change the form</b>. For x · ln x and (1 + 1/n)ⁿ, use L'Hôpital only after turning them into fractions.</p>",
+"zh": "<p>跳过的步骤：<b>③变形</b>。x · ln x、(1 + 1/n)ⁿ 只有化成分数形式后才能用洛必达。</p>",
+"ja": "<p>飛ばした手順: <b>③変身</b>。x · ln x、(1 + 1/n)ⁿ は分数の形に変えてからだけロピタル。</p>",
+"uz": "<p>Tashlab ketilgan qadam: <b>③ koʻrinishini oʻzgartirish</b>. x · ln x, (1 + 1/n)ⁿ uchun Lopital faqat kasrga keltirilgandan keyin.</p>",
+"ru": "<p>Пропущенный шаг: <b>③ преобразование</b>. Для x · ln x и (1 + 1/n)ⁿ правило Лопиталя — только после приведения к дроби.</p>",
+"vi": "<p>Bước bị bỏ qua: <b>③ biến đổi</b>. x · ln x, (1 + 1/n)ⁿ chỉ dùng L'Hôpital sau khi đưa về phân số.</p>"
+},
+"④ 몫의 미분과 혼동 (05장)": {
+"en": "④ Confusion with the quotient rule (chapter 05)",
+"zh": "④ 与商的求导法则混淆（第05章）",
+"ja": "④ 商の微分との混同（05章）",
+"uz": "④ Boʻlinma hosilasi bilan adashtirish (05-bob)",
+"ru": "④ Путаница с производной частного (глава 05)",
+"vi": "④ Nhầm với đạo hàm của thương (chương 05)"
+},
+"<p>로피탈은 <b>따로따로</b> 미분. (f/g)′는 다른 질문(기울기)의 공식.</p>": {
+"en": "<p>L'Hôpital differentiates top and bottom <b>separately</b>. (f/g)′ is the formula for a different question (a slope).</p>",
+"zh": "<p>洛必达是<b>分别</b>求导。(f/g)′ 是另一个问题（斜率）的公式。</p>",
+"ja": "<p>ロピタルは<b>別々に</b>微分。(f/g)′ は別の問い（傾き）の公式。</p>",
+"uz": "<p>Lopitalda hosila <b>alohida-alohida</b> olinadi. (f/g)′ boshqa savol (qiyalik) formulasi.</p>",
+"ru": "<p>По Лопиталю дифференцируют <b>по отдельности</b>. (f/g)′ — формула для другого вопроса (наклона).</p>",
+"vi": "<p>L'Hôpital lấy đạo hàm <b>riêng từng phần</b>. (f/g)′ là công thức cho câu hỏi khác (độ dốc).</p>"
+},
+"⑤ 무한 루프 (07장)": {
+"en": "⑤ Endless loop (chapter 07)",
+"zh": "⑤ 无限循环（第07章）",
+"ja": "⑤ 無限ループ（07章）",
+"uz": "⑤ Cheksiz aylanish (07-bob)",
+"ru": "⑤ Бесконечный цикл (глава 07)",
+"vi": "⑤ Vòng lặp vô hạn (chương 07)"
+},
+"<p>x/√(x² + 1)은 미분할수록 제자리. <b>도구를 바꿔</b> x로 나누면 1.</p>": {
+"en": "<p>x/√(x² + 1) keeps coming back to where it started. <b>Change tools</b>: divide by x and you get 1.</p>",
+"zh": "<p>x/√(x² + 1) 越求导越原地打转。<b>换个工具</b>，除以 x 得 1。</p>",
+"ja": "<p>x/√(x² + 1) は微分しても元に戻るだけ。<b>道具を替えて</b> x で割ると1。</p>",
+"uz": "<p>x/√(x² + 1) dan hosila olinsa, yana joyiga qaytadi. <b>Asbobni almashtiring</b>: x ga boʻlinsa 1.</p>",
+"ru": "<p>x/√(x² + 1) при дифференцировании ходит по кругу. <b>Смените инструмент</b>: разделите на x и получите 1.</p>",
+"vi": "<p>x/√(x² + 1) càng lấy đạo hàm càng về chỗ cũ. <b>Đổi công cụ</b>: chia cho x được 1.</p>"
+},
+"⑥ 진동을 「없음」으로 읽기 (10장)": {
+"en": "⑥ Reading oscillation as \"no limit\" (chapter 10)",
+"zh": "⑥ 把振荡读成“不存在”（第10章）",
+"ja": "⑥ 振動を「なし」と読む（10章）",
+"uz": "⑥ Tebranishni «limit yoʻq» deb oʻqish (10-bob)",
+"ru": "⑥ Принять колебание за «предела нет» (глава 10)",
+"vi": "⑥ Hiểu dao động là “không có giới hạn” (chương 10)"
+},
+"<p>점검표 ④. 미분한 비가 진동하면 로피탈은 <b>침묵</b>. (x + sin x)/x의 극한은 1.</p>": {
+"en": "<p>Checklist ④. If the differentiated ratio oscillates, L'Hôpital is <b>silent</b>. The limit of (x + sin x)/x is 1.</p>",
+"zh": "<p>检查表④。求导后的比若振荡，洛必达<b>保持沉默</b>。(x + sin x)/x 的极限是 1。</p>",
+"ja": "<p>点検表④。微分した比が振動すると、ロピタルは<b>沈黙</b>。(x + sin x)/x の極限は1。</p>",
+"uz": "<p>Tekshiruv ④. Hosilalar nisbati tebransa, Lopital <b>jim turadi</b>. (x + sin x)/x ning limiti 1.</p>",
+"ru": "<p>Пункт ④. Если отношение производных колеблется, правило Лопиталя <b>молчит</b>. Предел (x + sin x)/x равен 1.</p>",
+"vi": "<p>Mục kiểm tra ④. Nếu tỉ số đạo hàm dao động, L'Hôpital <b>im lặng</b>. Giới hạn của (x + sin x)/x là 1.</p>"
+},
+"⑦ g′ = 0 함정과 순환 논리 (10장)": {
+"en": "⑦ The g′ = 0 trap and circular reasoning (chapter 10)",
+"zh": "⑦ g′ = 0 陷阱与循环论证（第10章）",
+"ja": "⑦ g′ = 0 の落とし穴と循環論法（10章）",
+"uz": "⑦ g′ = 0 tuzogʻi va aylanma mantiq (10-bob)",
+"ru": "⑦ Ловушка g′ = 0 и порочный круг (глава 10)",
+"vi": "⑦ Bẫy g′ = 0 và lập luận vòng tròn (chương 10)"
+},
+"<p>점검표 ③ — 슈톨츠 반례. 그리고 sin x/x → 1을 로피탈로 「증명」하면 순환이 될 수 있음.</p>": {
+"en": "<p>Checklist ③ — Stolz's counterexample. Also, \"proving\" sin x/x → 1 with L'Hôpital can be circular.</p>",
+"zh": "<p>检查表③ — 施托尔茨反例。另外，用洛必达“证明”sin x/x → 1 可能是循环论证。</p>",
+"ja": "<p>点検表③ — シュトルツの反例。また、sin x/x → 1 をロピタルで「証明」すると循環になることがある。</p>",
+"uz": "<p>Tekshiruv ③ — Shtolts qarshi misoli. Shuningdek, sin x/x → 1 ni Lopital bilan «isbotlash» aylanma boʻlishi mumkin.</p>",
+"ru": "<p>Пункт ③ — контрпример Штольца. Кроме того, «доказательство» sin x/x → 1 по Лопиталю может оказаться порочным кругом.</p>",
+"vi": "<p>Mục kiểm tra ③ — phản ví dụ Stolz. Ngoài ra, “chứng minh” sin x/x → 1 bằng L'Hôpital có thể thành vòng tròn.</p>"
+},
+"오프닝 단톡방": {
+"en": "Opening chat",
+"zh": "开场群聊",
+"ja": "オープニングチャット",
+"uz": "Ochilish chati",
+"ru": "Вступительный чат",
+"vi": "Nhóm chat mở đầu"
+},
+"1분 점검": {
+"en": "One-minute check",
+"zh": "一分钟检查",
+"ja": "1分点検",
+"uz": "1 daqiqalik tekshiruv",
+"ru": "Проверка за минуту",
+"vi": "Kiểm tra 1 phút"
+},
+"등장인물": {
+"en": "Cast",
+"zh": "出场人物",
+"ja": "登場人物",
+"uz": "Ishtirokchilar",
+"ru": "Действующие лица",
+"vi": "Nhân vật"
+},
+"네 마당": {
+"en": "Four parts",
+"zh": "四个部分",
+"ja": "4つの部",
+"uz": "Toʻrt bosqich",
+"ru": "Четыре раздела",
+"vi": "Bốn phần"
+},
+"과정": {
+"en": "Tracks",
+"zh": "学习路线",
+"ja": "コース",
+"uz": "Kurslar",
+"ru": "Курсы",
+"vi": "Lộ trình"
+},
+"수업 방식": {
+"en": "How we teach",
+"zh": "授课方式",
+"ja": "授業のやり方",
+"uz": "Dars shakli",
+"ru": "Формат занятий",
+"vi": "Cách học"
+},
+"한 장 정리표": {
+"en": "One-page summary",
+"zh": "一页总结表",
+"ja": "1枚まとめ表",
+"uz": "Bir sahifalik jadval",
+"ru": "Сводка на одной странице",
+"vi": "Tóm tắt một trang"
+},
+"<b>실전 연습장 — 로피탈 사업장 시뮬레이터</b>": {
+"en": "<b>Practice workshop — L'Hôpital business simulator</b>",
+"zh": "<b>实战练习场 — 洛必达工厂模拟器</b>",
+"ja": "<b>実践演習場 — ロピタル工場シミュレーター</b>",
+"uz": "<b>Amaliy mashgʻulot xonasi — Lopital korxonasi simulyatori</b>",
+"ru": "<b>Практический полигон — симулятор предприятий Лопиталя</b>",
+"vi": "<b>Phòng luyện tập — mô phỏng doanh nghiệp L'Hôpital</b>"
+},
+"드론 속도계 공장, 복리 은행, AI 채점실을 운영하며 「다가갈 때의 값」을 직접 다뤄 봐요.": {
+"en": "Run a drone speedometer factory, a compound-interest bank and an AI grading room, and handle \"values as we approach\" yourself.",
+"zh": "经营无人机速度表工厂、复利银行和AI评分室，亲手处理“趋近时的值”。",
+"ja": "ドローン速度計工場、複利銀行、AI採点室を運営しながら、「近づくときの値」を自分で扱ってみましょう。",
+"uz": "Dron spidometri zavodi, murakkab foiz banki va AI baholash xonasini boshqarib, «yaqinlashgandagi qiymat» bilan oʻzingiz ishlang.",
+"ru": "Управляйте заводом спидометров для дронов, банком сложных процентов и комнатой ИИ-проверки и сами поработайте со «значением при приближении».",
+"vi": "Điều hành nhà máy đồng hồ tốc độ drone, ngân hàng lãi kép và phòng chấm điểm AI, tự tay xử lý “giá trị khi tiến gần”."
+},
+"부록": {
+"en": "Appendix",
+"zh": "附录",
+"ja": "付録",
+"uz": "Ilova",
+"ru": "Приложение",
+"vi": "Phụ lục"
+},
+"<b>로피탈 한 장 정리표</b>": {
+"en": "<b>L'Hôpital one-page summary</b>",
+"zh": "<b>洛必达一页总结表</b>",
+"ja": "<b>ロピタル1枚まとめ表</b>",
+"uz": "<b>Lopital bir sahifalik jadvali</b>",
+"ru": "<b>Сводка по Лопиталю на одной странице</b>",
+"vi": "<b>Bảng tóm tắt L'Hôpital một trang</b>"
+},
+"규칙 · 왜 되나 · 두 예제 · 다른 꼴 · 함정 · 판정 순서를 한 장에. 시험 전에 저장해 두고 보세요(인쇄·PDF 저장 가능).": {
+"en": "The rule · why it works · two examples · other forms · traps · decision order, all on one page. Save it for exam time (print or save as PDF). In Korean for now.",
+"zh": "法则 · 为什么成立 · 两个例题 · 其他形式 · 陷阱 · 判断顺序，汇于一页。可保存下来考前查看（可打印、存为PDF）。目前为韩语版。",
+"ja": "規則 · なぜ成り立つか · 例題2つ · ほかの形 · 落とし穴 · 判定の順序を1枚に。保存して試験前に見てください（印刷・PDF保存可）。今は韓国語版です。",
+"uz": "Qoida · nega ishlaydi · ikki misol · boshqa koʻrinishlar · tuzoqlar · tekshirish tartibi bir sahifada. Imtihon oldidan koʻrish uchun saqlab qoʻying (chop etish, PDF). Hozircha koreys tilida.",
+"ru": "Правило · почему работает · два примера · другие виды · ловушки · порядок решения на одной странице. Сохраните перед экзаменом (печать, PDF). Пока на корейском.",
+"vi": "Quy tắc · vì sao đúng · hai ví dụ · dạng khác · bẫy · thứ tự phán đoán trong một trang. Lưu lại để xem trước khi thi (in, lưu PDF). Hiện có bản tiếng Hàn."
+},
+"요약": {
+"en": "Summary",
+"zh": "摘要",
+"ja": "要約",
+"uz": "Xulosa",
+"ru": "Сводка",
+"vi": "Tóm tắt"
+},
+"1/n은 n이 커지면 어디로 「다가가나요」?": {
+"en": "As n grows, what does 1/n \"approach\"?",
+"zh": "n 增大时，1/n “趋近”什么？",
+"ja": "n が大きくなると 1/n はどこに「近づきますか」？",
+"uz": "n oshganda 1/n nimaga «yaqinlashadi»?",
+"ru": "К чему «приближается» 1/n, когда n растёт?",
+"vi": "Khi n tăng, 1/n “tiến gần” đến đâu?"
+},
+"극한(도착 예정지)은 0. 헷갈렸다면 01장부터 시작하세요.": {
+"en": "The limit (where it is heading) is 0. If that was confusing, start with chapter 01.",
+"zh": "极限（将要到达的地方）是 0。如果感到困惑，请从第01章开始。",
+"ja": "極限（到着予定地）は0。迷ったら01章から始めてください。",
+"uz": "Limit (borish manzili) 0. Ikkilangan boʻlsangiz, 01-bobdan boshlang.",
+"ru": "Предел (пункт назначения) равен 0. Если сомневались, начните с главы 01.",
+"vi": "Giới hạn (nơi sẽ đến) là 0. Nếu còn phân vân, hãy bắt đầu từ chương 01."
+},
+"y = x²의 그래프에서 x = 3 자리의 기울기는?": {
+"en": "What is the slope of the graph y = x² at x = 3?",
+"zh": "y = x² 的图像在 x = 3 处的斜率是？",
+"ja": "y = x² のグラフで x = 3 の所の傾きは？",
+"uz": "y = x² grafigining x = 3 dagi qiyaligi qancha?",
+"ru": "Чему равен наклон графика y = x² при x = 3?",
+"vi": "Độ dốc của đồ thị y = x² tại x = 3 là bao nhiêu?"
+},
+"(x²)′ = 2x → 6. 높이 9와 헷갈렸다면 03장 「기울기와 미분 다시 잡기」를 먼저 보세요.": {
+"en": "(x²)′ = 2x → 6. If you mixed it up with the height 9, read chapter 03 on slope and derivatives first.",
+"zh": "(x²)′ = 2x → 6。如果与高度 9 混淆了，请先看第03章“斜率与导数”。",
+"ja": "(x²)′ = 2x → 6。高さ9と混同したら、まず03章「傾きと微分」を見てください。",
+"uz": "(x²)′ = 2x → 6. Balandlik 9 bilan adashtirgan boʻlsangiz, avval qiyalik va hosila haqidagi 03-bobni oʻqing.",
+"ru": "(x²)′ = 2x → 6. Если перепутали с высотой 9, сначала прочитайте главу 03 о наклоне и производной.",
+"vi": "(x²)′ = 2x → 6. Nếu nhầm với độ cao 9, hãy đọc trước chương 03 về độ dốc và đạo hàm."
+},
+"x = 0을 넣으면 0/0이 되는 식의 극한은?": {
+"en": "What is the limit of an expression that becomes 0/0 when x = 0 is substituted?",
+"zh": "代入 x = 0 后成为 0/0 的式子，其极限是？",
+"ja": "x = 0 を代入すると 0/0 になる式の極限は？",
+"uz": "x = 0 qoʻyilganda 0/0 boʻladigan ifodaning limiti nima?",
+"ru": "Чему равен предел выражения, которое при x = 0 даёт 0/0?",
+"vi": "Giới hạn của biểu thức thành 0/0 khi thay x = 0 là gì?"
+},
+"언제나 0": {
+"en": "Always 0",
+"zh": "总是 0",
+"ja": "いつも0",
+"uz": "Doim 0",
+"ru": "Всегда 0",
+"vi": "Luôn là 0"
+},
+"언제나 1": {
+"en": "Always 1",
+"zh": "总是 1",
+"ja": "いつも1",
+"uz": "Doim 1",
+"ru": "Всегда 1",
+"vi": "Luôn là 1"
+},
+"식마다 다르다": {
+"en": "It depends on the expression",
+"zh": "因式子而异",
+"ja": "式によって違う",
+"uz": "Ifodaga bogʻliq",
+"ru": "Зависит от выражения",
+"vi": "Tùy biểu thức"
+},
+"0/0은 「정해지지 않은 꼴」. 헷갈렸다면 02장부터. 셋 다 맞혔다면 04장부터 읽어도 좋아요.": {
+"en": "0/0 is an \"undetermined form\". If that was confusing, start with chapter 02. If you got all three right, you can start with chapter 04.",
+"zh": "0/0 是“未定的形式”。如果困惑，请从第02章开始。三题全对的话，从第04章读起也可以。",
+"ja": "0/0 は「決まらない形」。迷ったら02章から。3問とも正解なら04章から読んでもかまいません。",
+"uz": "0/0 — «aniqlanmagan koʻrinish». Ikkilangan boʻlsangiz, 02-bobdan boshlang. Uchalasi ham toʻgʻri boʻlsa, 04-bobdan oʻqisangiz ham boʻladi.",
+"ru": "0/0 — «неопределённый вид». Если сомневались, начните с главы 02. Если все три ответа верны, можно начать с главы 04.",
+"vi": "0/0 là “dạng chưa xác định”. Nếu còn phân vân, hãy bắt đầu từ chương 02. Nếu đúng cả ba câu, bạn có thể đọc từ chương 04."
+},
+"극한 — 가까워지기와 같아지기": {
+"en": "Limits: Getting Closer vs. Becoming Equal",
+"zh": "极限 — 趋近与相等",
+"ja": "極限 — 近づくことと等しくなること",
+"uz": "Limit — yaqinlashish va tenglashish",
+"ru": "Предел — приближение и совпадение",
+"vi": "Giới hạn — Gần lại và bằng nhau"
+},
+"<b>극한 — 가까워지기와 같아지기</b>": {
+"en": "<b>Limits: Getting Closer vs. Becoming Equal</b>",
+"zh": "<b>极限 — 趋近与相等</b>",
+"ja": "<b>極限 — 近づくことと等しくなること</b>",
+"uz": "<b>Limit — yaqinlashish va tenglashish</b>",
+"ru": "<b>Предел — приближение и совпадение</b>",
+"vi": "<b>Giới hạn — Gần lại và bằng nhau</b>"
+},
+"0/0 수수께끼 — 정해지지 않은 꼴": {
+"en": "The 0/0 Mystery — Indeterminate Form",
+"zh": "0/0 之谜——不定的形式",
+"ja": "0/0の謎 — 定まらない形",
+"uz": "0/0 sirlari — aniqlanmagan ko'rinish",
+"ru": "Загадка 0/0 — неопределённый вид",
+"vi": "Bí ẩn 0/0 — dạng không xác định"
+},
+"<b>0/0 수수께끼 — 정해지지 않은 꼴</b>": {
+"en": "<b>The 0/0 Mystery — Indeterminate Form</b>",
+"zh": "<b>0/0 之谜——不定的形式</b>",
+"ja": "<b>0/0の謎 — 定まらない形</b>",
+"uz": "<b>0/0 sirlari — aniqlanmagan ko'rinish</b>",
+"ru": "<b>Загадка 0/0 — неопределённый вид</b>",
+"vi": "<b>Bí ẩn 0/0 — dạng không xác định</b>"
+},
+"기울기와 미분 다시 잡기": {
+"en": "Rethinking slope and derivatives",
+"zh": "重新理解斜率与导数",
+"ja": "傾きと微分を積み直す",
+"uz": "Og‘ish va hosilani qayta tushunish",
+"ru": "Переосмысляем наклон и производную",
+"vi": "Xây lại độ dốc và đạo hàm"
+},
+"<b>기울기와 미분 다시 잡기</b>": {
+"en": "<b>Rethinking slope and derivatives</b>",
+"zh": "<b>重新理解斜率与导数</b>",
+"ja": "<b>傾きと微分を積み直す</b>",
+"uz": "<b>Og‘ish va hosilani qayta tushunish</b>",
+"ru": "<b>Переосмысляем наклон и производную</b>",
+"vi": "<b>Xây lại độ dốc và đạo hàm</b>"
+},
+"확대하면 직선 — 접선과 두 함수의 비": {
+"en": "Straight when zoomed in — tangents and the ratio of two functions",
+"zh": "放大后是直线 — 切线与两个函数之比",
+"ja": "拡大すると直線 — 接線と二つの関数の比",
+"uz": "Kattalashtirsa to‘g‘ri chiziq — urinma va ikki funksiya nisbati",
+"ru": "Приближаем — прямая: касательная и отношение двух функций",
+"vi": "Phóng to thì thành đường thẳng — Tiếp tuyến và tỉ lệ của hai hàm"
+},
+"<b>확대하면 직선 — 접선과 두 함수의 비</b>": {
+"en": "<b>Straight when zoomed in — tangents and the ratio of two functions</b>",
+"zh": "<b>放大后是直线 — 切线与两个函数之比</b>",
+"ja": "<b>拡大すると直線 — 接線と二つの関数の比</b>",
+"uz": "<b>Kattalashtirsa to‘g‘ri chiziq — urinma va ikki funksiya nisbati</b>",
+"ru": "<b>Приближаем — прямая: касательная и отношение двух функций</b>",
+"vi": "<b>Phóng to thì thành đường thẳng — Tiếp tuyến và tỉ lệ của hai hàm</b>"
+},
+"로피탈의 정리 — 위아래 따로 미분하기": {
+"en": "L'Hôpital's rule — differentiate top and bottom separately",
+"zh": "洛必达法则——分别求上下导数",
+"ja": "ロピタルの定理 ― 上と下をそれぞれ微分する",
+"uz": "L'Hôpital qoidasi — surat va maxrajni alohida hosila olish",
+"ru": "Правило Лопиталя — дифференцировать верх и низ отдельно",
+"vi": "Quy tắc L'Hôpital — Đạo hàm tử và mẫu riêng rẽ"
+},
+"<b>로피탈의 정리 — 위아래 따로 미분하기</b>": {
+"en": "<b>L'Hôpital's rule — differentiate top and bottom separately</b>",
+"zh": "<b>洛必达法则——分别求上下导数</b>",
+"ja": "<b>ロピタルの定理 ― 上と下をそれぞれ微分する</b>",
+"uz": "<b>L'Hôpital qoidasi — surat va maxrajni alohida hosila olish</b>",
+"ru": "<b>Правило Лопиталя — дифференцировать верх и низ отдельно</b>",
+"vi": "<b>Quy tắc L'Hôpital — Đạo hàm tử và mẫu riêng rẽ</b>"
+},
+"한 번 더 미분 — 반복과 멈춤": {
+"en": "Differentiate once more — repetition and stopping",
+"zh": "再求导一次 — 重复与停止",
+"ja": "もう一度微分 ― 繰り返しと停止",
+"uz": "Yana bir marta hosila — takrorlash va to‘xtash",
+"ru": "Ещё раз дифференцируем — повтор и остановка",
+"vi": "Đạo hàm thêm một lần — Lặp và dừng"
+},
+"<b>한 번 더 미분 — 반복과 멈춤</b>": {
+"en": "<b>Differentiate once more — repetition and stopping</b>",
+"zh": "<b>再求导一次 — 重复与停止</b>",
+"ja": "<b>もう一度微分 ― 繰り返しと停止</b>",
+"uz": "<b>Yana bir marta hosila — takrorlash va to‘xtash</b>",
+"ru": "<b>Ещё раз дифференцируем — повтор и остановка</b>",
+"vi": "<b>Đạo hàm thêm một lần — Lặp và dừng</b>"
+},
+"무한대 경주 — ∞/∞와 자라는 속도": {
+"en": "Infinity race — ∞/∞ and growth speed",
+"zh": "无穷大赛跑 — ∞/∞ 与增长速度",
+"ja": "無限大競走 — ∞/∞ と増える速さ",
+"uz": "Cheksizlik poygasi — ∞/∞ va oʻsish tezligi",
+"ru": "Гонка бесконечностей — ∞/∞ и скорости роста",
+"vi": "Đường đua vô cực — ∞/∞ và tốc độ tăng trưởng"
+},
+"<b>무한대 경주 — ∞/∞와 자라는 속도</b>": {
+"en": "<b>Infinity race — ∞/∞ and growth speed</b>",
+"zh": "<b>无穷大赛跑 — ∞/∞ 与增长速度</b>",
+"ja": "<b>無限大競走 — ∞/∞ と増える速さ</b>",
+"uz": "<b>Cheksizlik poygasi — ∞/∞ va oʻsish tezligi</b>",
+"ru": "<b>Гонка бесконечностей — ∞/∞ и скорости роста</b>",
+"vi": "<b>Đường đua vô cực — ∞/∞ và tốc độ tăng trưởng</b>"
+},
+"<b>변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>": {
+"en": "<b>Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>",
+"zh": "<b>先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>",
+"ja": "<b>変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>",
+"uz": "<b>Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>",
+"ru": "<b>Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>",
+"vi": "<b>Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰</b>"
+},
+"오답 노트 ① — 계산 실수형": {
+"en": "Mistake Notebook ① — Calculation error type",
+"zh": "错题笔记 ① — 计算失误型",
+"ja": "回答ノート① — 計算ミス型",
+"uz": "Mashq daftari ① — hisoblash xatolari",
+"ru": "Черновик ① — ошибки счёта",
+"vi": "Ghi chú sai lầm ① — Dạng sai do tính toán"
+},
+"<b>오답 노트 ① — 계산 실수형</b>": {
+"en": "<b>Mistake Notebook ① — Calculation error type</b>",
+"zh": "<b>错题笔记 ① — 计算失误型</b>",
+"ja": "<b>回答ノート① — 計算ミス型</b>",
+"uz": "<b>Mashq daftari ① — hisoblash xatolari</b>",
+"ru": "<b>Черновик ① — ошибки счёта</b>",
+"vi": "<b>Ghi chú sai lầm ① — Dạng sai do tính toán</b>"
+},
+"오답 노트 ② — 조건 위반형": {
+"en": "Mistake Notebook ② — Condition-violation type",
+"zh": "错题笔记 ② — 违反条件型",
+"ja": "回答ノート② — 条件違反型",
+"uz": "Xato daftari ② — shart buzilishi",
+"ru": "Черновик ② — нарушение условий",
+"vi": "Ghi chú sai lầm ② — Dạng vi phạm điều kiện"
+},
+"<b>오답 노트 ② — 조건 위반형</b>": {
+"en": "<b>Mistake Notebook ② — Condition-violation type</b>",
+"zh": "<b>错题笔记 ② — 违反条件型</b>",
+"ja": "<b>回答ノート② — 条件違反型</b>",
+"uz": "<b>Xato daftari ② — shart buzilishi</b>",
+"ru": "<b>Черновик ② — нарушение условий</b>",
+"vi": "<b>Ghi chú sai lầm ② — Dạng vi phạm điều kiện</b>"
+},
+"역사와 AI — 베르누이의 편지에서 컴퓨터까지": {
+"en": "History and AI — from Bernoulli's letter to the computer",
+"zh": "历史与 AI — 从伯努利的书信到电脑",
+"ja": "歴史と AI — ベルヌーイの手紙からコンピュータまで",
+"uz": "Tarix va AI — Bernulli xatidan kompyutergacha",
+"ru": "История и ИИ — от письма Бернулли до компьютера",
+"vi": "Lịch sử và AI — Từ thư của Bernoulli đến máy tính"
+},
+"<b>역사와 AI — 베르누이의 편지에서 컴퓨터까지</b>": {
+"en": "<b>History and AI — from Bernoulli's letter to the computer</b>",
+"zh": "<b>历史与 AI — 从伯努利的书信到电脑</b>",
+"ja": "<b>歴史と AI — ベルヌーイの手紙からコンピュータまで</b>",
+"uz": "<b>Tarix va AI — Bernulli xatidan kompyutergacha</b>",
+"ru": "<b>История и ИИ — от письма Бернулли до компьютера</b>",
+"vi": "<b>Lịch sử và AI — Từ thư của Bernoulli đến máy tính</b>"
+},
+"종합 — 기말 쪽지시험과 졸업 발표": {
+"en": "Synthesis — final quiz and graduation presentations",
+"zh": "综合 — 期末小测与毕业发表",
+"ja": "総合 — 期末の小テストと卒業発表",
+"uz": "Yakuniy — yakuniy kichik test va bitiruv taqdimoti",
+"ru": "Итоги — финальный тест и выпускная защита",
+"vi": "Tổng kết — Kiểm tra cuối kỳ và lễ tốt nghiệp"
+},
+"<b>종합 — 기말 쪽지시험과 졸업 발표</b>": {
+"en": "<b>Synthesis — final quiz and graduation presentations</b>",
+"zh": "<b>综合 — 期末小测与毕业发表</b>",
+"ja": "<b>総合 — 期末の小テストと卒業発表</b>",
+"uz": "<b>Yakuniy — yakuniy kichik test va bitiruv taqdimoti</b>",
+"ru": "<b>Итоги — финальный тест и выпускная защита</b>",
+"vi": "<b>Tổng kết — Kiểm tra cuối kỳ và lễ tốt nghiệp</b>"
+},
+"← 01 극한 — 가까워지기와 같아지기": {
+"en": "← 01 Limits: Getting Closer vs. Becoming Equal",
+"zh": "← 01 极限 — 趋近与相等",
+"ja": "← 01 極限 — 近づくことと等しくなること",
+"uz": "← 01 Limit — yaqinlashish va tenglashish",
+"ru": "← 01 Предел — приближение и совпадение",
+"vi": "← 01 Giới hạn — Gần lại và bằng nhau"
+},
+"01 극한 — 가까워지기와 같아지기 →": {
+"en": "01 Limits: Getting Closer vs. Becoming Equal →",
+"zh": "01 极限 — 趋近与相等 →",
+"ja": "01 極限 — 近づくことと等しくなること →",
+"uz": "01 Limit — yaqinlashish va tenglashish →",
+"ru": "01 Предел — приближение и совпадение →",
+"vi": "01 Giới hạn — Gần lại và bằng nhau →"
+},
+"01 극한 — 가까워지기와 같아지기": {
+"en": "01 Limits: Getting Closer vs. Becoming Equal",
+"zh": "01 极限 — 趋近与相等",
+"ja": "01 極限 — 近づくことと等しくなること",
+"uz": "01 Limit — yaqinlashish va tenglashish",
+"ru": "01 Предел — приближение и совпадение",
+"vi": "01 Giới hạn — Gần lại và bằng nhau"
+},
+"← 02 0/0 수수께끼 — 정해지지 않은 꼴": {
+"en": "← 02 The 0/0 Mystery — Indeterminate Form",
+"zh": "← 02 0/0 之谜——不定的形式",
+"ja": "← 02 0/0の謎 — 定まらない形",
+"uz": "← 02 0/0 sirlari — aniqlanmagan ko'rinish",
+"ru": "← 02 Загадка 0/0 — неопределённый вид",
+"vi": "← 02 Bí ẩn 0/0 — dạng không xác định"
+},
+"02 0/0 수수께끼 — 정해지지 않은 꼴 →": {
+"en": "02 The 0/0 Mystery — Indeterminate Form →",
+"zh": "02 0/0 之谜——不定的形式 →",
+"ja": "02 0/0の謎 — 定まらない形 →",
+"uz": "02 0/0 sirlari — aniqlanmagan ko'rinish →",
+"ru": "02 Загадка 0/0 — неопределённый вид →",
+"vi": "02 Bí ẩn 0/0 — dạng không xác định →"
+},
+"02 0/0 수수께끼 — 정해지지 않은 꼴": {
+"en": "02 The 0/0 Mystery — Indeterminate Form",
+"zh": "02 0/0 之谜——不定的形式",
+"ja": "02 0/0の謎 — 定まらない形",
+"uz": "02 0/0 sirlari — aniqlanmagan ko'rinish",
+"ru": "02 Загадка 0/0 — неопределённый вид",
+"vi": "02 Bí ẩn 0/0 — dạng không xác định"
+},
+"← 03 기울기와 미분 다시 잡기": {
+"en": "← 03 Rethinking slope and derivatives",
+"zh": "← 03 重新理解斜率与导数",
+"ja": "← 03 傾きと微分を積み直す",
+"uz": "← 03 Og‘ish va hosilani qayta tushunish",
+"ru": "← 03 Переосмысляем наклон и производную",
+"vi": "← 03 Xây lại độ dốc và đạo hàm"
+},
+"03 기울기와 미분 다시 잡기 →": {
+"en": "03 Rethinking slope and derivatives →",
+"zh": "03 重新理解斜率与导数 →",
+"ja": "03 傾きと微分を積み直す →",
+"uz": "03 Og‘ish va hosilani qayta tushunish →",
+"ru": "03 Переосмысляем наклон и производную →",
+"vi": "03 Xây lại độ dốc và đạo hàm →"
+},
+"03 기울기와 미분 다시 잡기": {
+"en": "03 Rethinking slope and derivatives",
+"zh": "03 重新理解斜率与导数",
+"ja": "03 傾きと微分を積み直す",
+"uz": "03 Og‘ish va hosilani qayta tushunish",
+"ru": "03 Переосмысляем наклон и производную",
+"vi": "03 Xây lại độ dốc và đạo hàm"
+},
+"← 04 확대하면 직선 — 접선과 두 함수의 비": {
+"en": "← 04 Straight when zoomed in — tangents and the ratio of two functions",
+"zh": "← 04 放大后是直线 — 切线与两个函数之比",
+"ja": "← 04 拡大すると直線 — 接線と二つの関数の比",
+"uz": "← 04 Kattalashtirsa to‘g‘ri chiziq — urinma va ikki funksiya nisbati",
+"ru": "← 04 Приближаем — прямая: касательная и отношение двух функций",
+"vi": "← 04 Phóng to thì thành đường thẳng — Tiếp tuyến và tỉ lệ của hai hàm"
+},
+"04 확대하면 직선 — 접선과 두 함수의 비 →": {
+"en": "04 Straight when zoomed in — tangents and the ratio of two functions →",
+"zh": "04 放大后是直线 — 切线与两个函数之比 →",
+"ja": "04 拡大すると直線 — 接線と二つの関数の比 →",
+"uz": "04 Kattalashtirsa to‘g‘ri chiziq — urinma va ikki funksiya nisbati →",
+"ru": "04 Приближаем — прямая: касательная и отношение двух функций →",
+"vi": "04 Phóng to thì thành đường thẳng — Tiếp tuyến và tỉ lệ của hai hàm →"
+},
+"04 확대하면 직선 — 접선과 두 함수의 비": {
+"en": "04 Straight when zoomed in — tangents and the ratio of two functions",
+"zh": "04 放大后是直线 — 切线与两个函数之比",
+"ja": "04 拡大すると直線 — 接線と二つの関数の比",
+"uz": "04 Kattalashtirsa to‘g‘ri chiziq — urinma va ikki funksiya nisbati",
+"ru": "04 Приближаем — прямая: касательная и отношение двух функций",
+"vi": "04 Phóng to thì thành đường thẳng — Tiếp tuyến và tỉ lệ của hai hàm"
+},
+"← 05 로피탈의 정리 — 위아래 따로 미분하기": {
+"en": "← 05 L'Hôpital's rule — differentiate top and bottom separately",
+"zh": "← 05 洛必达法则——分别求上下导数",
+"ja": "← 05 ロピタルの定理 ― 上と下をそれぞれ微分する",
+"uz": "← 05 L'Hôpital qoidasi — surat va maxrajni alohida hosila olish",
+"ru": "← 05 Правило Лопиталя — дифференцировать верх и низ отдельно",
+"vi": "← 05 Quy tắc L'Hôpital — Đạo hàm tử và mẫu riêng rẽ"
+},
+"05 로피탈의 정리 — 위아래 따로 미분하기 →": {
+"en": "05 L'Hôpital's rule — differentiate top and bottom separately →",
+"zh": "05 洛必达法则——分别求上下导数 →",
+"ja": "05 ロピタルの定理 ― 上と下をそれぞれ微分する →",
+"uz": "05 L'Hôpital qoidasi — surat va maxrajni alohida hosila olish →",
+"ru": "05 Правило Лопиталя — дифференцировать верх и низ отдельно →",
+"vi": "05 Quy tắc L'Hôpital — Đạo hàm tử và mẫu riêng rẽ →"
+},
+"05 로피탈의 정리 — 위아래 따로 미분하기": {
+"en": "05 L'Hôpital's rule — differentiate top and bottom separately",
+"zh": "05 洛必达法则——分别求上下导数",
+"ja": "05 ロピタルの定理 ― 上と下をそれぞれ微分する",
+"uz": "05 L'Hôpital qoidasi — surat va maxrajni alohida hosila olish",
+"ru": "05 Правило Лопиталя — дифференцировать верх и низ отдельно",
+"vi": "05 Quy tắc L'Hôpital — Đạo hàm tử và mẫu riêng rẽ"
+},
+"← 06 한 번 더 미분 — 반복과 멈춤": {
+"en": "← 06 Differentiate once more — repetition and stopping",
+"zh": "← 06 再求导一次 — 重复与停止",
+"ja": "← 06 もう一度微分 ― 繰り返しと停止",
+"uz": "← 06 Yana bir marta hosila — takrorlash va to‘xtash",
+"ru": "← 06 Ещё раз дифференцируем — повтор и остановка",
+"vi": "← 06 Đạo hàm thêm một lần — Lặp và dừng"
+},
+"06 한 번 더 미분 — 반복과 멈춤 →": {
+"en": "06 Differentiate once more — repetition and stopping →",
+"zh": "06 再求导一次 — 重复与停止 →",
+"ja": "06 もう一度微分 ― 繰り返しと停止 →",
+"uz": "06 Yana bir marta hosila — takrorlash va to‘xtash →",
+"ru": "06 Ещё раз дифференцируем — повтор и остановка →",
+"vi": "06 Đạo hàm thêm một lần — Lặp và dừng →"
+},
+"06 한 번 더 미분 — 반복과 멈춤": {
+"en": "06 Differentiate once more — repetition and stopping",
+"zh": "06 再求导一次 — 重复与停止",
+"ja": "06 もう一度微分 ― 繰り返しと停止",
+"uz": "06 Yana bir marta hosila — takrorlash va to‘xtash",
+"ru": "06 Ещё раз дифференцируем — повтор и остановка",
+"vi": "06 Đạo hàm thêm một lần — Lặp và dừng"
+},
+"← 07 무한대 경주 — ∞/∞와 자라는 속도": {
+"en": "← 07 Infinity race — ∞/∞ and growth speed",
+"zh": "← 07 无穷大赛跑 — ∞/∞ 与增长速度",
+"ja": "← 07 無限大競走 — ∞/∞ と増える速さ",
+"uz": "← 07 Cheksizlik poygasi — ∞/∞ va oʻsish tezligi",
+"ru": "← 07 Гонка бесконечностей — ∞/∞ и скорости роста",
+"vi": "← 07 Đường đua vô cực — ∞/∞ và tốc độ tăng trưởng"
+},
+"07 무한대 경주 — ∞/∞와 자라는 속도 →": {
+"en": "07 Infinity race — ∞/∞ and growth speed →",
+"zh": "07 无穷大赛跑 — ∞/∞ 与增长速度 →",
+"ja": "07 無限大競走 — ∞/∞ と増える速さ →",
+"uz": "07 Cheksizlik poygasi — ∞/∞ va oʻsish tezligi →",
+"ru": "07 Гонка бесконечностей — ∞/∞ и скорости роста →",
+"vi": "07 Đường đua vô cực — ∞/∞ và tốc độ tăng trưởng →"
+},
+"07 무한대 경주 — ∞/∞와 자라는 속도": {
+"en": "07 Infinity race — ∞/∞ and growth speed",
+"zh": "07 无穷大赛跑 — ∞/∞ 与增长速度",
+"ja": "07 無限大競走 — ∞/∞ と増える速さ",
+"uz": "07 Cheksizlik poygasi — ∞/∞ va oʻsish tezligi",
+"ru": "07 Гонка бесконечностей — ∞/∞ и скорости роста",
+"vi": "07 Đường đua vô cực — ∞/∞ và tốc độ tăng trưởng"
+},
+"← 08 변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰": {
+"en": "← 08 Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"zh": "← 08 先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ja": "← 08 変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"uz": "← 08 Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ru": "← 08 Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"vi": "← 08 Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰"
+},
+"08 변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →": {
+"en": "08 Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →",
+"zh": "08 先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →",
+"ja": "08 変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →",
+"uz": "08 Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →",
+"ru": "08 Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →",
+"vi": "08 Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ →"
+},
+"08 변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰": {
+"en": "08 Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"zh": "08 先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ja": "08 変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"uz": "08 Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"ru": "08 Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰",
+"vi": "08 Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰"
+},
+"← 09 오답 노트 ① — 계산 실수형": {
+"en": "← 09 Mistake Notebook ① — Calculation error type",
+"zh": "← 09 错题笔记 ① — 计算失误型",
+"ja": "← 09 回答ノート① — 計算ミス型",
+"uz": "← 09 Mashq daftari ① — hisoblash xatolari",
+"ru": "← 09 Черновик ① — ошибки счёта",
+"vi": "← 09 Ghi chú sai lầm ① — Dạng sai do tính toán"
+},
+"09 오답 노트 ① — 계산 실수형 →": {
+"en": "09 Mistake Notebook ① — Calculation error type →",
+"zh": "09 错题笔记 ① — 计算失误型 →",
+"ja": "09 回答ノート① — 計算ミス型 →",
+"uz": "09 Mashq daftari ① — hisoblash xatolari →",
+"ru": "09 Черновик ① — ошибки счёта →",
+"vi": "09 Ghi chú sai lầm ① — Dạng sai do tính toán →"
+},
+"09 오답 노트 ① — 계산 실수형": {
+"en": "09 Mistake Notebook ① — Calculation error type",
+"zh": "09 错题笔记 ① — 计算失误型",
+"ja": "09 回答ノート① — 計算ミス型",
+"uz": "09 Mashq daftari ① — hisoblash xatolari",
+"ru": "09 Черновик ① — ошибки счёта",
+"vi": "09 Ghi chú sai lầm ① — Dạng sai do tính toán"
+},
+"← 10 오답 노트 ② — 조건 위반형": {
+"en": "← 10 Mistake Notebook ② — Condition-violation type",
+"zh": "← 10 错题笔记 ② — 违反条件型",
+"ja": "← 10 回答ノート② — 条件違反型",
+"uz": "← 10 Xato daftari ② — shart buzilishi",
+"ru": "← 10 Черновик ② — нарушение условий",
+"vi": "← 10 Ghi chú sai lầm ② — Dạng vi phạm điều kiện"
+},
+"10 오답 노트 ② — 조건 위반형 →": {
+"en": "10 Mistake Notebook ② — Condition-violation type →",
+"zh": "10 错题笔记 ② — 违反条件型 →",
+"ja": "10 回答ノート② — 条件違反型 →",
+"uz": "10 Xato daftari ② — shart buzilishi →",
+"ru": "10 Черновик ② — нарушение условий →",
+"vi": "10 Ghi chú sai lầm ② — Dạng vi phạm điều kiện →"
+},
+"10 오답 노트 ② — 조건 위반형": {
+"en": "10 Mistake Notebook ② — Condition-violation type",
+"zh": "10 错题笔记 ② — 违反条件型",
+"ja": "10 回答ノート② — 条件違反型",
+"uz": "10 Xato daftari ② — shart buzilishi",
+"ru": "10 Черновик ② — нарушение условий",
+"vi": "10 Ghi chú sai lầm ② — Dạng vi phạm điều kiện"
+},
+"← 11 역사와 AI — 베르누이의 편지에서 컴퓨터까지": {
+"en": "← 11 History and AI — from Bernoulli's letter to the computer",
+"zh": "← 11 历史与 AI — 从伯努利的书信到电脑",
+"ja": "← 11 歴史と AI — ベルヌーイの手紙からコンピュータまで",
+"uz": "← 11 Tarix va AI — Bernulli xatidan kompyutergacha",
+"ru": "← 11 История и ИИ — от письма Бернулли до компьютера",
+"vi": "← 11 Lịch sử và AI — Từ thư của Bernoulli đến máy tính"
+},
+"11 역사와 AI — 베르누이의 편지에서 컴퓨터까지 →": {
+"en": "11 History and AI — from Bernoulli's letter to the computer →",
+"zh": "11 历史与 AI — 从伯努利的书信到电脑 →",
+"ja": "11 歴史と AI — ベルヌーイの手紙からコンピュータまで →",
+"uz": "11 Tarix va AI — Bernulli xatidan kompyutergacha →",
+"ru": "11 История и ИИ — от письма Бернулли до компьютера →",
+"vi": "11 Lịch sử và AI — Từ thư của Bernoulli đến máy tính →"
+},
+"11 역사와 AI — 베르누이의 편지에서 컴퓨터까지": {
+"en": "11 History and AI — from Bernoulli's letter to the computer",
+"zh": "11 历史与 AI — 从伯努利的书信到电脑",
+"ja": "11 歴史と AI — ベルヌーイの手紙からコンピュータまで",
+"uz": "11 Tarix va AI — Bernulli xatidan kompyutergacha",
+"ru": "11 История и ИИ — от письма Бернулли до компьютера",
+"vi": "11 Lịch sử và AI — Từ thư của Bernoulli đến máy tính"
+},
+"← 12 종합 — 기말 쪽지시험과 졸업 발표": {
+"en": "← 12 Synthesis — final quiz and graduation presentations",
+"zh": "← 12 综合 — 期末小测与毕业发表",
+"ja": "← 12 総合 — 期末の小テストと卒業発表",
+"uz": "← 12 Yakuniy — yakuniy kichik test va bitiruv taqdimoti",
+"ru": "← 12 Итоги — финальный тест и выпускная защита",
+"vi": "← 12 Tổng kết — Kiểm tra cuối kỳ và lễ tốt nghiệp"
+},
+"12 종합 — 기말 쪽지시험과 졸업 발표 →": {
+"en": "12 Synthesis — final quiz and graduation presentations →",
+"zh": "12 综合 — 期末小测与毕业发表 →",
+"ja": "12 総合 — 期末の小テストと卒業発表 →",
+"uz": "12 Yakuniy — yakuniy kichik test va bitiruv taqdimoti →",
+"ru": "12 Итоги — финальный тест и выпускная защита →",
+"vi": "12 Tổng kết — Kiểm tra cuối kỳ và lễ tốt nghiệp →"
+},
+"12 종합 — 기말 쪽지시험과 졸업 발표": {
+"en": "12 Synthesis — final quiz and graduation presentations",
+"zh": "12 综合 — 期末小测与毕业发表",
+"ja": "12 総合 — 期末の小テストと卒業発表",
+"uz": "12 Yakuniy — yakuniy kichik test va bitiruv taqdimoti",
+"ru": "12 Итоги — финальный тест и выпускная защита",
+"vi": "12 Tổng kết — Kiểm tra cuối kỳ và lễ tốt nghiệp"
+},
+"08 변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — 로피탈 교실 — 0/0의 정체를 밝히는 수업": {
+"en": "08 Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — L'Hôpital Class — The lesson that uncovers the nature of 0/0",
+"zh": "08 先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — 洛必达教室 — 揭示0/0本质的课",
+"ja": "08 変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — ロピタル教室 — 0/0の正体を明かす授業",
+"uz": "08 Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — L'Hôpital darsi — 0/0 ning mohiyatini ochadigan dars",
+"ru": "08 Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — Урок Лопиталя — разгадка 0/0",
+"vi": "08 Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — Lớp L'Hôpital — Bài giảng giải mã 0/0"
+},
+"변신시켜 쓰기 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ 표지 — 박사, 초파리 연구원, 주판봇, 인턴 모아": {
+"en": "Change the form first — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — cover: Doctor, Fruit Fly Researcher, AbaBot, Intern Moa",
+"zh": "先变形再用 — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — 封面: 博士、果蝇研究员、算盘宝、实习生茉雅",
+"ja": "変身させて使う — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — 表紙: 博士、ショウジョウバエ研究員、アバボット、インターンのモア",
+"uz": "Avval koʻrinishini oʻzgartiramiz — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — muqovasi: Doktor, Meva pashshasi tadqiqotchisi, AbaBot, Stajyor Moa",
+"ru": "Сначала преобразуем — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — обложка: Доктор, Исследователь-дрозофила, АбаБот, Стажёрка Моа",
+"vi": "Biến đổi trước rồi dùng — 0·∞, 1^∞, ∞−∞, 0⁰, ∞⁰ — bìa: Tiến sĩ, Nhà nghiên cứu Ruồi giấm, AbaBot, Thực tập sinh Moa"
+},
+"로피탈 교실": {
+"en": "L'Hôpital Class",
+"zh": "洛必达教室",
+"ja": "ロピタル教室",
+"uz": "L'Hôpital darsi",
+"ru": "Класс Лопиталя",
+"vi": "Lớp L'Hôpital"
+},
+"3줄 요약": {
+"en": "Three-line summary",
+"zh": "三句摘要",
+"ja": "3行要約",
+"uz": "3 qatorli xulosa",
+"ru": "Кратко в 3 строках",
+"vi": "Tóm tắt 3 dòng"
+},
+"수업": {
+"en": "Lesson",
+"zh": "课程",
+"ja": "授業",
+"uz": "Dars",
+"ru": "Урок",
+"vi": "Bài học"
+},
+"큰 그림": {
+"en": "Big picture",
+"zh": "全景图",
+"ja": "全体像",
+"uz": "Katta rasm",
+"ru": "Общая картина",
+"vi": "Bức tranh lớn"
+},
+"1단계": {
+"en": "Level 1",
+"zh": "第1关",
+"ja": "1段階",
+"uz": "1-bosqich",
+"ru": "Уровень 1",
+"vi": "Cấp 1"
+},
+"2단계": {
+"en": "Level 2",
+"zh": "第2关",
+"ja": "2段階",
+"uz": "2-bosqich",
+"ru": "Уровень 2",
+"vi": "Cấp 2"
+},
+"3단계·심화": {
+"en": "Level 3 · Advanced",
+"zh": "第3关 · 进阶",
+"ja": "3段階 · 応用",
+"uz": "3-bosqich · chuqur",
+"ru": "Уровень 3 · углублённый",
+"vi": "Cấp 3 · Nâng cao"
+},
+"4단계": {
+"en": "Level 4",
+"zh": "第4关",
+"ja": "4段階",
+"uz": "4-bosqich",
+"ru": "Уровень 4",
+"vi": "Cấp 4"
+},
+"AI 판단": {
+"en": "AI verdict",
+"zh": "AI 判断",
+"ja": "AIの判断",
+"uz": "AI hukmi",
+"ru": "Суждение ИИ",
+"vi": "Phán đoán AI"
+},
+"대결": {
+"en": "Showdown",
+"zh": "对决",
+"ja": "対決",
+"uz": "Bellashuv",
+"ru": "Поединок",
+"vi": "Đối đầu"
+},
+"정리": {
+"en": "Summary",
+"zh": "总结",
+"ja": "まとめ",
+"uz": "Xulosa",
+"ru": "Итоги",
+"vi": "Tổng kết"
+},
+"색인": {
+"en": "Index",
+"zh": "索引",
+"ja": "索引",
+"uz": "Indeks",
+"ru": "Указатель",
+"vi": "Chỉ mục"
+},
+"꾸러미": {
+"en": "Export",
+"zh": "资料包",
+"ja": "まとめ入れ",
+"uz": "To'plam",
+"ru": "Пакет",
+"vi": "Gói tài liệu"
+},
+"기본": {
+"en": "Basic",
+"zh": "基础",
+"ja": "基本",
+"uz": "asosiy",
+"ru": "базовый",
+"vi": "Cơ bản"
+},
+"심화": {
+"en": "Advanced",
+"zh": "进阶",
+"ja": "応用",
+"uz": "chuqur",
+"ru": "углублённый",
+"vi": "Nâng cao"
+},
+"실전 연습장": {
+"en": "Practice workshop",
+"zh": "实战练习场",
+"ja": "実践演習場",
+"uz": "Amaliy mashg'ulot xonasi",
+"ru": "Практический полигон",
+"vi": "Phòng luyện tập thực hành"
+},
+"목차": {
+"en": "Table of contents",
+"zh": "目录",
+"ja": "目次",
+"uz": "Mundarija",
+"ru": "Оглавление",
+"vi": "Mục lục"
+},
+"줄다리기 비유": {
+"en": "Tug-of-war analogy",
+"zh": "拔河的比喻",
+"ja": "綱引きの例え",
+"uz": "Arqon tortish tashbehi",
+"ru": "Аналогия с перетягиванием каната",
+"vi": "Ví dụ kéo co"
+},
+"0 × ∞ 부정형": {
+"en": "0 × ∞ indeterminate form",
+"zh": "0 × ∞ 不定式",
+"ja": "0 × ∞ の不定形",
+"uz": "0 × ∞ noaniqligi",
+"ru": "Неопределённость 0 × ∞",
+"vi": "Dạng vô định 0 × ∞"
+},
+"1^∞ 부정형과 e": {
+"en": "1^∞ indeterminate form and e",
+"zh": "1^∞ 不定式与 e",
+"ja": "1^∞ の不定形と e",
+"uz": "1^∞ noaniqligi va e",
+"ru": "Неопределённость 1^∞ и e",
+"vi": "Dạng vô định 1^∞ và e"
+},
+"∞ − ∞ 부정형": {
+"en": "∞ − ∞ indeterminate form",
+"zh": "∞ − ∞ 不定式",
+"ja": "∞ − ∞ の不定形",
+"uz": "∞ − ∞ noaniqligi",
+"ru": "Неопределённость ∞ − ∞",
+"vi": "Dạng vô định ∞ − ∞"
+},
+"01 · 1마당 · 입문 · 약 20분": {
+"en": "01 · Part 1 · Intro · about 20 min",
+"zh": "01 · 第1部分 · 入门 · 约20分钟",
+"ja": "01 · 第1部 · 入門 · 約20分",
+"uz": "01 · 1-bosqich · boshlangʻich · taxminan 20 daqiqa",
+"ru": "01 · Раздел 1 · начальный · около 20 мин",
+"vi": "01 · Phần 1 · nhập môn · khoảng 20 phút"
+},
+"x를 2에 「넣지 않고」 다가가기만 해도, 식의 값이 어디로 가는지 알 수 있을까?": {
+"en": "Without plugging in x = 2, can you still tell where the value of the expression is heading as x approaches 2?",
+"zh": "不把x代入2，只让它不断靠近，能知道式子的值会趋向哪里吗？",
+"ja": "xを2に「入れずに」近づけるだけで、式の値がどこへ向かうかわかるだろうか？",
+"uz": "x ni 2 ga «qo'ymasdan» yaqinlashtirsangiz ham, ifodaning qiymati qayerga intilishini bilish mumkinmi?",
+"ru": "Можно ли понять, к чему стремится значение выражения, если не подставлять x = 2, а только приближаться?",
+"vi": "Không cần thay x = 2 vào, chỉ cần tiến dần tới 2, liệu có biết giá trị của biểu thức sẽ đi về đâu không?"
+},
+"첫 강의 + 쪽지시험": {
+"en": "First lecture + pop quiz",
+"zh": "开场讲解 + 小测验",
+"ja": "最初の講義 + 小テスト",
+"uz": "Birinchi ma'ruza + test",
+"ru": "Вводная лекция + короткий тест",
+"vi": "Bài giảng mở đầu + kiểm tra ngắn"
+},
+"02 · 1마당 · 입문 · 약 20분": {
+"en": "02 · Part 1 · Intro · about 20 min",
+"zh": "02 · 第1部分 · 入门 · 约20分钟",
+"ja": "02 · 第1部 · 入門 · 約20分",
+"uz": "02 · 1-bosqich · boshlangʻich · taxminan 20 daqiqa",
+"ru": "02 · Раздел 1 · начальный · около 20 мин",
+"vi": "02 · Phần 1 · nhập môn · khoảng 20 phút"
+},
+"분자도 0, 분모도 0으로 가는 식의 극한은 왜 하나로 정해지지 않을까?": {
+"en": "Why can't the limit of an expression where both numerator and denominator head to 0 be determined uniquely?",
+"zh": "分子和分母都趋向 0 的式子，为什么极限不能唯一确定？",
+"ja": "分子も0、分母も0へ向かう式の極限は、なぜ一つに決まらないのか？",
+"uz": "Surat ham, maxraj ham 0 ga intilsa, ifodaning limiti nega yagona bo'lib chiqmaydi?",
+"ru": "Почему предел выражения, у которого и числитель, и знаменатель стремятся к нулю, не определяется однозначно?",
+"vi": "Vì sao giới hạn của biểu thức mà cả tử lẫn mẫu đều tiến về 0 không được xác định duy nhất?"
+},
+"1:1 토론": {
+"en": "1:1 debate",
+"zh": "1对1讨论",
+"ja": "1対1の討論",
+"uz": "1:1 munozara",
+"ru": "Дискуссия 1 на 1",
+"vi": "Tranh luận 1:1"
+},
+"03 · 1마당 · 입문 · 약 25분": {
+"en": "03 · Part 1 · Intro · about 25 min",
+"zh": "03 · 第1部分 · 入门 · 约25分钟",
+"ja": "03 · 第1部 · 入門 · 約25分",
+"uz": "03 · 1-bosqich · boshlangʻich · taxminan 25 daqiqa",
+"ru": "03 · Раздел 1 · начальный · около 25 мин",
+"vi": "03 · Phần 1 · nhập môn · khoảng 25 phút"
+},
+"곡선 위 「한 점」에서의 기울기는, 점이 하나뿐인데 어떻게 잴 수 있을까?": {
+"en": "How can we measure the slope at a single point on a curve, when there's only one point?",
+"zh": "曲线上“一个点”的斜率，只有一个点，怎么测量？",
+"ja": "曲線上の「一点」での傾きは、点が一つしかないのにどうやって測れるのか？",
+"uz": "Egri chiziqdagi «bitta nuqta»da og'ishni, nuqta yagona bo'lsa, qanday o'lchash mumkin?",
+"ru": "Как измерить наклон в «одной точке» кривой, если точка всего одна?",
+"vi": "Độ dốc tại «một điểm» trên đường cong — nếu chỉ có một điểm thì đo bằng cách nào?"
+},
+"조별 과제": {
+"en": "Group project",
+"zh": "小组作业",
+"ja": "班ごとの課題",
+"uz": "Guruh topshirig'i",
+"ru": "Групповое задание",
+"vi": "Bài tập nhóm"
+},
+"04 · 2마당 · 보통 · 약 20분": {
+"en": "04 · Part 2 · Medium · about 20 min",
+"zh": "04 · 第2部分 · 中等 · 约20分钟",
+"ja": "04 · 第2部 · 普通 · 約20分",
+"uz": "04 · 2-bosqich · oʻrta · taxminan 20 daqiqa",
+"ru": "04 · Раздел 2 · средний · около 20 мин",
+"vi": "04 · Phần 2 · trung bình · khoảng 20 phút"
+},
+"두 함수가 같은 점에서 동시에 0이 될 때, 그 근처에서 두 값의 비는 왜 「기울기의 비」와 같아질까?": {
+"en": "When two functions both reach 0 at the same point, why does their ratio near that point equal the ratio of their slopes?",
+"zh": "两个函数在同一点同时为0时，它们附近两个值之比为什么会等于“斜率之比”？",
+"ja": "二つの関数が同じ点で同時に 0 になるとき、その近くで二つの値の比はなぜ「傾きの比」と同じになるのか？",
+"uz": "Ikki funksiya bir nuqtada bir vaqtda 0 bo'lganda, o'sha yaqinda ularning qiymatlari nisbati nega «og'ishlar nisbati»ga teng bo'ladi?",
+"ru": "Если две функции одновременно обращаются в 0 в одной точке, почему отношение двух значений рядом с ней совпадает с «отношением наклонов»?",
+"vi": "Khi hai hàm cùng bằng 0 tại một điểm, vì sao tỉ lệ giá trị gần đó lại bằng “tỉ lệ độ dốc”?"
+},
+"발표수업": {
+"en": "Presentation class",
+"zh": "展示课",
+"ja": "発表授業",
+"uz": "Taqdimot darsi",
+"ru": "Доклад",
+"vi": "Buổi thuyết trình"
+},
+"05 · 2마당 · 보통 · 약 25분": {
+"en": "05 · Part 2 · Medium · about 25 min",
+"zh": "05 · 第2部分 · 中等 · 约25分钟",
+"ja": "05 · 第2部 · 普通 · 約25分",
+"uz": "05 · 2-bosqich · oʻrta · taxminan 25 daqiqa",
+"ru": "05 · Раздел 2 · средний · около 25 мин",
+"vi": "05 · Phần 2 · trung bình · khoảng 25 phút"
+},
+"0/0이나 ∞/∞인 식의 극한을, 분자와 분모를 따로 미분해서 구해도 되는 건 언제일까?": {
+"en": "When is it valid to find the limit of a 0/0 or ∞/∞ expression by differentiating numerator and denominator separately?",
+"zh": "对于 0/0 或 ∞/∞ 形式的极限,什么时候可以分别对分子和分母求导再求极限?",
+"ja": "0/0や∞/∞の式の極限を、分子と分母を別々に微分して求めてよいのはいつだろうか？",
+"uz": "0/0 yoki ∞/∞ ko'rinishdagi limitni surat va maxrajni alohida differensiallab hisoblash qachon mumkin?",
+"ru": "Когда можно найти предел выражения вида 0/0 или ∞/∞, дифференцируя числитель и знаменатель по отдельности?",
+"vi": "Khi nào thì có thể tính giới hạn của biểu thức dạng 0/0 hoặc ∞/∞ bằng cách đạo hàm riêng tử và mẫu?"
+},
+"계산배틀": {
+"en": "Calculation battle",
+"zh": "计算对决",
+"ja": "計算バトル",
+"uz": "Hisoblash bellashuvi",
+"ru": "Битва вычислений",
+"vi": "Đấu tính toán"
+},
+"06 · 2마당 · 보통 · 약 20분": {
+"en": "06 · Part 2 · Medium · about 20 min",
+"zh": "06 · 第2部分 · 中等 · 约20分钟",
+"ja": "06 · 第2部 · 普通 · 約20分",
+"uz": "06 · 2-bosqich · oʻrta · taxminan 20 daqiqa",
+"ru": "06 · Раздел 2 · средний · около 20 мин",
+"vi": "06 · Phần 2 · trung bình · khoảng 20 phút"
+},
+"로피탈로 미분했는데도 또 0/0이 나오면 어떻게 할까? 그리고 언제 멈춰야 할까?": {
+"en": "What if you apply L'Hôpital and still get 0/0? And when should you stop?",
+"zh": "用洛必达求导后仍是0/0，该怎么办？什么时候该停止？",
+"ja": "ロピタルで微分したのに、まだ0/0になったらどうする？ そしていつ止めるべきだろうか？",
+"uz": "L'Hôpital bilan differensiallagandan keyin ham yana 0/0 chiqsa nima qilamiz? Qachon to'xtash kerak?",
+"ru": "Что делать, если после дифференцирования по Лопиталю снова получилось 0/0? И когда остановиться?",
+"vi": "Đã đạo hàm theo L'Hôpital mà vẫn 0/0 thì làm sao? Và khi nào thì nên dừng?"
+},
+"조별 토론": {
+"en": "Group discussion",
+"zh": "小组讨论",
+"ja": "班ごとの討論",
+"uz": "Guruh munozarasi",
+"ru": "Групповое обсуждение",
+"vi": "Tranh luận nhóm"
+},
+"07 · 2마당 · 보통 · 약 25분": {
+"en": "07 · Part 2 · Medium · about 25 min",
+"zh": "07 · 第2部分 · 中等 · 约25分钟",
+"ja": "07 · 第2部 · 普通 · 約25分",
+"uz": "07 · 2-bosqich · oʻrta · taxminan 25 daqiqa",
+"ru": "07 · Раздел 2 · средний · около 25 мин",
+"vi": "07 · Phần 2 · trung bình · khoảng 25 phút"
+},
+"분자와 분모가 둘 다 끝없이 커질 때, 그 비는 어디로 갈까? 로피탈은 여기서도 쓸 수 있을까?": {
+"en": "When both the numerator and denominator grow endlessly, where does their ratio go? Can L'Hôpital be used here too?",
+"zh": "分子与分母都无限增大时，它们的比会趋向何处？洛必达在这里也能用吗？",
+"ja": "分子と分母がともに果てしなく大きくなるとき、その比はどこへ向かうのか？ ロピタルはここでも使えるのか？",
+"uz": "Surat va maxraj ikkalasi cheksiz ortganda, ularning nisbati qayerga boradi? Bu yerda ham L'Hôpital ishlaydimi?",
+"ru": "Что происходит, когда числитель и знаменатель оба бесконечно растут? Куда стремится отношение? Работает ли здесь Лопиталь?",
+"vi": "Khi cả tử và mẫu đều tăng vô hạn, tỉ số của chúng sẽ đi về đâu? L'Hôpital có dùng được ở đây không?"
+},
+"08 · 2마당 · 도전 · 약 25분": {
+"en": "08 · Part 2 · Challenge · about 25 min",
+"zh": "08 · 第2部分 · 挑战 · 约25分钟",
+"ja": "08 · 第2部 · 挑戦 · 約25分",
+"uz": "08 · 2-bosqich · qiyin · taxminan 25 daqiqa",
+"ru": "08 · Раздел 2 · сложный · около 25 мин",
+"vi": "08 · Phần 2 · thử thách · khoảng 25 phút"
+},
+"0 × ∞나 1^∞처럼 분수가 아닌 부정형은, 어떻게 로피탈을 쓸 수 있는 꼴로 바꿀까?": {
+"en": "How can indeterminate forms that aren't fractions, like 0 × ∞ or 1^∞, be turned into a form where L'Hôpital can be used?",
+"zh": "像0 × ∞或1^∞这样不是分数的不定式，怎样变形成能用洛必达的形式？",
+"ja": "0 × ∞ や 1^∞ のように分数ではない不定形は、どうすればロピタルを使える形に変えられるか？",
+"uz": "0 × ∞ yoki 1^∞ kabi kasr bo'lmagan aniqlanmagan ko'rinishlarni L'Hôpital qo'llanadigan shaklga qanday keltirish mumkin?",
+"ru": "Как превратить неопределённости вроде 0 × ∞ или 1^∞, которые не являются дробями, в вид, где можно применить правило Лопиталя?",
+"vi": "Những dạng vô định không phải phân số như 0 × ∞ hay 1^∞ sẽ được biến đổi thế nào để áp dụng được L'Hôpital?"
+},
+"역할극 수업": {
+"en": "Role-play class",
+"zh": "角色扮演课",
+"ja": "ロールプレイ授業",
+"uz": "Rolli o'yin darsi",
+"ru": "Ролевая игра",
+"vi": "Lớp nhập vai"
+},
+"09 · 3마당 · 보통 · 약 20분": {
+"en": "09 · Part 3 · Medium · about 20 min",
+"zh": "09 · 第3部分 · 中等 · 约20分钟",
+"ja": "09 · 第3部 · 普通 · 約20分",
+"uz": "09 · 3-bosqich · oʻrta · taxminan 20 daqiqa",
+"ru": "09 · Раздел 3 · средний · около 20 мин",
+"vi": "09 · Phần 3 · trung bình · khoảng 20 phút"
+},
+"로피탈의 계산이 틀리는 가장 흔한 이유는 무엇이고, 어떤 습관으로 막을 수 있을까?": {
+"en": "Why does L'Hôpital's rule go wrong most often in calculations, and what habit prevents it?",
+"zh": "洛必达计算出错最常见的原因是什么？用什么习惯可以避免？",
+"ja": "ロピタルの計算が間違う最もよくある理由は何で、どんな習慣で防げるだろうか？",
+"uz": "L'Hôpital hisobida eng ko'p uchraydigan xato sabablari qanday va ularni qanday odat bilan oldini olish mumkin?",
+"ru": "Какая самая частая причина ошибок в вычислениях при применении правила Лопиталя и какой привычкой их можно избежать?",
+"vi": "Nguyên nhân phổ biến nhất khiến phép tính L'Hôpital sai là gì, và có thể phòng tránh bằng thói quen nào?"
+},
+"찬반 토론": {
+"en": "Pro/con debate",
+"zh": "正反方辩论",
+"ja": "賛否討論",
+"uz": "Ha/yo'q munozarasi",
+"ru": "Дебаты «за и против»",
+"vi": "Tranh luận đúng sai"
+},
+"10 · 3마당 · 도전 · 약 25분": {
+"en": "10 · Part 3 · Challenge · about 25 min",
+"zh": "10 · 第3部分 · 挑战 · 约25分钟",
+"ja": "10 · 第3部 · 挑戦 · 約25分",
+"uz": "10 · 3-bosqich · qiyin · taxminan 25 daqiqa",
+"ru": "10 · Раздел 3 · сложный · около 25 мин",
+"vi": "10 · Phần 3 · thử thách · khoảng 25 phút"
+},
+"0/0도 확인하고 절차도 지켰는데, 로피탈이 엉뚱한 결론을 내는 경우는 왜 생길까?": {
+"en": "Even when you've confirmed 0/0 and followed the procedure, why does L'Hôpital sometimes give a wrong conclusion?",
+"zh": "0/0 也确认了，步骤也遵守了，洛必达为什么还会得出荒谬的结论？",
+"ja": "0/0も確認し、手順も守ったのに、ロピタルが間違った結論を出すのはなぜ起きるのか？",
+"uz": "0/0 ekanini tekshirib, qadamlarni ham to'g'ri bajarsangiz ham, L'Hôpital nega noto'g'ri natija berishi mumkin?",
+"ru": "Даже если проверили 0/0 и соблюли процедуру, почему правило Лопиталя иногда выдаёт неверный результат?",
+"vi": "Dù đã kiểm tra 0/0 và làm đúng quy trình, vì sao L'Hôpital vẫn có thể cho kết luận sai?"
+},
+"11 · 4마당 · 보통 · 약 20분": {
+"en": "11 · Part 4 · Medium · about 20 min",
+"zh": "11 · 第4部分 · 中等 · 约20分钟",
+"ja": "11 · 第4部 · 普通 · 約20分",
+"uz": "11 · 4-bosqich · oʻrta · taxminan 20 daqiqa",
+"ru": "11 · Раздел 4 · средний · около 20 мин",
+"vi": "11 · Phần 4 · trung bình · khoảng 20 phút"
+},
+"이 규칙은 왜 로피탈의 이름으로 불릴까? 그리고 컴퓨터와 AI는 「다가갈 때의 값」을 어떻게 다룰까?": {
+"en": "Why is this rule named after L'Hôpital? And how do computers and AI handle the \"value when approaching\"?",
+"zh": "这条法则为什么以洛必达之名流传？而电脑和 AI 又如何处理「逼近时的值」？",
+"ja": "このルールはなぜロピタルの名前で呼ばれるのか? そして、コンピュータと AI は「近づいていく先の値」をどう扱うのか?",
+"uz": "Bu qoida nega L'Hôpital nomi bilan ataladi? Kompyuter va AI «yaqinlashgandagi qiymat»ni qanday hal qiladi?",
+"ru": "Почему правило называется именем Лопиталя? И как компьютер и ИИ работают со значением «при приближении»?",
+"vi": "Vì sao quy tắc này mang tên L'Hôpital? Và máy tính với AI xử lý \"giá trị khi tiến gần\" như thế nào?"
+},
+"발표 + 질의응답": {
+"en": "Presentation + Q&A",
+"zh": "展示 + 问答",
+"ja": "発表 + 質疑応答",
+"uz": "Taqdimot + savol-javob",
+"ru": "Доклад + вопросы",
+"vi": "Thuyết trình + hỏi đáp"
+},
+"12 · 4마당 · 보통 · 약 25분": {
+"en": "12 · Part 4 · Medium · about 25 min",
+"zh": "12 · 第4部分 · 中等 · 约25分钟",
+"ja": "12 · 第4部 · 普通 · 約25分",
+"uz": "12 · 4-bosqich · oʻrta · taxminan 25 daqiqa",
+"ru": "12 · Раздел 4 · средний · около 25 мин",
+"vi": "12 · Phần 4 · trung bình · khoảng 25 phút"
+},
+"처음 보는 극한 문제를 받았을 때, 어떤 순서로 생각하면 로피탈을 바르게 쓰고 틀리지 않을까?": {
+"en": "When handed an unfamiliar limit problem, what order of thinking lets you apply L'Hôpital correctly without mistakes?",
+"zh": "遇到从未见过的极限题时，按怎样的顺序思考，才能正确使用洛必达法则而不出错？",
+"ja": "初めて見る極限の問題を受けたとき、どんな順序で考えれば、ロピタルを正しく使え、間違えずに済むでしょうか?",
+"uz": "Ilgari ko'rilmagan limit masalasi berilganda, L'Hôpital'ni to'g'ri va xatosiz qo'llash uchun qanday tartibda fikrlash kerak?",
+"ru": "Получив незнакомую задачу на предел, в каком порядке стоит рассуждать, чтобы правильно применить правило Лопиталя и не ошибиться?",
+"vi": "Khi gặp một bài toán giới hạn lạ, nên suy nghĩ theo thứ tự nào để dùng L'Hôpital đúng và không sai?"
+},
+"쪽지시험 + 졸업 발표": {
+"en": "Pop quiz + graduation presentation",
+"zh": "小测验 + 毕业报告",
+"ja": "小テスト + 卒業発表",
+"uz": "Test + bitiruv taqdimoti",
+"ru": "Квиз + защита проекта",
+"vi": "Kiểm tra ngắn + thuyết trình tốt nghiệp"
+},
+"마지막 장": {
+"en": "Final chapter",
+"zh": "最后一章",
+"ja": "最後の章",
+"uz": "Oxirgi bob",
+"ru": "Последняя глава",
+"vi": "Chương cuối"
+},
+"시뮬레이터": {
+"en": "Simulator",
+"zh": "模拟器",
+"ja": "シミュレーター",
+"uz": "Simulyator",
+"ru": "Симулятор",
+"vi": "Mô phỏng"
+},
+"#raw": [
+[
+"assets/widgets.en.js",
+"xˣ (x의 x제곱)",
+"xˣ (x to the power x)"
+],
+[
+"assets/widgets.en.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1 (wrong). It was never 0/0 to begin with."
+],
+[
+"assets/widgets.zh.js",
+"xˣ (x의 x제곱)",
+"xˣ（x 的 x 次方）"
+],
+[
+"assets/widgets.zh.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1（错误）。一开始就不是 0/0。"
+],
+[
+"assets/widgets.ja.js",
+"xˣ (x의 x제곱)",
+"xˣ（x の x 乗）"
+],
+[
+"assets/widgets.ja.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1（誤答）。最初から 0/0 ではありませんでした。"
+],
+[
+"assets/widgets.uz.js",
+"xˣ (x의 x제곱)",
+"xˣ (x ning x-darajasi)"
+],
+[
+"assets/widgets.uz.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1 (notoʻgʻri). Boshidanoq 0/0 emas edi."
+],
+[
+"assets/widgets.ru.js",
+"xˣ (x의 x제곱)",
+"xˣ (x в степени x)"
+],
+[
+"assets/widgets.ru.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1 (неверно). Это с самого начала не 0/0."
+],
+[
+"assets/widgets.vi.js",
+"xˣ (x의 x제곱)",
+"xˣ (x mũ x)"
+],
+[
+"assets/widgets.vi.js",
+"1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.",
+"1 / 1 → 1 (sai). Ngay từ đầu đã không phải 0/0."
+],
+[
+"assets/widgets.en.js",
+". 자라는 빠르기 순서:",
+". Order of growth speed:"
+],
+[
+"assets/widgets.ja.js",
+"' (x의 '",
+"'（x の '"
+],
+[
+"assets/widgets.ja.js",
+"+'%)</p><p class=\"'+(x<0.2",
+"+'%）</p><p class=\"'+(x<0.2"
+],
+[
+"assets/widgets.ja.js",
+"(1로 모임)</p><p><span style=\"color:#c9302c\">빨강</span>: 미분한 비 (1 + cos x)/1 → 0과 2 사이를 끝없이 왔다 갔다</p><p class=\"a\">미분한 비의 극한이 없으면 로피탈은 아무 말도 해 주지 않아요. 「원래 극한도 없다」가 아니에요 — 이 예에서는 원래 극한이 1로 멀쩡히 있어요.</p>",
+"（1に集まる）</p><p><span style=\"color:#c9302c\">赤</span>: 微分した比 (1 + cos x)/1 → 0と2の間を限りなく行き来する</p><p class=\"a\">微分した比の極限がないとき、ロピタルは何も教えてくれません。「元の極限もない」という意味ではありません。この例では、元の極限は1としてきちんと存在します。</p>"
+],
+[
+"assets/widgets.uz.js",
+"에서 비어 있는 자리)",
+" da boʻsh turgan joy)"
+],
+[
+"assets/widgets.uz.js",
+"에서의 기울기 비 f′(a) ÷ g′(a) = ",
+" da qiyaliklar nisbati f′(a) ÷ g′(a) = "
+],
+[
+"assets/widgets.uz.js",
+"에서 ",
+" da "
+],
+[
+"assets/widgets.ru.js",
+"에서 비어 있는 자리)",
+", пропущенная точка)"
+],
+[
+"assets/widgets.ru.js",
+"에서의 기울기 비 f′(a) ÷ g′(a) = ",
+": отношение наклонов f′(a) ÷ g′(a) = "
+],
+[
+"assets/widgets.ru.js",
+"에서 ",
+": "
+],
+[
+"assets/widgets.uz.js",
+"와 두 점을 잇는 직선",
+" va ikki nuqtani tutashtiruvchi toʻgʻri chiziq"
+],
+[
+"assets/widgets.ru.js",
+"이에요.</p>",
+".</p>"
+],
+[
+"assets/widgets.ru.js",
+"'при컴퓨터 속 cos x = '",
+"': в компьютере cos x = '"
+],
+[
+"assets/practice.uz.js",
+"'오차'",
+"'Xatolik'"
+],
+[
+"assets/practice.uz.js",
+"연속 복리 한계 (넘을 수 없음)",
+"Uzluksiz foiz chegarasi (oshib boʻlmaydi)"
+],
+[
+"assets/practice.uz.js",
+"원, 한계보다 ",
+" von, chegaradan "
+],
+[
+"assets/practice.uz.js",
+"원 적어요.",
+" von kam."
+],
+[
+"assets/practice.uz.js",
+"'원'",
+"' von'"
+],
+[
+"assets/practice.uz.js",
+"'marta bo‘lsa '",
+"' marta boʻlsa '"
+],
+[
+"assets/practice.ru.js",
+"원, на ",
+" вон, на "
+],
+[
+"assets/practice.ru.js",
+"원 적어요.",
+" вон меньше предела."
+],
+[
+"assets/practice.ru.js",
+"'원'",
+"' вон'"
+],
+[
+"assets/practice.ru.js",
+"'이에요.'",
+"'.'"
+],
+[
+"assets/practice.ru.js",
+"'раз — '",
+"' раз — '"
+],
+[
+"assets/practice.ru.js",
+"'в секунду '",
+"' с: '"
+],
+[
+"07_infinity_race.en.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+" &lt; powers &lt; exponentials)."
+],
+[
+"07_infinity_race.zh.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+""
+],
+[
+"07_infinity_race.ja.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+" &lt; 累乗 &lt; 指数）を学びます。"
+],
+[
+"07_infinity_race.uz.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+" &lt; daraja &lt; koʻrsatkichli funksiya)."
+],
+[
+"07_infinity_race.ru.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+" &lt; степень &lt; экспонента)."
+],
+[
+"07_infinity_race.vi.html",
+" < 거듭제곱 < 지수)를 배웁니다.",
+" &lt; lũy thừa &lt; hàm mũ)."
+]
+]
+}

@@ -52,7 +52,7 @@ var FN={
   sub:{t:'1/x − 1/sin x',a:0,f:function(x){return 1/x-1/Math.sin(x);},lim:0,yr:[-0.5,0.5],xr:[-2.5,2.5]},
   xlnx:{t:'x · ln x',a:0,f:function(x){return x>0?x*Math.log(x):NaN;},lim:0,yr:[-0.5,0.5],xr:[0,1.2],side:'right'},
   meme:{t:'(1 − x¹⁰⁰) / (1 − x²)',a:1,f:function(x){return (1-Math.pow(x,100))/(1-x*x);},lim:50,yr:[0,60],xr:[0.6,1.03]},
-  xx:{t:'xˣ (x의 x제곱)',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
+  xx:{t:'xˣ (x в степени x)',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
   notf:{t:'(x² + 1) / (x + 1)',a:1,f:function(x){return (x*x+1)/(x+1);},lim:1,yr:[0,2],xr:[0,2]}
 };
 window.FN=FN;
@@ -67,7 +67,7 @@ W.seq=function(el,o){
     var shown=Math.min(N,60);for(var k=1;k<=shown;k++)E('circle',{cx:X(1/k),cy:70,r:k===shown?6:3.5,fill:k===shown?C.r:C.b,opacity:k===shown?1:.55},s);
     if(N>60)E('circle',{cx:X(1/N),cy:70,r:6,fill:C.r},s);
     E('circle',{cx:X(0),cy:70,r:7,fill:'#fff',stroke:C.g,'stroke-width':3},s);tx(s,X(0)-8,48,'0 (пункт назначения)',{fill:C.g,'font-size':12,'font-weight':700});
-    ou.innerHTML='<p>n = <b>'+N.toLocaleString('ko-KR')+'</b>, когда 1/n = <b>'+nf(1/N,8)+'</b>. Расстояние до 0 — '+nf(1/N,8)+'이에요.</p><p class="'+(N>=1000?'g':'a')+'">'+(N>=1000?'Очень близко к 0, но всё ещё не 0. «Приближаться» и «быть равным» — разные вещи.':'Увеличивайте n. Красная точка приближается к 0.')+'</p>';}
+    ou.innerHTML='<p>n = <b>'+N.toLocaleString('ko-KR')+'</b>, когда 1/n = <b>'+nf(1/N,8)+'</b>. Расстояние до 0 — '+nf(1/N,8)+'.</p><p class="'+(N>=1000?'g':'a')+'">'+(N>=1000?'Очень близко к 0, но всё ещё не 0. «Приближаться» и «быть равным» — разные вещи.':'Увеличивайте n. Красная точка приближается к 0.')+'</p>';}
   draw();
 };
 DUELS.seq=function(){var n=1000000,v=1/n;return {fly:true,robo:false,report:'При n = 1,000,000 1/n = 0.000001. Оно больше 0, поэтому «стало 0» неверно. Но значение предела (пункт назначения) равно 0.'};};
@@ -81,7 +81,7 @@ W.table=function(el,o){
   function draw(){var F=FN[key],a=F.a;g.innerHTML='';
     var P=plot(g,{w:620,h:260,xr:F.xr,yr:F.yr,fns:[{f:F.f,col:C.b}],label:F.t+'график'});
     if(F.lim!=null)E('circle',{cx:P.X(a),cy:P.Y(F.lim),r:6,fill:'#fff',stroke:C.r,'stroke-width':2.5},P.s);
-    tx(P.s,P.p+8,P.p+18,'y = '+F.t+(F.lim!=null?'   (пустой кружок = x = '+a+'에서 비어 있는 자리)':''),{'font-size':12,fill:C.b});
+    tx(P.s,P.p+8,P.p+18,'y = '+F.t+(F.lim!=null?'   (пустой кружок = x = '+a+', пропущенная точка)':''),{'font-size':12,fill:C.b});
     var rows='',sd=F.side||side;
     for(var k=1;k<=K;k++){var h=Math.pow(10,-k),L=sd!=='right'?F.f(a-h):null,R=sd!=='left'?F.f(a+h):null;
       rows+='<tr><td>10^−'+k+' = '+nf(h,8)+'</td><td>'+(L==null?'—':nf(L,7))+'</td><td>'+(R==null?'—':nf(R,7))+'</td></tr>';}
@@ -180,7 +180,7 @@ W.dcards=function(el,o){
   var k=0,x0=o.x0||0.5;var c=ctrl(el);radio(c,'Функция:',DF.map(function(d,i){return [i,d[1]];}),0,function(v){k=v;draw();});
   var c2=ctrl(el);slider(c2,'Точка проверки x',0.1,2,0.1,x0,function(v){x0=v;draw();return nf(v,2);});var ou=out(el);
   function draw(){var d=DF[k],h=1e-5,num=(d[3](x0+h)-d[3](x0-h))/(2*h),fm=d[4](x0);
-    ou.innerHTML='<div class="tw"><table class="tb"><tbody><tr><th>Функция f(x)</th><td><b>'+d[1]+'</b></td></tr><tr><th>Производная f′(x) по формуле</th><td><b>'+d[2]+'</b> → x = '+nf(x0,2)+'에서 '+nf(fm,5)+'</td></tr><tr><th>Наклон, измеренный числами (h = 0.00001)</th><td>'+nf(num,5)+'</td></tr></tbody></table></div><p class="g">Наклон по формуле и наклон, измеренный числами, совпадают. Формула — это заранее составленная таблица результатов «измерения с уменьшением h».</p>';}
+    ou.innerHTML='<div class="tw"><table class="tb"><tbody><tr><th>Функция f(x)</th><td><b>'+d[1]+'</b></td></tr><tr><th>Производная f′(x) по формуле</th><td><b>'+d[2]+'</b> → x = '+nf(x0,2)+': '+nf(fm,5)+'</td></tr><tr><th>Наклон, измеренный числами (h = 0.00001)</th><td>'+nf(num,5)+'</td></tr></tbody></table></div><p class="g">Наклон по формуле и наклон, измеренный числами, совпадают. Формула — это заранее составленная таблица результатов «измерения с уменьшением h».</p>';}
   draw();
 };
 DUELS.dcards=function(){var x=0,h=1e-6,s=(Math.sin(x+h)-Math.sin(x-h))/(2*h);return {fly:true,robo:false,report:'Наклон sin x при x = 0, измеренный числами, '+nf(s,6)+', формула cos 0 = 1. Ответ AbaBot «производная sin x равна sin x» неверен (это свойство eˣ).'};};
@@ -203,7 +203,7 @@ W.tangent=function(el,o){
   draw();
 };
 
-/* ② 두 함수가 같은 점에서 0일 때: 값의 비 ≈ 기울기의 비 (원자료 그림의 확대경) */
+/* ② 두 함수가 같은 점: 0일 때: 값의 비 ≈ 기울기의 비 (원자료 그림의 확대경) */
 var TW={
   ex:{t:'f = sin x,  g = eˣ − 1',f:Math.sin,g:function(x){return Math.exp(x)-1;},fd:Math.cos,gd:Math.exp,a:0},
   q:{t:'f = x² − 4,  g = x − 2',f:function(x){return x*x-4;},g:function(x){return x-2;},fd:function(x){return 2*x;},gd:function(){return 1;},a:2},
@@ -216,7 +216,7 @@ W.twoline=function(el,o){
     var P=plot(g,{w:620,h:300,xr:[a-w,a+w],yr:[-h,h],fns:[{f:T.f,col:C.g,w:3},{f:T.g,col:C.r,w:3}],label:'Две функции и увеличение'});
     var x=a+w*0.6,fv=T.f(x),gv=T.g(x);E('line',{x1:P.X(x),y1:P.Y(0),x2:P.X(x),y2:P.Y(fv),stroke:C.g,'stroke-width':5,opacity:.5},P.s);E('line',{x1:P.X(x)+6,y1:P.Y(0),x2:P.X(x)+6,y2:P.Y(gv),stroke:C.r,'stroke-width':5,opacity:.5},P.s);
     E('circle',{cx:P.X(a),cy:P.Y(0),r:5,fill:C.k},P.s);tx(P.s,P.p+8,P.p+18,'Зелёный = f, красный = g. Вертикальные полосы = значения f и g в правой точке',{'font-size':12});
-    ou.innerHTML='<p>Правая точка x = '+nf(x,5)+'에서 f ÷ g = '+nf(fv,5)+' ÷ '+nf(gv,5)+' = <b>'+nf(fv/gv,5)+'</b></p><p>a = '+a+'에서의 기울기 비 f′(a) ÷ g′(a) = '+nf(T.fd(a),4)+' ÷ '+nf(T.gd(a),4)+' = <b>'+nf(T.fd(a)/T.gd(a),5)+'</b></p><p class="'+(z>20?'g':'a')+'">'+(z>20?'При сильном увеличении обе кривые выглядят как прямые, а отношение значений почти совпадает с отношением наклонов.':'Увеличьте масштаб. Две кривые выпрямятся, как прямые, и отношения сблизятся.')+'</p>';}
+    ou.innerHTML='<p>Правая точка x = '+nf(x,5)+': f ÷ g = '+nf(fv,5)+' ÷ '+nf(gv,5)+' = <b>'+nf(fv/gv,5)+'</b></p><p>a = '+a+': отношение наклонов f′(a) ÷ g′(a) = '+nf(T.fd(a),4)+' ÷ '+nf(T.gd(a),4)+' = <b>'+nf(T.fd(a)/T.gd(a),5)+'</b></p><p class="'+(z>20?'g':'a')+'">'+(z>20?'При сильном увеличении обе кривые выглядят как прямые, а отношение значений почти совпадает с отношением наклонов.':'Увеличьте масштаб. Две кривые выпрямятся, как прямые, и отношения сблизятся.')+'</p>';}
   draw();
 };
 DUELS.twoline=function(){var x=1e-3,r=Math.sin(x)/(Math.exp(x)-1);return {fly:true,robo:false,report:'При x = 0.001 sin x ÷ (eˣ − 1) = '+nf(r,5)+'. Отношение наклонов cos 0 ÷ e⁰ = 1 почти то же. Ответ «0 ÷ 0, значит 0» неверен.'};};
@@ -230,7 +230,7 @@ var LH={
   ex2:{t:'(eˣ − 1 − x)/x², x → 0',s:[{e:'(eˣ − 1 − x) / x²',v:'0 / 0',d:1,dn:'(eˣ − 1 − x)′ = eˣ − 1',dd:'(x²)′ = 2x'},{e:'(eˣ − 1) / (2x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(2x)′ = 2'},{e:'eˣ / 2',v:'1 / 2',ans:'1/2'}]},
   exq:{t:'(eˣ − 1)/(x² + x), x → 0',s:[{e:'(eˣ − 1) / (x² + x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(x² + x)′ = 2x + 1'},{e:'eˣ / (2x + 1)',v:'1 / 1 = 1',ans:'1',bad:'eˣ / 2 → 1/2 (неверно). Это было не 0/0, но дифференцировали снова.'}]},
   meme:{t:'(1 − x¹⁰⁰)/(1 − x²), x → 1',s:[{e:'(1 − x¹⁰⁰) / (1 − x²)',v:'0 / 0',d:1,dn:'(1 − x¹⁰⁰)′ = −100x⁹⁹',dd:'(1 − x²)′ = −2x'},{e:'(−100x⁹⁹) / (−2x)',v:'−100 / −2 = 50',ans:'50'}],note:'Даже без Лопиталя: 1 − x¹⁰⁰ = (1 − x²)(1 + x² + x⁴ + … + x⁹⁸), сокращаем — получаем 50 единиц → 50. Тот же ответ.'},
-  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.'}]},
+  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1 (неверно). Это с самого начала не 0/0.'}]},
   notf:{t:'(x² + 1)/(x + 1), x → 1',s:[{e:'(x² + 1) / (x + 1)',v:'2 / 2 = 1',ans:'1',bad:'2x / 1 → 2 (неверно). Изначально это было не 0/0.'}]},
   lnx:{t:'ln x / x, x → ∞',s:[{e:'ln x / x',v:'∞ / ∞',d:1,dn:'(ln x)′ = 1/x',dd:'(x)′ = 1'},{e:'(1/x) / 1',v:'0 / 1 = 0',ans:'0'}]},
   x2e:{t:'x² / eˣ, x → ∞',s:[{e:'x² / eˣ',v:'∞ / ∞',d:1,dn:'(x²)′ = 2x',dd:'(eˣ)′ = eˣ'},{e:'2x / eˣ',v:'∞ / ∞',d:1,dn:'(2x)′ = 2',dd:'(eˣ)′ = eˣ'},{e:'2 / eˣ',v:'2 / ∞ → 0',ans:'0'}]},
@@ -300,7 +300,7 @@ DUELS.comp=function(){var v=Math.pow(1+1/1e6,1e6);return {fly:true,robo:false,re
 W.osc=function(el,o){
   var R=o.R||60,g=H('div',null,null,el),ou=out(el);var c=ctrl(el);slider(c,'Конец диапазона x',20,200,5,R,function(v){R=v;draw();return nf(v,0);});
   function draw(){g.innerHTML='';plot(g,{w:620,h:280,xr:[1,R],yr:[-0.2,2.2],n:900,fns:[{f:function(x){return 1+Math.cos(x);},col:C.r,w:1.6},{f:function(x){return (x+Math.sin(x))/x;},col:C.b,w:3}],label:'Исходное отношение и отношение производных'});
-    ou.innerHTML='<p><span style="color:var(--info)">Синий</span>: исходное отношение (x + sin x)/x → x = '+R+'에서 '+nf((R+Math.sin(R))/R,5)+' (сходится к 1)</p><p><span style="color:#c9302c">Красный</span>: производная дробь (1 + cos x)/1 → колеблется между 0 и 2 бесконечно</p><p class="a">Если предел производной дроби не существует, правило Лопиталя ничего не скажет. Это не значит, что «исходного предела тоже нет» — в этом примере исходный предел спокойно равен 1.</p>';}
+    ou.innerHTML='<p><span style="color:var(--info)">Синий</span>: исходное отношение (x + sin x)/x → x = '+R+': '+nf((R+Math.sin(R))/R,5)+' (сходится к 1)</p><p><span style="color:#c9302c">Красный</span>: производная дробь (1 + cos x)/1 → колеблется между 0 и 2 бесконечно</p><p class="a">Если предел производной дроби не существует, правило Лопиталя ничего не скажет. Это не значит, что «исходного предела тоже нет» — в этом примере исходный предел спокойно равен 1.</p>';}
   draw();
 };
 DUELS.osc=function(){var x=1000;return {fly:true,robo:false,report:'При x = 1000 исходное отношение = '+nf((x+Math.sin(x))/x,5)+'. При увеличении x результат сходится к 1. Производная дробь 1 + cos x колеблется, но вывод «исходного предела тоже нет» будет ошибочен.'};};
@@ -322,7 +322,7 @@ W.float=function(el,o){
   function draw(){var rows='';for(var j=1;j<=9;j++){var x=Math.pow(10,-j),naive=(1-Math.cos(x))/(x*x),s=Math.sin(x/2),safe=2*s*s/(x*x);
       rows+='<tr'+(j===k?' style="font-weight:700;background:var(--info-soft)"':'')+'><td>10^−'+j+'</td><td'+(Math.abs(naive-0.5)>1e-6?' style="color:#c9302c"':'')+'>'+nf(naive,9)+'</td><td>'+nf(safe,9)+'</td></tr>';}
     tb.innerHTML='<table class="tb"><thead><tr><th>x</th><th>Прямое вычисление (1 − cos x)/x²</th><th>Переписанная формула 2 sin²(x/2)/x²</th></tr></thead><tbody>'+rows+'</tbody></table>';
-    var x=Math.pow(10,-k),cx=Math.cos(x);ou.innerHTML='<p>x = 10^−'+k+'при컴퓨터 속 cos x = '+cx.toPrecision(17)+' → 1 − cos x = '+nf(1-cx,3)+'</p><p class="'+(k>=7?'r':'g')+'">'+(k>=8?'cos x неотличим от 1, поэтому 1 − cos x стало 0. Настоящий ответ 0.5, а компьютер выдаёт 0!':k>=6?'Значащих цифр становится меньше, и погрешность начинает расти (красным).':'Пока близко к 0.5.')+'</p><p>Если записать то же выражение, как в правом столбце, без вычитания, до конца сохраняется 0.5. Математический предел и вычисления на компьютере могут различаться.</p>';}
+    var x=Math.pow(10,-k),cx=Math.cos(x);ou.innerHTML='<p>x = 10^−'+k+': в компьютере cos x = '+cx.toPrecision(17)+' → 1 − cos x = '+nf(1-cx,3)+'</p><p class="'+(k>=7?'r':'g')+'">'+(k>=8?'cos x неотличим от 1, поэтому 1 − cos x стало 0. Настоящий ответ 0.5, а компьютер выдаёт 0!':k>=6?'Значащих цифр становится меньше, и погрешность начинает расти (красным).':'Пока близко к 0.5.')+'</p><p>Если записать то же выражение, как в правом столбце, без вычитания, до конца сохраняется 0.5. Математический предел и вычисления на компьютере могут различаться.</p>';}
   draw();
 };
 DUELS.float=function(){var x=1e-8,v=(1-Math.cos(x))/(x*x);return {fly:true,robo:false,report:'Если на компьютере подставить x = 10^−8, то (1 − cos x)/x² = '+nf(v,3)+'. Но настоящий предел равен 0.5. Утверждение «чем меньше x, тем точнее» на компьютере может быть неверным.'};};

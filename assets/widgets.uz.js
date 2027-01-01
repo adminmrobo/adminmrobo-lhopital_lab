@@ -52,7 +52,7 @@ var FN={
   sub:{t:'1/x − 1/sin x',a:0,f:function(x){return 1/x-1/Math.sin(x);},lim:0,yr:[-0.5,0.5],xr:[-2.5,2.5]},
   xlnx:{t:'x · ln x',a:0,f:function(x){return x>0?x*Math.log(x):NaN;},lim:0,yr:[-0.5,0.5],xr:[0,1.2],side:'right'},
   meme:{t:'(1 − x¹⁰⁰) / (1 − x²)',a:1,f:function(x){return (1-Math.pow(x,100))/(1-x*x);},lim:50,yr:[0,60],xr:[0.6,1.03]},
-  xx:{t:'xˣ (x의 x제곱)',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
+  xx:{t:'xˣ (x ning x-darajasi)',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
   notf:{t:'(x² + 1) / (x + 1)',a:1,f:function(x){return (x*x+1)/(x+1);},lim:1,yr:[0,2],xr:[0,2]}
 };
 window.FN=FN;
@@ -81,7 +81,7 @@ W.table=function(el,o){
   function draw(){var F=FN[key],a=F.a;g.innerHTML='';
     var P=plot(g,{w:620,h:260,xr:F.xr,yr:F.yr,fns:[{f:F.f,col:C.b}],label:F.t+'ning grafigi'});
     if(F.lim!=null)E('circle',{cx:P.X(a),cy:P.Y(F.lim),r:6,fill:'#fff',stroke:C.r,'stroke-width':2.5},P.s);
-    tx(P.s,P.p+8,P.p+18,'y = '+F.t+(F.lim!=null?'   (bo\'sh doira = x = '+a+'에서 비어 있는 자리)':''),{'font-size':12,fill:C.b});
+    tx(P.s,P.p+8,P.p+18,'y = '+F.t+(F.lim!=null?'   (bo\'sh doira = x = '+a+' da boʻsh turgan joy)':''),{'font-size':12,fill:C.b});
     var rows='',sd=F.side||side;
     for(var k=1;k<=K;k++){var h=Math.pow(10,-k),L=sd!=='right'?F.f(a-h):null,R=sd!=='left'?F.f(a+h):null;
       rows+='<tr><td>10^−'+k+' = '+nf(h,8)+'</td><td>'+(L==null?'—':nf(L,7))+'</td><td>'+(R==null?'—':nf(R,7))+'</td></tr>';}
@@ -146,7 +146,7 @@ W.secant=function(el,o){
   var c0=ctrl(el);radio(c0,'Egri chiziq:',Object.keys(CURV).map(function(q){return [q,CURV[q].t];}),k,function(v){k=v;draw();});
   var g=H('div',null,null,el),ou=out(el);
   var c=ctrl(el);slider(c,'Ikki nuqta orasidagi masofa h',-3,0.3,0.05,Math.log10(h),function(v){h=Math.pow(10,v);draw();return nf(h,4);});
-  function draw(){var F=CURV[k];g.innerHTML='';var P=plot(g,{w:620,h:300,xr:F.xr,yr:F.yr,fns:[{f:F.f,col:C.b}],label:F.t+'와 두 점을 잇는 직선'});
+  function draw(){var F=CURV[k];g.innerHTML='';var P=plot(g,{w:620,h:300,xr:F.xr,yr:F.yr,fns:[{f:F.f,col:C.b}],label:F.t+' va ikki nuqtani tutashtiruvchi toʻgʻri chiziq'});
     var y1=F.f(a),y2=F.f(a+h),m=(y2-y1)/h;
     E('line',{x1:P.X(F.xr[0]),y1:P.Y(y1+m*(F.xr[0]-a)),x2:P.X(F.xr[1]),y2:P.Y(y1+m*(F.xr[1]-a)),stroke:C.r,'stroke-width':2,'stroke-dasharray':'6 4'},P.s);
     E('circle',{cx:P.X(a),cy:P.Y(y1),r:6,fill:C.k},P.s);E('circle',{cx:P.X(a+h),cy:P.Y(y2),r:6,fill:C.r},P.s);
@@ -180,7 +180,7 @@ W.dcards=function(el,o){
   var k=0,x0=o.x0||0.5;var c=ctrl(el);radio(c,'Funksiya:',DF.map(function(d,i){return [i,d[1]];}),0,function(v){k=v;draw();});
   var c2=ctrl(el);slider(c2,'Tekshiriladigan nuqta x',0.1,2,0.1,x0,function(v){x0=v;draw();return nf(v,2);});var ou=out(el);
   function draw(){var d=DF[k],h=1e-5,num=(d[3](x0+h)-d[3](x0-h))/(2*h),fm=d[4](x0);
-    ou.innerHTML='<div class="tw"><table class="tb"><tbody><tr><th>funksiya f(x)</th><td><b>'+d[1]+'</b></td></tr><tr><th>formula bilan topilgan hosila f′(x)</th><td><b>'+d[2]+'</b> → x = '+nf(x0,2)+'에서 '+nf(fm,5)+'</td></tr><tr><th>sonlar bilan o‘lchangan og‘ishish (h = 0.00001)</th><td>'+nf(num,5)+'</td></tr></tbody></table></div><p class="g">Formula va sonlar bilan o‘lchangan og‘ishish bir xil. Formula — «har safar h ni kamaytirib o‘lchash» ishini oldindan bajarib qo‘yilgan natijalar jadvalidir.</p>';}
+    ou.innerHTML='<div class="tw"><table class="tb"><tbody><tr><th>funksiya f(x)</th><td><b>'+d[1]+'</b></td></tr><tr><th>formula bilan topilgan hosila f′(x)</th><td><b>'+d[2]+'</b> → x = '+nf(x0,2)+' da '+nf(fm,5)+'</td></tr><tr><th>sonlar bilan o‘lchangan og‘ishish (h = 0.00001)</th><td>'+nf(num,5)+'</td></tr></tbody></table></div><p class="g">Formula va sonlar bilan o‘lchangan og‘ishish bir xil. Formula — «har safar h ni kamaytirib o‘lchash» ishini oldindan bajarib qo‘yilgan natijalar jadvalidir.</p>';}
   draw();
 };
 DUELS.dcards=function(){var x=0,h=1e-6,s=(Math.sin(x+h)-Math.sin(x-h))/(2*h);return {fly:true,robo:false,report:'sin x ning x = 0 dagi qiyaligini raqam bilan o‘lchasak '+nf(s,6)+', formula cos 0 = 1. «sin x ni differensiallasak sin x» degan AbaBot javobi noto\'g\'ri (bu eˣ ning xossasi).'};};
@@ -203,7 +203,7 @@ W.tangent=function(el,o){
   draw();
 };
 
-/* ② 두 함수가 같은 점에서 0일 때: 값의 비 ≈ 기울기의 비 (원자료 그림의 확대경) */
+/* ② 두 함수가 같은 점 da 0일 때: 값의 비 ≈ 기울기의 비 (원자료 그림의 확대경) */
 var TW={
   ex:{t:'f = sin x,  g = eˣ − 1',f:Math.sin,g:function(x){return Math.exp(x)-1;},fd:Math.cos,gd:Math.exp,a:0},
   q:{t:'f = x² − 4,  g = x − 2',f:function(x){return x*x-4;},g:function(x){return x-2;},fd:function(x){return 2*x;},gd:function(){return 1;},a:2},
@@ -216,7 +216,7 @@ W.twoline=function(el,o){
     var P=plot(g,{w:620,h:300,xr:[a-w,a+w],yr:[-h,h],fns:[{f:T.f,col:C.g,w:3},{f:T.g,col:C.r,w:3}],label:'Ikki funksiya va kattalashtirish'});
     var x=a+w*0.6,fv=T.f(x),gv=T.g(x);E('line',{x1:P.X(x),y1:P.Y(0),x2:P.X(x),y2:P.Y(fv),stroke:C.g,'stroke-width':5,opacity:.5},P.s);E('line',{x1:P.X(x)+6,y1:P.Y(0),x2:P.X(x)+6,y2:P.Y(gv),stroke:C.r,'stroke-width':5,opacity:.5},P.s);
     E('circle',{cx:P.X(a),cy:P.Y(0),r:5,fill:C.k},P.s);tx(P.s,P.p+8,P.p+18,'Yashil = f, qizil = g. Vertikal chiziqlar = oʻng nuqtadagi f va g qiymatlari',{'font-size':12});
-    ou.innerHTML='<p>O‘ng nuqta x = '+nf(x,5)+'에서 f ÷ g = '+nf(fv,5)+' ÷ '+nf(gv,5)+' = <b>'+nf(fv/gv,5)+'</b></p><p>a = '+a+'에서의 기울기 비 f′(a) ÷ g′(a) = '+nf(T.fd(a),4)+' ÷ '+nf(T.gd(a),4)+' = <b>'+nf(T.fd(a)/T.gd(a),5)+'</b></p><p class="'+(z>20?'g':'a')+'">'+(z>20?'Katta kattalashtirilganda ikkala egri chiziq ham toʻgʻri chiziqqa oʻxshab koʻrindi va qiymatlar nisbati qiyalik nisbatiga deyarli teng boʻldi.':'Masshtabni oshiring. Ikki egri chiziq to‘g‘ri chiziqqa o‘xshab tekislanadi va ikki nisbat bir-biriga yaqinlashadi.')+'</p>';}
+    ou.innerHTML='<p>O‘ng nuqta x = '+nf(x,5)+' da f ÷ g = '+nf(fv,5)+' ÷ '+nf(gv,5)+' = <b>'+nf(fv/gv,5)+'</b></p><p>a = '+a+' da qiyaliklar nisbati f′(a) ÷ g′(a) = '+nf(T.fd(a),4)+' ÷ '+nf(T.gd(a),4)+' = <b>'+nf(T.fd(a)/T.gd(a),5)+'</b></p><p class="'+(z>20?'g':'a')+'">'+(z>20?'Katta kattalashtirilganda ikkala egri chiziq ham toʻgʻri chiziqqa oʻxshab koʻrindi va qiymatlar nisbati qiyalik nisbatiga deyarli teng boʻldi.':'Masshtabni oshiring. Ikki egri chiziq to‘g‘ri chiziqqa o‘xshab tekislanadi va ikki nisbat bir-biriga yaqinlashadi.')+'</p>';}
   draw();
 };
 DUELS.twoline=function(){var x=1e-3,r=Math.sin(x)/(Math.exp(x)-1);return {fly:true,robo:false,report:'x = 0.001 da sin x ÷ (eˣ − 1) = '+nf(r,5)+'. Qiyalik nisbati cos 0 ÷ e⁰ = 1 ga deyarli teng. «0 ÷ 0 bo\'lgani uchun 0» degan javob noto\'g\'ri.'};};
@@ -230,7 +230,7 @@ var LH={
   ex2:{t:'(eˣ − 1 − x)/x², x → 0',s:[{e:'(eˣ − 1 − x) / x²',v:'0 / 0',d:1,dn:'(eˣ − 1 − x)′ = eˣ − 1',dd:'(x²)′ = 2x'},{e:'(eˣ − 1) / (2x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(2x)′ = 2'},{e:'eˣ / 2',v:'1 / 2',ans:'1/2'}]},
   exq:{t:'(eˣ − 1)/(x² + x), x → 0',s:[{e:'(eˣ − 1) / (x² + x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(x² + x)′ = 2x + 1'},{e:'eˣ / (2x + 1)',v:'1 / 1 = 1',ans:'1',bad:'eˣ / 2 → 1/2 (noto‘g‘ri). 0/0 emas edi, yana differentsiallab yubordingiz.'}]},
   meme:{t:'(1 − x¹⁰⁰)/(1 − x²), x → 1',s:[{e:'(1 − x¹⁰⁰) / (1 − x²)',v:'0 / 0',d:1,dn:'(1 − x¹⁰⁰)′ = −100x⁹⁹',dd:'(1 − x²)′ = −2x'},{e:'(−100x⁹⁹) / (−2x)',v:'−100 / −2 = 50',ans:'50'}],note:'Lopital qoidasiz ham 1 − x¹⁰⁰ = (1 − x²)(1 + x² + x⁴ + … + x⁹⁸) ko‘rinishida qisqartirsak, 1 ta 50 ta → 50. Javob xuddi shunday.'},
-  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.'}]},
+  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1 (notoʻgʻri). Boshidanoq 0/0 emas edi.'}]},
   notf:{t:'(x² + 1)/(x + 1), x → 1',s:[{e:'(x² + 1) / (x + 1)',v:'2 / 2 = 1',ans:'1',bad:'2x / 1 → 2 (noto‘g‘ri javob). Boshidanoq 0/0 bo‘lmagan edi.'}]},
   lnx:{t:'ln x / x, x → ∞',s:[{e:'ln x / x',v:'∞ / ∞',d:1,dn:'(ln x)′ = 1/x',dd:'(x)′ = 1'},{e:'(1/x) / 1',v:'0 / 1 = 0',ans:'0'}]},
   x2e:{t:'x² / eˣ, x → ∞',s:[{e:'x² / eˣ',v:'∞ / ∞',d:1,dn:'(x²)′ = 2x',dd:'(eˣ)′ = eˣ'},{e:'2x / eˣ',v:'∞ / ∞',d:1,dn:'(2x)′ = 2',dd:'(eˣ)′ = eˣ'},{e:'2 / eˣ',v:'2 / ∞ → 0',ans:'0'}]},
@@ -300,7 +300,7 @@ DUELS.comp=function(){var v=Math.pow(1+1/1e6,1e6);return {fly:true,robo:false,re
 W.osc=function(el,o){
   var R=o.R||60,g=H('div',null,null,el),ou=out(el);var c=ctrl(el);slider(c,'x oralig‘i oxiri',20,200,5,R,function(v){R=v;draw();return nf(v,0);});
   function draw(){g.innerHTML='';plot(g,{w:620,h:280,xr:[1,R],yr:[-0.2,2.2],n:900,fns:[{f:function(x){return 1+Math.cos(x);},col:C.r,w:1.6},{f:function(x){return (x+Math.sin(x))/x;},col:C.b,w:3}],label:'Dastlabki nisbat va hosilalar nisbati'});
-    ou.innerHTML='<p><span style="color:var(--info)">Ko‘k</span>: asl nisbat (x + sin x)/x → x = '+R+'에서 '+nf((R+Math.sin(R))/R,5)+' (1 ga yig\'iladi)</p><p><span style="color:#c9302c">qizil</span>: differensiallangan nisbat (1 + cos x)/1 → 0 va 2 orasida cheksiz gidib-kelaveradi</p><p class="a">Differensiallangan nisbatning limiti bo\'lmasa, Lopital qoidasi hech narsa demaydi. Bu «asl limit ham yo\'q» degani emas — bu misolda asl limit 1 ga teng va bor.</p>';}
+    ou.innerHTML='<p><span style="color:var(--info)">Ko‘k</span>: asl nisbat (x + sin x)/x → x = '+R+' da '+nf((R+Math.sin(R))/R,5)+' (1 ga yig\'iladi)</p><p><span style="color:#c9302c">qizil</span>: differensiallangan nisbat (1 + cos x)/1 → 0 va 2 orasida cheksiz gidib-kelaveradi</p><p class="a">Differensiallangan nisbatning limiti bo\'lmasa, Lopital qoidasi hech narsa demaydi. Bu «asl limit ham yo\'q» degani emas — bu misolda asl limit 1 ga teng va bor.</p>';}
   draw();
 };
 DUELS.osc=function(){var x=1000;return {fly:true,robo:false,report:'x = 1000 da asl nisbat = '+nf((x+Math.sin(x))/x,5)+'. x ni oshirgan sari 1 ga yig\'iladi. Differensiallangan nisbat 1 + cos x tebransa ham, buni «asl limit ham yo\'q» deb xulosa qilish noto\'g\'ri.'};};

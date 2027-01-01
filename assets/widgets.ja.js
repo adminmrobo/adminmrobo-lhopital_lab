@@ -52,7 +52,7 @@ var FN={
   sub:{t:'1/x − 1/sin x',a:0,f:function(x){return 1/x-1/Math.sin(x);},lim:0,yr:[-0.5,0.5],xr:[-2.5,2.5]},
   xlnx:{t:'x · ln x',a:0,f:function(x){return x>0?x*Math.log(x):NaN;},lim:0,yr:[-0.5,0.5],xr:[0,1.2],side:'right'},
   meme:{t:'(1 − x¹⁰⁰) / (1 − x²)',a:1,f:function(x){return (1-Math.pow(x,100))/(1-x*x);},lim:50,yr:[0,60],xr:[0.6,1.03]},
-  xx:{t:'xˣ (x의 x제곱)',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
+  xx:{t:'xˣ（x の x 乗）',a:0,f:function(x){return x>0?Math.pow(x,x):NaN;},lim:1,yr:[0,1.2],xr:[0,1.5],side:'right'},
   notf:{t:'(x² + 1) / (x + 1)',a:1,f:function(x){return (x*x+1)/(x+1);},lim:1,yr:[0,2],xr:[0,2]}
 };
 window.FN=FN;
@@ -199,7 +199,7 @@ W.tangent=function(el,o){
   function draw(){g.innerHTML='';var P=plot(g,{w:620,h:280,xr:[-0.5,1.6],yr:[-0.5,1.6],fns:[{f:F.f,col:C.b,w:3},{f:function(t){return F.f(a)+F.d(a)*(t-a);},col:C.a,dash:'6 4'}],label:'sin x と接線 y = x'});
     var y=F.f(x),l=F.f(a)+F.d(a)*(x-a);E('line',{x1:P.X(x),y1:P.Y(y),x2:P.X(x),y2:P.Y(l),stroke:C.r,'stroke-width':3},P.s);
     tx(P.s,P.p+8,P.p+18,'青: y = sin x     オレンジの点線: 接線 y = x (0での傾き cos 0 = 1)',{'font-size':12});
-    ou.innerHTML='<p>x = '+nf(x,2)+': 本当の値 sin x = <b>'+nf(y,5)+'</b>, 直線近似 = <b>'+nf(l,5)+'</b>, 差（赤い線） = '+nf(l-y,5)+' (x의 '+nf(100*(l-y)/x,2)+'%)</p><p class="'+(x<0.2?'g':'a')+'">'+(x<0.2?'aに近いほど直線近似は本当の値とほぼ同じになります。これが接線近似（一次近似）です。':'xを0の方向に小さくしてみてください。差はxよりはるかに速く小さくなります。')+'</p>';}
+    ou.innerHTML='<p>x = '+nf(x,2)+': 本当の値 sin x = <b>'+nf(y,5)+'</b>, 直線近似 = <b>'+nf(l,5)+'</b>, 差（赤い線） = '+nf(l-y,5)+'（x の '+nf(100*(l-y)/x,2)+'%）</p><p class="'+(x<0.2?'g':'a')+'">'+(x<0.2?'aに近いほど直線近似は本当の値とほぼ同じになります。これが接線近似（一次近似）です。':'xを0の方向に小さくしてみてください。差はxよりはるかに速く小さくなります。')+'</p>';}
   draw();
 };
 
@@ -230,7 +230,7 @@ var LH={
   ex2:{t:'(eˣ − 1 − x)/x², x → 0',s:[{e:'(eˣ − 1 − x) / x²',v:'0 / 0',d:1,dn:'(eˣ − 1 − x)′ = eˣ − 1',dd:'(x²)′ = 2x'},{e:'(eˣ − 1) / (2x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(2x)′ = 2'},{e:'eˣ / 2',v:'1 / 2',ans:'1/2'}]},
   exq:{t:'(eˣ − 1)/(x² + x), x → 0',s:[{e:'(eˣ − 1) / (x² + x)',v:'0 / 0',d:1,dn:'(eˣ − 1)′ = eˣ',dd:'(x² + x)′ = 2x + 1'},{e:'eˣ / (2x + 1)',v:'1 / 1 = 1',ans:'1',bad:'eˣ / 2 → 1/2（誤答）。0/0ではないのにまた微分してしまいました。'}]},
   meme:{t:'(1 − x¹⁰⁰)/(1 − x²), x → 1',s:[{e:'(1 − x¹⁰⁰) / (1 − x²)',v:'0 / 0',d:1,dn:'(1 − x¹⁰⁰)′ = −100x⁹⁹',dd:'(1 − x²)′ = −2x'},{e:'(−100x⁹⁹) / (−2x)',v:'−100 / −2 = 50',ans:'50'}],note:'ロピタルなしでも 1 − x¹⁰⁰ = (1 − x²)(1 + x² + x⁴ + … + x⁹⁸) と約分すると、1が50個 → 50。同じ答えです。'},
-  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1 (오답). 처음부터 0/0이 아니었어요.'}]},
+  lin:{t:'(x + 1)/(x + 2), x → 0',s:[{e:'(x + 1) / (x + 2)',v:'1 / 2',ans:'1/2',bad:'1 / 1 → 1（誤答）。最初から 0/0 ではありませんでした。'}]},
   notf:{t:'(x² + 1)/(x + 1), x → 1',s:[{e:'(x² + 1) / (x + 1)',v:'2 / 2 = 1',ans:'1',bad:'2x / 1 → 2（誤答）。最初から0/0ではありませんでした。'}]},
   lnx:{t:'ln x / x, x → ∞',s:[{e:'ln x / x',v:'∞ / ∞',d:1,dn:'(ln x)′ = 1/x',dd:'(x)′ = 1'},{e:'(1/x) / 1',v:'0 / 1 = 0',ans:'0'}]},
   x2e:{t:'x² / eˣ, x → ∞',s:[{e:'x² / eˣ',v:'∞ / ∞',d:1,dn:'(x²)′ = 2x',dd:'(eˣ)′ = eˣ'},{e:'2x / eˣ',v:'∞ / ∞',d:1,dn:'(2x)′ = 2',dd:'(eˣ)′ = eˣ'},{e:'2 / eˣ',v:'2 / ∞ → 0',ans:'0'}]},
@@ -300,7 +300,7 @@ DUELS.comp=function(){var v=Math.pow(1+1/1e6,1e6);return {fly:true,robo:false,re
 W.osc=function(el,o){
   var R=o.R||60,g=H('div',null,null,el),ou=out(el);var c=ctrl(el);slider(c,'x の範囲の終わり',20,200,5,R,function(v){R=v;draw();return nf(v,0);});
   function draw(){g.innerHTML='';plot(g,{w:620,h:280,xr:[1,R],yr:[-0.2,2.2],n:900,fns:[{f:function(x){return 1+Math.cos(x);},col:C.r,w:1.6},{f:function(x){return (x+Math.sin(x))/x;},col:C.b,w:3}],label:'元の比と微分した比'});
-    ou.innerHTML='<p><span style="color:var(--info)">青</span>: 元の比 (x + sin x)/x → x = '+R+'で '+nf((R+Math.sin(R))/R,5)+' (1로 모임)</p><p><span style="color:#c9302c">빨강</span>: 미분한 비 (1 + cos x)/1 → 0과 2 사이를 끝없이 왔다 갔다</p><p class="a">미분한 비의 극한이 없으면 로피탈은 아무 말도 해 주지 않아요. 「원래 극한도 없다」가 아니에요 — 이 예에서는 원래 극한이 1로 멀쩡히 있어요.</p>';}
+    ou.innerHTML='<p><span style="color:var(--info)">青</span>: 元の比 (x + sin x)/x → x = '+R+'で '+nf((R+Math.sin(R))/R,5)+' （1に集まる）</p><p><span style="color:#c9302c">赤</span>: 微分した比 (1 + cos x)/1 → 0と2の間を限りなく行き来する</p><p class="a">微分した比の極限がないとき、ロピタルは何も教えてくれません。「元の極限もない」という意味ではありません。この例では、元の極限は1としてきちんと存在します。</p>';}
   draw();
 };
 DUELS.osc=function(){var x=1000;return {fly:true,robo:false,report:'x = 1000 で元の比 = '+nf((x+Math.sin(x))/x,5)+'. xを大きくするほど1に集まります。微分した比1 + cos xは振動しますが、それで「元の極限も存在しない」と結論づけるのは誤りです。'};};

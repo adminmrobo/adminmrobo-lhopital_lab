@@ -38,7 +38,7 @@ SC.speed={title:'Фабрика спидометров для дронов',ch:'
     var hv=Math.min(0.3,Math.max(0.03,r.h*30));E('circle',{cx:X(1),cy:Y(Math.E),r:5,fill:C.k},s);E('circle',{cx:X(1+hv),cy:Y(Math.exp(1+hv)),r:5,fill:C.r},s);
     E('line',{x1:X(0.85),y1:Y(Math.E-0.15*Math.E),x2:X(1.35),y2:Y(Math.E+0.35*Math.E),stroke:C.a,'stroke-dasharray':'5 4'},s);},
   talk:function(r,st){var cheap=st.sensor==='cheap';return [['doc',r.good?'judge':'think',r.good?'Проверка пройдена. h не слишком большое и не слишком маленькое.':st.k<3?'h слишком велико. Если точки далеко, получается «средняя» скорость.':'h слишком мало. При вычитании почти равных чисел результат портится.'],
-    ['asst','report','h = '+nf(r.h,3)+'в секунду '+nf(r.v,6)+' м/с, погрешность '+nf(r.err,3)+'이에요.'],
+    ['asst','report','h = '+nf(r.h,3)+' с: '+nf(r.v,6)+' м/с, погрешность '+nf(r.err,3)+'.'],
     ['fly','magnify',cheap&&st.k>=6?'Датчик округляет, и обе высоты показывают одно и то же. 0 ÷ h = 0 — выйдет, будто дрон стоит!':'Уменьшайте h до конца. Точно ли будет становиться всё лучше?'],
     ['robo','calc',st.k>=12?'Чем меньше h, тем точнее! Ведь в математике h → 0!':'Если уменьшать h дальше, точность обязательно вырастет!']];},
   missions:[{t:'Поиск оптимума: создайте спидометр с погрешностью менее 0.005 на бюджетном датчике',chk:function(st,r){return st.sensor==='cheap'&&r.err<0.005;}},
@@ -52,13 +52,13 @@ SC.bank={title:'Банк со сложными процентами',ch:'08_othe
   intro:'Вы разрабатываете депозитный продукт с суммой вклада 10 000 000 вон на 1 год. Если годовую ставку r%, разделённую на n частей, начисляют n раз в год, то через год сумма составит 10 000 000 × (1 + r/n)ⁿ вон. Предел при бесконечном увеличении n (непрерывное начисление) равен 10 000 000 × e^(r/100). Ставку (зелёный) задаёт рынок, а число начислений (синий) определяете вы.',
   controls:function(st){return grp('Рыночные условия · годовая ставка r (%)','env',rng('r','r',1,100,1,st.r))+grp('Ваше решение · число начислений n = 10 в степени k раз (округлённо)','dec',rng('k','k',0,5,0.05,st.k));},
   calc:function(st){var n=Math.round(Math.pow(10,st.k)),r=st.r/100,A=1e7*Math.pow(1+r/n,n),Lm=1e7*Math.exp(r);return {n:n,A:A,Lm:Lm,gap:(Lm-A)/Lm};},
-  scores:function(r){return kpi('m',Math.round(r.A).toLocaleString('ko-KR')+'원','Сумма через 1 год')+kpi('a',Math.round(r.Lm).toLocaleString('ko-KR')+'원','Предел непрерывного начисления (превысить нельзя)')+kpi(r.gap<1e-4?'g':'r',nf(100*r.gap,4)+'%','Отклонение от предела')+kpi('g',r.n.toLocaleString('ko-KR')+'раз','Число начислений процентов за год');},
+  scores:function(r){return kpi('m',Math.round(r.A).toLocaleString('ko-KR')+' вон','Сумма через 1 год')+kpi('a',Math.round(r.Lm).toLocaleString('ko-KR')+' вон','Предел непрерывного начисления (превысить нельзя)')+kpi(r.gap<1e-4?'g':'r',nf(100*r.gap,4)+'%','Отклонение от предела')+kpi('g',r.n.toLocaleString('ko-KR')+'раз','Число начислений процентов за год');},
   graphs:function(r,st,g1,g2){var pts=[],rr=st.r/100;for(var k=0;k<=5;k+=0.05){var n=Math.round(Math.pow(10,k));pts.push([k,Math.pow(1+rr/n,n)]);}
     mini(g1,'Кратность суммы через год в зависимости от n (пунктир = предел e^r)',pts,[st.k,Math.pow(1+rr/r.n,r.n)],{x0:0,x1:5,y0:1+rr*0.95,y1:Math.exp(rr)*1.002,hline:Math.exp(rr),xl0:'n = 1',xl1:'n = 100,000',xl:'Увеличиваем n →',yl1:'',yl0:''});
     var p2=[];for(var k2=0;k2<=5;k2+=0.05){var n2=Math.round(Math.pow(10,k2));p2.push([k2,Math.log10(Math.max(1e-12,(Math.exp(rr)-Math.pow(1+rr/n2,n2))/Math.exp(rr)))]);}
     mini(g2,'Отклонение от предела (логарифмическая шкала, зелёная полоса = менее 0.01%)',p2,[st.k,Math.log10(Math.max(1e-12,r.gap))],{x0:0,x1:5,y0:-9,y1:0,band:-4,xl0:'n = 1',xl1:'100,000',xl:'n',yl1:'100%',yl0:'10^−9'});},
   talk:function(r,st){return [['doc',r.gap<1e-4?'judge':'think',r.gap<1e-4?'Отличие от предела даже не 0.01%. Более частое начисление почти ничего не даёт клиенту.':'При увеличении числа начислений сумма растёт, но до каких пор?'],
-    ['asst','report','n = '+r.n.toLocaleString('ko-KR')+'раз — '+Math.round(r.A).toLocaleString('ko-KR')+'원, на '+Math.round(r.Lm-r.A).toLocaleString('ko-KR')+'원 적어요.'],
+    ['asst','report','n = '+r.n.toLocaleString('ko-KR')+' раз — '+Math.round(r.A).toLocaleString('ko-KR')+' вон, на '+Math.round(r.Lm-r.A).toLocaleString('ko-KR')+' вон меньше предела.'],
     ['fly','magnify','Вид 1^∞: очень много раз умножаем (1 + очень маленькое число). Кажется, будет расти без конца, но есть предел.'],
     ['robo','calc',r.n>=10000?'Если начислять проценты каждую секунду — станете богаты!':'Если бесконечно увеличивать число начислений, сумма станет бесконечной!']];},
   missions:[{t:'Поиск оптимума: при ставке 5% добейтесь отклонения от предела менее 0.01%, но не более 20 начислений',chk:function(st,r){return st.r===5&&r.gap<1e-4&&r.n<=20;}},
@@ -81,7 +81,7 @@ SC.loss={title:'Проверочная комната ИИ',ch:'11_history_ai.ht
     var pts=[],B=BATCH[st.model];for(var k=1;k<=9;k+=0.25){var e=Math.pow(10,-k),m=0;B.forEach(function(p){m=Math.max(m,Math.abs(ent(p,'eps',e)-ent(p,'lim',0)));});pts.push([k,Math.log10(Math.max(1e-12,m))]);}
     mini(g2,'Правило log(p + ε): погрешность в зависимости от ε (логарифмическая шкала)',pts,st.rule==='eps'?[st.k,Math.log10(Math.max(1e-12,r.err))]:null,{x0:1,x1:9,y0:-9,y1:0,band:-4,xl0:'ε = 0.1',xl1:'ε = 10^−9',xl:'ε уменьшаем →',yl1:'1',yl0:'10^−9'});},
   talk:function(r,st){return [['doc',r.nan?'think':'judge',r.nan?'Один NaN сделал всё среднее NaN. Журнал обучения испорчен.':st.rule==='lim'?'Предел x · ln x → 0 — основание соглашения «0 · log 0 = 0». Это точно и безопасно.':'NaN удалось избежать. Зато значение слегка искажено на ε.'],
-    ['asst','report','NaN '+r.nan+'шт., максимальная разница '+(r.err===Infinity?'Вычислить нельзя':nf(r.err,3))+'이에요.'],
+    ['asst','report','NaN '+r.nan+'шт., максимальная разница '+(r.err===Infinity?'Вычислить нельзя':nf(r.err,3))+'.'],
     ['fly','magnify',st.model==='soft'?'Того, что осторожная модель работает, недостаточно. Проверьте и на модели уверенного типа.':'0 · (−∞) — неопределённый вид. Компьютер так не вычислит.'],
     ['robo','calc',st.rule==='eps'&&st.k<=2?'Чем больше ε, тем безопаснее! 0.1 — надёжно!':'Ноль, умноженный на что угодно, даёт ноль, так что проблем нет!']];},
   missions:[{t:'Поиск оптимума: найдите правило, при котором в модели уверенного типа 0 NaN и отклонение от точного значения 0',chk:function(st,r){return st.model==='sure'&&r.nan===0&&r.err<1e-12;}},
